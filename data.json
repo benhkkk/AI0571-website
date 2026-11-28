@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-28T22:01:11",
+  "updated": "2026-11-28T22:31:15",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-11-28T21:55",
+      "t": "联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元",
+      "s": "联想来酷外骨骼机器人行者 ONE 今日正式开售，售价 6999 元。这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/034/015.htm"
+    },
     {
       "c": "INDUSTRY",
       "d": "2026-11-28T21:14",
@@ -14,6 +21,20 @@
       "t": "资本泡沫破了，AI应用与中国公司的机会就来了",
       "s": "算力便宜了，机会轮到应用。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8221264.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-11-28T20:53",
+      "t": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "s": "这还只是热身（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/11/513507.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-11-28T20:42",
+      "t": "最新：黎曼猜想证明通过独立验证！",
+      "s": "六种检查全通过（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/11/513484.html"
     },
     {
       "c": "HOT",
@@ -107,13 +128,6 @@
       "u": "https://www.ithome.com/1/033/942.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-11-28T17:05",
-      "t": "将星闪联接、端侧 AI、超高清音视频融入开源鸿蒙，上海海思介绍 Hi-OHOS 平台",
-      "s": "2026 开源鸿蒙技术大会今日在南京举行。此次大会上，上海海思重点介绍了基于开源鸿蒙构建的统一 OS 平台 —— Hi-…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/033/928.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-11-28T15:51",
       "t": "Nvidia Halts AI Server Shipments to Four Southeast Asian Countries",
@@ -126,23 +140,13 @@
       "t": "穿上这件“智能背心” 龙江创新解锁院外心脏守护新范式",
       "s": "穿上这件“智能背心” 龙江创新解锁院外心脏守护新范式（来源：头条设备AI）",
       "u": "https://www.toutiao.com/article/7713116849755472418/"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-11-28T13:54",
-      "t": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "s": "这种大模型现做的即时交互工具，能不能来一波知识付费？（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/11/513428.html"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-11-28T11:12",
-      "t": "医疗健康产业日报(11.27) : AI制药新突破",
-      "s": "医疗健康产业日报(11.27) : AI制药新突破（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7713055060556562994/"
     }
   ],
   "timeline": [
+    [
+      "11-28 21:55",
+      "联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元"
+    ],
     [
       "11-28 21:14",
       "美团每年砸百亿做AI，王兴不想只做外卖生意"
@@ -152,20 +156,16 @@
       "资本泡沫破了，AI应用与中国公司的机会就来了"
     ],
     [
+      "11-28 20:53",
+      "xAI联创张国栋戴自航创业，90天搓出互联网时光机"
+    ],
+    [
+      "11-28 20:42",
+      "最新：黎曼猜想证明通过独立验证！"
+    ],
+    [
       "11-28 20:40",
       "AI短剧，正把游戏踹下吸金王座"
-    ],
-    [
-      "11-28 20:40",
-      "家电卖场为“讨好”AI，正在到处“表演”科技生活"
-    ],
-    [
-      "11-28 20:39",
-      "小红书，没有大门的AI游乐场"
-    ],
-    [
-      "11-28 20:25",
-      "用Claude证明黎曼猜想的90后数学家，收到了致命威胁"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 334563,
+      "s": 334574,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 328750,
+      "s": 328771,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 312181,
+      "s": 312204,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 236508,
+      "s": 236518,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 201756,
+      "s": 201764,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 157362,
+      "s": 157367,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 154450,
+      "s": 154465,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146006,
+      "s": 146010,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 123443,
+      "s": 123451,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 122517,
+      "s": 122518,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     }
