@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MEDDEVICE', d:'2026-11-29T10:57', t:'覆盖人工智能等六大重点赛道 80件“成都造”产品亮相高交会', s:'覆盖人工智能等六大重点赛道 80件“成都造”产品亮相高交会（来源：头条设备AI）', u:'https://www.toutiao.com/article/7713422161557357082/'},
     {c:'MODEL', d:'2026-11-29T10:19', t:'Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰', s:'这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。A…（来源：IT之家）', u:'https://www.ithome.com/1/034/067.htm'},
     {c:'FUNDING', d:'2026-11-29T09:49', t:'Anthropic上市历险记 ——一场AI资产的公开定价实验', s:'这是第一家把账本摊在公开市场面前的前沿模型公司。（来源：钛媒体）', u:'https://www.tmtpost.com/8221701.html'},
     {c:'HOT', d:'2026-11-29T09:23', t:'三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力', s:'韩媒《电子新闻》今天（29 日）上午报道称，三星电子将于明年 1 月在美国拉斯维加斯举行的 CES 2027 上首次展示…（来源：IT之家）', u:'https://www.ithome.com/1/034/056.htm'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'INDUSTRY', d:'2026-11-28T21:14', t:'美团每年砸百亿做AI，王兴不想只做外卖生意', s:'外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。（来源：钛媒体）', u:'https://www.tmtpost.com/8220970.html'},
     {c:'HOT', d:'2026-11-28T20:55', t:'资本泡沫破了，AI应用与中国公司的机会就来了', s:'算力便宜了，机会轮到应用。（来源：钛媒体）', u:'https://www.tmtpost.com/8221264.html'},
     {c:'HOT', d:'2026-11-28T20:53', t:'xAI联创张国栋戴自航创业，90天搓出互联网时光机', s:'这还只是热身（来源：量子位）', u:'https://www.qbitai.com/2026/11/513507.html'},
-    {c:'HOT', d:'2026-11-28T20:42', t:'最新：黎曼猜想证明通过独立验证！', s:'六种检查全通过（来源：量子位）', u:'https://www.qbitai.com/2026/11/513484.html'},
   ];
   const TIMELINE = [
+    ['11-29 10:57','覆盖人工智能等六大重点赛道 80件“成都造”产品亮相高交会'],
     ['11-29 10:19','Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰'],
     ['11-29 09:49','Anthropic上市历险记 ——一场AI资产的公开定价实验'],
     ['11-29 09:23','三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力'],
     ['11-29 08:44','Edge AI Daily 早报（11月29日）'],
     ['11-29 08:38','《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降'],
-    ['11-29 07:56','美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:334848, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:329199, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:312533, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:236768, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:201978, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157430, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:154646, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:334864, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:329214, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:312544, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:236779, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:201985, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157431, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:154654, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146067, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123549, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:122678, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123552, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:122687, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
