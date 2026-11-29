@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-29T21:02:07",
+  "updated": "2026-11-29T21:31:35",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-11-29T20:59",
+      "t": "SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态",
+      "s": "据韩联社今日报道，SK 计划把 AI 企业联盟“K-AI 联盟”的会员企业扩至 100 家，打造规模达 100 万亿韩元…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/034/218.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-11-29T20:48",
+      "t": "“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消",
+      "s": "据 Tom's Hardware 报道，ZeroPage Homebrew 主持人詹姆斯 · 厄尔 · 奥布莱恩（Jam…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/034/215.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-11-29T19:31",
@@ -63,20 +77,6 @@
       "t": "具身智能的终局玩家，可能不是机器人公司",
       "s": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公…（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8221832.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-11-29T15:23",
-      "t": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
-      "s": "谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/034/132.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-11-29T15:20",
-      "t": "Waymo 召回近 4500 辆 Robotaxi 自动驾驶车辆，高速运营遭加州官方叫停",
-      "s": "据路透社 11 月 24 日报道，Waymo 在美国召回近 4500 辆自动驾驶车辆，涉 11 起驶入封闭高速车道事件…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/034/131.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "11-29 20:59",
+      "SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态"
+    ],
+    [
+      "11-29 20:48",
+      "“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消"
+    ],
+    [
       "11-29 19:31",
       "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战"
     ],
@@ -158,14 +166,6 @@
     [
       "11-29 17:54",
       "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg"
-    ],
-    [
-      "11-29 16:19",
-      "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚"
-    ],
-    [
-      "11-29 16:09",
-      "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 335203,
+      "s": 335231,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 329481,
+      "s": 329509,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 312741,
+      "s": 312752,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 236981,
+      "s": 236991,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 202128,
+      "s": 202139,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 157463,
+      "s": 157464,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 154806,
+      "s": 154815,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146109,
+      "s": 146113,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 123619,
+      "s": 123624,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 122829,
+      "s": 122840,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     }
