@@ -459,7 +459,10 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-11-29T23:03', t:'OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存', s:'据科技媒体 Tom\'s Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altma…（来源：IT之家）', u:'https://www.ithome.com/1/034/243.htm'},
     {c:'MEDPHARMA', d:'2026-11-29T22:49', t:'2026年，AI制药迎来关键验证之年。', s:'2026年，AI制药迎来关键验证之年。（来源：头条医药AI）', u:'https://www.toutiao.com/article/7713604751761457699/'},
+    {c:'HOT', d:'2026-11-29T22:27', t:'o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”', s:'辍学并加入AI实验室（来源：量子位）', u:'https://www.qbitai.com/2026/11/513767.html'},
+    {c:'MODEL', d:'2026-11-29T22:27', t:'无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力', s:'无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力（来源：量子位）', u:'https://www.qbitai.com/2026/11/513753.html'},
     {c:'INDUSTRY', d:'2026-11-29T22:27', t:'曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码', s:'据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，M…（来源：IT之家）', u:'https://www.ithome.com/1/034/240.htm'},
     {c:'MODEL', d:'2026-11-29T22:03', t:'HMD Rise 手机发布，机内 AI 助手支持 22 种印度语', s:'HMD 现已在印度市场推出 Rise 智能手机。新机面向中低端市场，首发价格为 9,999 卢比（IT之家注：现汇率约合…（来源：IT之家）', u:'https://www.ithome.com/1/034/228.htm'},
     {c:'INDUSTRY', d:'2026-11-29T20:59', t:'SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态', s:'据韩联社今日报道，SK 计划把 AI 企业联盟“K-AI 联盟”的会员企业扩至 100 家，打造规模达 100 万亿韩元…（来源：IT之家）', u:'https://www.ithome.com/1/034/218.htm'},
@@ -467,7 +470,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-11-29T19:31', t:'开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战', s:'GitHub 开发者 mihonder 近日发布 AutoCAD-CS 项目，让《反恐精英 1.6》游戏成功在 Auto…（来源：IT之家）', u:'https://www.ithome.com/1/034/205.htm'},
     {c:'HOT', d:'2026-11-29T19:10', t:'首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛', s:'据新浪科技今天报道，2026 高百接力赛总决赛在上海开跑，赛事首次引入人形机器人担任领跑员。荣耀人形机器人“闪电”在决胜…（来源：IT之家）', u:'https://www.ithome.com/1/034/200.htm'},
     {c:'MODEL', d:'2026-11-29T18:57', t:'蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一', s:'蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）模型，新版提升了复杂构图、光照表现和文字渲染能力…（来源：IT之家）', u:'https://www.ithome.com/1/034/198.htm'},
-    {c:'HOT', d:'2026-11-29T17:54', t:'长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg', s:'11 月 27 日，2026 广州国际汽车展览会开幕。长安汽车现场展出自研金钟罩固态电池，以及搭载该电池的智能机器人。据…（来源：IT之家）', u:'https://www.ithome.com/1/034/177.htm'},
     {c:'MODEL', d:'2026-11-29T16:08', t:'芒果台拿到了它的大芒果', s:'AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。（来源：钛媒体）', u:'https://www.tmtpost.com/8221795.html'},
     {c:'HOT', d:'2026-11-29T16:08', t:'字节三个男人，盘出两张豆包脸', s:'既要严肃，又要活泼（来源：钛媒体）', u:'https://www.tmtpost.com/8221798.html'},
     {c:'HOT', d:'2026-11-29T16:08', t:'具身智能的终局玩家，可能不是机器人公司', s:'五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公…（来源：钛媒体）', u:'https://www.tmtpost.com/8221832.html'},
@@ -477,28 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-11-29T12:53', t:'机器人也有“三折叠”了！明年量产进家庭', s:'机器人也有“三折叠”了！明年量产进家庭（来源：量子位）', u:'https://www.qbitai.com/2026/11/513654.html'},
     {c:'MODEL', d:'2026-11-29T12:23', t:'98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26', s:'让安全训练持续获得新的挑战与反馈（来源：量子位）', u:'https://www.qbitai.com/2026/11/513642.html'},
     {c:'MODEL', d:'2026-11-29T12:20', t:'审稿人匿名的时代结束了！Claude一句话就能找出谁是谁', s:'怕是要被Claude给搅黄了（来源：量子位）', u:'https://www.qbitai.com/2026/11/513627.html'},
-    {c:'HOT', d:'2026-11-29T12:13', t:'AI破解黎曼猜想后，提问成了人类最后的堡垒', s:'答案泛滥的时代，好问题最值钱（来源：钛媒体）', u:'https://www.tmtpost.com/8221788.html'},
-    {c:'HOT', d:'2026-11-29T12:09', t:'国产芯片涨出历史最高，国产算力开启“挑大梁”时代？', s:'穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。（来源：钛媒体）', u:'https://www.tmtpost.com/8221633.html'},
   ];
   const TIMELINE = [
+    ['11-29 23:03','OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存'],
     ['11-29 22:49','2026年，AI制药迎来关键验证之年。'],
+    ['11-29 22:27','o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”'],
+    ['11-29 22:27','无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力'],
     ['11-29 22:27','曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码'],
     ['11-29 22:03','HMD Rise 手机发布，机内 AI 助手支持 22 种印度语'],
-    ['11-29 20:59','SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态'],
-    ['11-29 20:48','“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消'],
-    ['11-29 19:31','开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:335303, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:329584, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:312791, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237023, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202171, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157471, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:154844, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146119, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123641, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:122900, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:335317, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:329605, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:312803, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237030, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202181, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157475, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:154856, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146122, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123650, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:122916, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
