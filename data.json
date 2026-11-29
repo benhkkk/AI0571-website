@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-29T19:01:56",
+  "updated": "2026-11-29T19:31:23",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-11-29T19:10",
+      "t": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛",
+      "s": "据新浪科技今天报道，2026 高百接力赛总决赛在上海开跑，赛事首次引入人形机器人担任领跑员。荣耀人形机器人“闪电”在决胜…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/034/200.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-11-29T18:57",
+      "t": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
+      "s": "蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）模型，新版提升了复杂构图、光照表现和文字渲染能力…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/034/198.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-11-29T17:54",
@@ -63,20 +77,6 @@
       "t": "腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”",
       "s": "腾讯今日宣布，将于 11 月 30 日 10:00 发布腾讯 AI 原生语音助手 Chatterfly，号称“能动口绝不…（来源：IT之家）",
       "u": "https://www.ithome.com/1/034/109.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-11-29T15:01",
-      "t": "马斯克再谈 SpaceX 算力对外租赁，嘲讽对手是“伪超大规模厂商”",
-      "s": "当地时间 28 日，据外媒 Wccftech 报道，过去几天，埃隆 · 马斯克多次声称，Anthropic 打算从 Sp…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/034/103.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-11-29T14:53",
-      "t": "优必选发布全新一代工业人形机器人 Walker S3，供应链全链条国产化率超 93%",
-      "s": "优必选今日发布全新一代工业人形机器人 Walker S3，号称“更轻、更快、更强壮、更聪明”。据介绍，Walker S3…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/034/100.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "11-29 19:10",
+      "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛"
+    ],
+    [
+      "11-29 18:57",
+      "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一"
+    ],
+    [
       "11-29 17:54",
       "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg"
     ],
@@ -158,14 +166,6 @@
     [
       "11-29 16:08",
       "芒果台拿到了它的大芒果"
-    ],
-    [
-      "11-29 16:08",
-      "字节三个男人，盘出两张豆包脸"
-    ],
-    [
-      "11-29 16:08",
-      "具身智能的终局玩家，可能不是机器人公司"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 335133,
+      "s": 335153,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 329415,
+      "s": 329429,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 312693,
+      "s": 312707,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 236952,
+      "s": 236957,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 202100,
+      "s": 202106,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 154767,
+      "s": 154775,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146098,
+      "s": 146102,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 122797,
+      "s": 122804,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     }

@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-11-29T19:10', t:'首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛', s:'据新浪科技今天报道，2026 高百接力赛总决赛在上海开跑，赛事首次引入人形机器人担任领跑员。荣耀人形机器人“闪电”在决胜…（来源：IT之家）', u:'https://www.ithome.com/1/034/200.htm'},
+    {c:'MODEL', d:'2026-11-29T18:57', t:'蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一', s:'蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）模型，新版提升了复杂构图、光照表现和文字渲染能力…（来源：IT之家）', u:'https://www.ithome.com/1/034/198.htm'},
     {c:'HOT', d:'2026-11-29T17:54', t:'长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg', s:'11 月 27 日，2026 广州国际汽车展览会开幕。长安汽车现场展出自研金钟罩固态电池，以及搭载该电池的智能机器人。据…（来源：IT之家）', u:'https://www.ithome.com/1/034/177.htm'},
     {c:'HOT', d:'2026-11-29T16:19', t:'日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚', s:'据共同社报道，日本政府日前敲定了《人工智能法》修正案的概要。修正案的核心内容是对开发和运营高性能 AI 的企业，强制要求…（来源：IT之家）', u:'https://www.ithome.com/1/034/152.htm'},
     {c:'MODEL', d:'2026-11-29T16:09', t:'上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界', s:'11 月 28 日，上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，AI 驱动的自主物理实验室正式官宣…（来源：IT之家）', u:'https://www.ithome.com/1/034/150.htm'},
@@ -468,8 +470,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-11-29T15:23', t:'谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高', s:'谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示…（来源：IT之家）', u:'https://www.ithome.com/1/034/132.htm'},
     {c:'HOT', d:'2026-11-29T15:20', t:'Waymo 召回近 4500 辆 Robotaxi 自动驾驶车辆，高速运营遭加州官方叫停', s:'据路透社 11 月 24 日报道，Waymo 在美国召回近 4500 辆自动驾驶车辆，涉 11 起驶入封闭高速车道事件…（来源：IT之家）', u:'https://www.ithome.com/1/034/131.htm'},
     {c:'MODEL', d:'2026-11-29T15:03', t:'腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”', s:'腾讯今日宣布，将于 11 月 30 日 10:00 发布腾讯 AI 原生语音助手 Chatterfly，号称“能动口绝不…（来源：IT之家）', u:'https://www.ithome.com/1/034/109.htm'},
-    {c:'HOT', d:'2026-11-29T15:01', t:'马斯克再谈 SpaceX 算力对外租赁，嘲讽对手是“伪超大规模厂商”', s:'当地时间 28 日，据外媒 Wccftech 报道，过去几天，埃隆 · 马斯克多次声称，Anthropic 打算从 Sp…（来源：IT之家）', u:'https://www.ithome.com/1/034/103.htm'},
-    {c:'MODEL', d:'2026-11-29T14:53', t:'优必选发布全新一代工业人形机器人 Walker S3，供应链全链条国产化率超 93%', s:'优必选今日发布全新一代工业人形机器人 Walker S3，号称“更轻、更快、更强壮、更聪明”。据介绍，Walker S3…（来源：IT之家）', u:'https://www.ithome.com/1/034/100.htm'},
     {c:'HOT', d:'2026-11-29T14:48', t:'腾讯AI赛马：WorkBuddy已立', s:'腾讯AI赛马：WorkBuddy已立（来源：量子位）', u:'https://www.qbitai.com/2026/11/513721.html'},
     {c:'HOT', d:'2026-11-29T14:37', t:'“AI股神”167页内部信曝光：A社之外，皆为输家', s:'“AI股神”167页内部信曝光：A社之外，皆为输家（来源：量子位）', u:'https://www.qbitai.com/2026/11/513695.html'},
     {c:'MODEL', d:'2026-11-29T13:15', t:'美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点', s:'“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”（来源：钛媒体）', u:'https://www.tmtpost.com/8221620.html'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-11-29T12:09', t:'阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人', s:'阿里计划在北美吸纳数百名AI研究员。（来源：钛媒体）', u:'https://www.tmtpost.com/8220872.html'},
   ];
   const TIMELINE = [
+    ['11-29 19:10','首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛'],
+    ['11-29 18:57','蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一'],
     ['11-29 17:54','长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg'],
     ['11-29 16:19','日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚'],
     ['11-29 16:09','上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界'],
     ['11-29 16:08','芒果台拿到了它的大芒果'],
-    ['11-29 16:08','字节三个男人，盘出两张豆包脸'],
-    ['11-29 16:08','具身智能的终局玩家，可能不是机器人公司'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:335133, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:329415, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:312693, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:236952, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202100, u:'https://github.com/anthropics/skills', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:335153, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:329429, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:312707, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:236957, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202106, u:'https://github.com/anthropics/skills', new:false},
     {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157458, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:154767, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146098, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:154775, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146102, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
     {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123613, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:122797, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:122804, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
