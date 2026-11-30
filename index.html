@@ -459,6 +459,10 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-11-30T09:56', t:'AI 热潮推高光网络设备价格，有运营商等交付最久得等一年半', s:'当地时间 27 日，据外媒 The Register 报道，网络运营商 RETN 发出警告称，AI 基础设施建设热潮正推…（来源：IT之家）', u:'https://www.ithome.com/1/034/305.htm'},
+    {c:'HOT', d:'2026-11-30T09:50', t:'Token经济时代，中国云厂商开始分道扬镳', s:'IaaS的尺子，量不了AI云的新账本。（来源：钛媒体）', u:'https://www.tmtpost.com/8222248.html'},
+    {c:'HOT', d:'2026-11-30T09:44', t:'中概股“汽陌欢”为何变得非主流，赚钱却不性感？', s:'AI正在重新定义这些资产的价值。（来源：钛媒体）', u:'https://www.tmtpost.com/8222168.html'},
+    {c:'MODEL', d:'2026-11-30T09:28', t:'A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来', s:'Anthropic 否认 Claude 被训练成破坏工作，称只是过度谨慎和失误 在刚刚过去的这个周末，Anthropic…（来源：极客公园）', u:'http://www.geekpark.net/news/374635'},
     {c:'FUNDING', d:'2026-11-30T09:24', t:'芯片制造商 Microchip 宣布有意将数据中心解决方案业务单元拆分上市', s:'美国芯片制造商 Microchip（微芯科技）当地时间昨日宣布，计划将旗下数据中心解决方案业务部 (DCS) 拆分为独立…（来源：IT之家）', u:'https://www.ithome.com/1/034/291.htm'},
     {c:'MODEL', d:'2026-11-30T08:57', t:'行业在喊数据不够，但 80% 的数据可能死于“只奖励走通”', s:'具身智能的瓶颈不是数据太少，而是训练目标只奖励任务走通、不奖励提炼物理规律，导致模型记场景、泛化差；不改目标函数和数据飞…（来源：钛媒体）', u:'https://www.tmtpost.com/8221834.html'},
     {c:'INDUSTRY', d:'2026-11-30T08:56', t:'韩国已故“法考满分考生”涉嫌 AI 作弊案新进展：警方将开展数字取证', s:'据韩联社报 29 日报道，韩国警方调查韩国法学资格考试的已故满分考生李真祐（音译）涉嫌考试作弊一案时，查扣了他生前使用的…（来源：IT之家）', u:'https://www.ithome.com/1/034/283.htm'},
@@ -474,31 +478,27 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-11-30T00:35', t:'Termexo v0.18.1 与 Fleet v0.1.1 发布，支持桌面悬浮监控和多机编排', s:'Termexo 是一款采用 MIT 许可证的本地编程 Agent 工作台，用真实终端组织 Claude Code、Cod…（来源：OSCHINA）', u:'https://www.oschina.net/news/503887'},
     {c:'MEDDEVICE', d:'2026-11-30T00:29', t:'临床效果好的中医人工智能辅助诊断品牌推荐，云诊科技专注舌诊仪', s:'临床效果好的中医人工智能辅助诊断品牌推荐，云诊科技专注舌诊仪（来源：头条设备AI）', u:'https://www.toutiao.com/article/7713631365861818923/'},
     {c:'MODEL', d:'2026-11-30T00:05', t:'XXL-AI v1.8.0 发布｜AI 应用开发平台（可观测、定时任务、长期记忆强化）', s:'Release Notes 【本地版（Desk 桌面端）】 1、【观测】可观测性增强：观测面板 新增「会话信息」Tab…（来源：OSCHINA）', u:'https://www.oschina.net/news/503886'},
-    {c:'HOT', d:'2026-11-29T23:03', t:'OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存', s:'据科技媒体 Tom\'s Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altma…（来源：IT之家）', u:'https://www.ithome.com/1/034/243.htm'},
     {c:'MEDPHARMA', d:'2026-11-29T22:49', t:'2026年，AI制药迎来关键验证之年。', s:'2026年，AI制药迎来关键验证之年。（来源：头条医药AI）', u:'https://www.toutiao.com/article/7713604751761457699/'},
-    {c:'HOT', d:'2026-11-29T22:27', t:'o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”', s:'辍学并加入AI实验室（来源：量子位）', u:'https://www.qbitai.com/2026/11/513767.html'},
-    {c:'MODEL', d:'2026-11-29T22:27', t:'无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力', s:'无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力（来源：量子位）', u:'https://www.qbitai.com/2026/11/513753.html'},
-    {c:'MODEL', d:'2026-11-29T16:08', t:'芒果台拿到了它的大芒果', s:'AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。（来源：钛媒体）', u:'https://www.tmtpost.com/8221795.html'},
   ];
   const TIMELINE = [
+    ['11-30 09:56','AI 热潮推高光网络设备价格，有运营商等交付最久得等一年半'],
+    ['11-30 09:50','Token经济时代，中国云厂商开始分道扬镳'],
+    ['11-30 09:44','中概股“汽陌欢”为何变得非主流，赚钱却不性感？'],
+    ['11-30 09:28','A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来'],
     ['11-30 09:24','芯片制造商 Microchip 宣布有意将数据中心解决方案业务单元拆分上市'],
     ['11-30 08:57','行业在喊数据不够，但 80% 的数据可能死于“只奖励走通”'],
-    ['11-30 08:56','韩国已故“法考满分考生”涉嫌 AI 作弊案新进展：警方将开展数字取证'],
-    ['11-30 08:37','菲尔兹奖得主James Maynard：AI攻克黎曼猜想之后，人类最稀缺的能力变成了什么？'],
-    ['11-30 08:32','早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型'],
-    ['11-30 08:30','Edge AI Daily 早报（11月30日）'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:335613, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:329913, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313024, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237188, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202349, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157517, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155015, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146213, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:335626, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:329929, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313040, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237191, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202363, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157519, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155027, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146219, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
     {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123722, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123084, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123091, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
