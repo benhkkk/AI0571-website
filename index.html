@@ -459,6 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-11-30T14:25', t:'豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」', s:'AI 创作的下个阶段，不只是要更快的生成#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时…（来源：爱范儿）', u:'https://www.ifanr.com/1696167?utm_source=rss&utm_medium=rss&utm_campaign'},
+    {c:'INDUSTRY', d:'2026-11-30T14:00', t:'安森美携手长城电源，共同开发面向下一代 AI 数据中心的先进电源解决方案', s:'半导体企业 onsemi（安森美）今日宣布与长城电源 (Great Wall Power) 开展技术合作，两家企业将共同…（来源：IT之家）', u:'https://www.ithome.com/1/034/406.htm'},
+    {c:'MEDPHARMA', d:'2026-11-30T14:00', t:'《2026年华夏大健康产业发展报告》发布:AI医疗、AI制药与创...', s:'《2026年华夏大健康产业发展报告》发布:AI医疗、AI制药与创...（来源：头条医药AI）', u:'https://www.toutiao.com/article/7713840506370785827/'},
     {c:'MODEL', d:'2026-11-30T13:13', t:'奕境汽车官宣与宇树科技战略合作，消息称机器人将进店帮忙卖车', s:'奕境汽车官方今日宣布，与宇树科技正式成为战略合作伙伴。据IT之家今日早些时候报道，知情人士称，奕境汽车将与宇树科技展开战…（来源：IT之家）', u:'https://www.ithome.com/1/034/397.htm'},
     {c:'HOT', d:'2026-11-30T13:04', t:'AI 数据中心建到家门口，欧洲多地民众抗议', s:'据法新社报道，在爱尔兰小镇纳斯自家的后花园里，路易丝 · 芬尼根（Louise Finnegan）望向一片绿色田野，美国…（来源：IT之家）', u:'https://www.ithome.com/1/034/396.htm'},
     {c:'HOT', d:'2026-11-30T12:54', t:'“AI六小虎”三年考，谁在领跑？谁在掉队的路上？', s:'三年大考结束，谁在领跑？谁在掉队的路上？（来源：钛媒体）', u:'https://www.tmtpost.com/8222619.html'},
@@ -475,30 +478,27 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'FUNDING', d:'2026-11-30T11:47', t:'小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市', s:'2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题…（来源：雷锋网）', u:'https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html'},
     {c:'MODEL', d:'2026-11-30T11:41', t:'范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope', s:'11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源（来源：量子位）', u:'https://www.qbitai.com/2026/11/513820.html'},
     {c:'MODEL', d:'2026-11-30T11:28', t:'奔驰、小鹏、特斯拉相继推出付费功能，欧洲“自动驾驶订阅时代”开启', s:'欧洲开启“自动驾驶订阅时代”。（来源：钛媒体）', u:'https://www.tmtpost.com/8220871.html'},
-    {c:'MEDPHARMA', d:'2026-11-30T11:13', t:'对“AI+药研”的祛魅与求真', s:'对“AI+药研”的祛魅与求真（来源：头条医药AI）', u:'https://www.toutiao.com/article/7713796794685178403/'},
     {c:'MODEL', d:'2026-11-30T11:08', t:'腾讯 AI 原生语音助手 Chatterfly 发布：首发上线四端，鸿蒙版稍后到来', s:'腾讯 AI 原生语音助手 Chatterfly 今日正式发布，号称“能动口绝不动手”。据介绍，腾讯 Chatterfly…（来源：IT之家）', u:'https://www.ithome.com/1/034/342.htm'},
-    {c:'INDUSTRY', d:'2026-11-30T10:59', t:'韩国拟设立 150 亿美元市场稳定基金，AI 芯片板块迎来反弹', s:'据英国《金融时报》报道，周一韩国股市走高，此前数月市场持续震荡，韩国政府正筹备规模 150 亿美元（IT之家注：现汇率约…（来源：IT之家）', u:'https://www.ithome.com/1/034/322.htm'},
-    {c:'MEDPHARMA', d:'2026-11-30T10:57', t:'AI制药浪潮之下，毕得医药锚定创新药上游真实产业机遇', s:'AI制药浪潮之下，毕得医药锚定创新药上游真实产业机遇（来源：头条医药AI）', u:'https://www.toutiao.com/article/7713792751409594899/'},
   ];
   const TIMELINE = [
+    ['11-30 14:25','豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」'],
+    ['11-30 14:00','安森美携手长城电源，共同开发面向下一代 AI 数据中心的先进电源解决方案'],
+    ['11-30 14:00','《2026年华夏大健康产业发展报告》发布:AI医疗、AI制药与创...'],
     ['11-30 13:13','奕境汽车官宣与宇树科技战略合作，消息称机器人将进店帮忙卖车'],
     ['11-30 13:04','AI 数据中心建到家门口，欧洲多地民众抗议'],
     ['11-30 12:54','“AI六小虎”三年考，谁在领跑？谁在掉队的路上？'],
-    ['11-30 12:54','大厂争抢AI购物入口，先被订单泼了一盆冷水'],
-    ['11-30 12:54','个人智能体第一场硬仗打响：带着「记忆」办事，字节“小豆”撕开新战局'],
-    ['11-30 12:29','特朗普称美国证券交易委员会将强制要求用“超级智能”代替“人工智能”'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:335751, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330059, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313133, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237245, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202445, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157545, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155087, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146273, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123755, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123190, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:335770, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330087, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313143, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237259, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202453, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157546, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155098, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146276, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123761, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123204, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
