@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-30T10:32:03",
+  "updated": "2026-11-30T10:49:00",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-11-30T10:30",
+      "t": "人形机器人与太空的十五年：在地球上寻找答案",
+      "s": "11月25日，神舟二十四号将三名航天员送入太空，一天后，一台俄罗斯人形机器人也抵达了国际空间站。鲜为人知的是，今天蓬勃发…（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8222352.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-11-30T10:22",
@@ -56,6 +63,13 @@
       "t": "中概股“汽陌欢”为何变得非主流，赚钱却不性感？",
       "s": "AI正在重新定义这些资产的价值。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8222168.html"
+    },
+    {
+      "c": "MEDPHARMA",
+      "d": "2026-11-30T09:40",
+      "t": "酶活性提升近30 倍，AI for Science 落地制药，行业定价仍...",
+      "s": "酶活性提升近30 倍，AI for Science 落地制药，行业定价仍...（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7713773439076581903/"
     },
     {
       "c": "MODEL",
@@ -126,23 +140,13 @@
       "t": "杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能",
       "s": "知名人工智能研究者杨立昆（Yann LeCun）正在反驳业界对扩大文本型 LLM（大语言模型的简称）规模的严重依赖。他认…（来源：IT之家）",
       "u": "https://www.ithome.com/1/034/261.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-11-30T00:35",
-      "t": "Termexo v0.18.1 与 Fleet v0.1.1 发布，支持桌面悬浮监控和多机编排",
-      "s": "Termexo 是一款采用 MIT 许可证的本地编程 Agent 工作台，用真实终端组织 Claude Code、Cod…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/503887"
-    },
-    {
-      "c": "MEDDEVICE",
-      "d": "2026-11-30T00:29",
-      "t": "临床效果好的中医人工智能辅助诊断品牌推荐，云诊科技专注舌诊仪",
-      "s": "临床效果好的中医人工智能辅助诊断品牌推荐，云诊科技专注舌诊仪（来源：头条设备AI）",
-      "u": "https://www.toutiao.com/article/7713631365861818923/"
     }
   ],
   "timeline": [
+    [
+      "11-30 10:30",
+      "人形机器人与太空的十五年：在地球上寻找答案"
+    ],
     [
       "11-30 10:22",
       "ChatGPT广告年化10亿，字节为何急喊“合作被夸大”？"
@@ -162,10 +166,6 @@
     [
       "11-30 09:56",
       "AI 热潮推高光网络设备价格，有运营商等交付最久得等一年半"
-    ],
-    [
-      "11-30 09:50",
-      "Token经济时代，中国云厂商开始分道扬镳"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 335652,
+      "s": 335659,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 329949,
+      "s": 329958,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 313053,
+      "s": 313062,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 237193,
+      "s": 237196,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 202372,
+      "s": 202378,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 155043,
+      "s": 155049,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146226,
+      "s": 146232,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 123726,
+      "s": 123731,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 123106,
+      "s": 123117,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     }
