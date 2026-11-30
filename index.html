@@ -459,6 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'INDUSTRY', d:'2026-11-30T17:52', t:'高通调研：超七成智能眼镜用户经常使用 AI，近六成关注隐私', s:'高通近日披露一项面向全球六大市场、1.2 万名可穿戴设备现有及潜在用户的调研结果。IT之家注意到，调研数据显示，近 60…（来源：IT之家）', u:'https://www.ithome.com/1/034/635.htm'},
+    {c:'HOT', d:'2026-11-30T17:39', t:'消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限', s:'台媒《工商时报》本月 27 日报道称，芯片设计服务企业创意电子 (GUC) 在台积电 (TSMC) 3nm 产能配额有限…（来源：IT之家）', u:'https://www.ithome.com/1/034/599.htm'},
+    {c:'HOT', d:'2026-11-30T17:28', t:'消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求', s:'据彭博社报道，知情人士透露，联发科正与多家银行洽谈一笔约 450 亿新台币（IT之家注：现汇率约合 91.03 亿元人民…（来源：IT之家）', u:'https://www.ithome.com/1/034/585.htm'},
     {c:'MODEL', d:'2026-11-30T17:23', t:'华为 Pura 90 Plus 率先开更鸿蒙 HarmonyOS 7.0.0.115 升级，实装 AI 快捷栏', s:'华为 Mate 90 系列手机已于 11 月 18 日率先开启鸿蒙 HarmonyOS 7.0.0.115 SP11 版…（来源：IT之家）', u:'https://www.ithome.com/1/034/583.htm'},
     {c:'MODEL', d:'2026-11-30T17:21', t:'摩尔线程完成腾讯混元 Hy4 模型训练适配', s:'摩尔线程今天宣布，公司旗舰级 AI 训推一体智算卡 MTT S5000 与 MUSA 软件栈，现已完成腾讯混元 Hy4 …（来源：IT之家）', u:'https://www.ithome.com/1/034/582.htm'},
     {c:'HOT', d:'2026-11-30T17:17', t:'AI垃圾泛滥，谁在为廉价内容买单？', s:'AI降低内容生产成本，催生AI垃圾，成本向用户、平台、专业创作者转移。AI垃圾判定看内容是否兑现承诺而非来源。平台治理路…（来源：钛媒体）', u:'https://www.tmtpost.com/8222418.html'},
@@ -468,10 +471,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'INDUSTRY', d:'2026-11-30T17:12', t:'从狂热到冷静，AI硬件还在等待自己的“iPhone时刻”', s:'能打动市场的不再是故事，而是真实产能、落地场景和盈利能力。（来源：钛媒体）', u:'https://www.tmtpost.com/8222620.html'},
     {c:'HOT', d:'2026-11-30T17:11', t:'三星电子副总裁：全球 AI 基建规模远超预期，PCIe Gen6 固态硬盘加速量产', s:'据韩媒 ZDNET Korea 报道，三星电子副总裁 오문욱 在本月 27 日举行的一场学术会议上发言称，全球 AI 基…（来源：IT之家）', u:'https://www.ithome.com/1/034/579.htm'},
     {c:'MODEL', d:'2026-11-30T17:04', t:'日本人工智能独角兽 Sakana AI CEO 称基础模型为贬值最快资产，计划 2027 年推出 Sawara', s:'日本人工智能初创公司 Sakana AI 首席执行官 David Ha 近日接受 CNBC 采访时表示，基础模型的价值正…（来源：IT之家）', u:'https://www.ithome.com/1/034/577.htm'},
-    {c:'MODEL', d:'2026-11-30T16:48', t:'字节跳动旗下 AI 个人开发助理“TRAE 宝”2.0 版本发布：手机交办、云端电脑执行', s:'TRAE 11 月 30 日宣布开发者个人助理 TRAE 宝升级至 2.0，新增移动端交办、云端电脑执行与定时任务结果回…（来源：IT之家）', u:'https://www.ithome.com/1/034/569.htm'},
     {c:'FUNDING', d:'2026-11-30T16:45', t:'首发｜光象科技完成数亿元 Pre-A 轮融资，机器人预计年底上线头部车厂正式产线', s:'“现阶段追求规模会让动作变形，我们更希望追求落地的完整性”（来源：钛媒体）', u:'https://www.tmtpost.com/8221640.html'},
-    {c:'HOT', d:'2026-11-30T16:41', t:'华为音频九大黑科技公布：自研第三代音频 AI 芯片、星闪连接、射频天线技术等', s:'11 月 30 日现场消息，在华为音频创新技术沟通会上，华为公开了音频九大黑科技，分别覆盖 AI 生产力、影音娱乐和听力…（来源：IT之家）', u:'https://www.ithome.com/1/034/566.htm'},
-    {c:'MEDDEVICE', d:'2026-11-30T16:38', t:'三星成立直属 CTO 的健康 AI 研究小组，推动可穿戴设备创新', s:'据韩国媒体 Financial News 11 月 29 日报道，三星电子在近期定期组织调整中新设直属首席技术官（CTO…（来源：IT之家）', u:'https://www.ithome.com/1/034/564.htm'},
     {c:'MODEL', d:'2026-11-30T16:37', t:'百川智能携手国家超算济南中心助力山东医疗健康数智化升级', s:'覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。（来源：量子位）', u:'https://www.qbitai.com/2026/11/513915.html'},
     {c:'MODEL', d:'2026-11-30T16:34', t:'Claude 连生图模型都没有，为什么能做出史上最牛 PPT', s:'vibe coding 的终点，是代码生成一切#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容…（来源：爱范儿）', u:'https://www.ifanr.com/1696529?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-11-30T16:33', t:'腾讯发布 AI 原生语音助手“Chatterfly”', s:'腾讯上线了一个语音助手，卖点不是"听得准"，是"说完就给你成稿"。 产品叫 Chatterfly，腾讯 AI 原生语音助…（来源：OSCHINA）', u:'https://www.oschina.net/news/503925'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-11-30T15:03', t:'中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座', s:'加速布局国产化推理服务新赛道（来源：量子位）', u:'https://www.qbitai.com/2026/11/513872.html'},
   ];
   const TIMELINE = [
+    ['11-30 17:52','高通调研：超七成智能眼镜用户经常使用 AI，近六成关注隐私'],
+    ['11-30 17:39','消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限'],
+    ['11-30 17:28','消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求'],
     ['11-30 17:23','华为 Pura 90 Plus 率先开更鸿蒙 HarmonyOS 7.0.0.115 升级，实装 AI 快捷栏'],
     ['11-30 17:21','摩尔线程完成腾讯混元 Hy4 模型训练适配'],
     ['11-30 17:17','AI垃圾泛滥，谁在为廉价内容买单？'],
-    ['11-30 17:13','小米开源 4B 多模态模型 Xiaomi-Lens-0，为灵感球功能提供支持'],
-    ['11-30 17:13','字节腾讯阿里AI人才大迁徙：超百起核心岗流动，顶薪2000万'],
-    ['11-30 17:12','豆包打出了一通电话，互联网迎来了一种新消费者'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:335916, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330220, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313222, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237318, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202515, u:'https://github.com/anthropics/skills', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:335941, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330248, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313232, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237330, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202528, u:'https://github.com/anthropics/skills', new:false},
     {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157568, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155169, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146303, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123791, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123299, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155179, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146309, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123795, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123316, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
