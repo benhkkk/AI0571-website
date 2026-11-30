@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'INDUSTRY', d:'2026-11-30T22:37', t:'苹果与美联社、BBC、CNN 等媒体达成合作，将新闻内容引入 Siri AI 回答', s:'苹果今天宣布与多家新闻出版机构达成商业合作，将新闻内容引入 Siri AI 回答，此次合作将增强 Siri AI 检索互…（来源：IT之家）', u:'https://www.ithome.com/1/034/726.htm'},
     {c:'HOT', d:'2026-11-30T22:15', t:'宇树王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是产业发展的迫切需求', s:'据财联社今天报道，宇树科技董事长、创始人兼 CEO 王兴兴在第九届中国企业论坛上表示，随着 AI 能力不断增强，未来最重…（来源：IT之家）', u:'https://www.ithome.com/1/034/724.htm'},
     {c:'MODEL', d:'2026-11-30T21:29', t:'海盗船与英伟达合作，推出企业级 XR 与 AI 加速计算服务器 Corsair PRO FlexGrid VisionStream', s:'海盗船今日宣布与英伟达展开合作，为企业级 XR 与 AI 部署提供加速计算硬件。此次合作意味着，海盗船旗下 FlexGr…（来源：IT之家）', u:'https://www.ithome.com/1/034/718.htm'},
     {c:'MODEL', d:'2026-11-30T21:06', t:'商务部、海关总署对部分腿式机器人相关物项实施出口管制，12 月 29 日起实施', s:'商务部、海关总署今日发布公告，对部分腿式机器人相关物项实施出口管制，12 月 29 日起正式实施。商务部新闻发言人对此表…（来源：IT之家）', u:'https://www.ithome.com/1/034/714.htm'},
@@ -471,34 +472,33 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-11-30T19:49', t:'DeepSeek 招聘新岗位，加码 AI 智能体开发', s:'DeepSeek 官网招聘信息显示，该公司正在为办公 Agent 和 Computer Use Agent 团队招聘实习…（来源：IT之家）', u:'https://www.ithome.com/1/034/703.htm'},
     {c:'INDUSTRY', d:'2026-11-30T19:46', t:'大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元', s:'大众集团与埃森哲（Accenture）11 月 30 日宣布达成协议，将德国工程服务公司 IAV 转型为 AI 驱动的工…（来源：IT之家）', u:'https://www.ithome.com/1/034/702.htm'},
     {c:'MODEL', d:'2026-11-30T19:18', t:'挑战谷歌和微软：亚马逊 AWS 推出 Quick 办公套件，号称“AI 原生”', s:'据路透社今天报道，亚马逊现已推出 Quick 系列办公软件，包含文字处理软件 Quick Docs、表格工具 Quick…（来源：IT之家）', u:'https://www.ithome.com/1/034/691.htm'},
-    {c:'HOT', d:'2026-11-30T18:59', t:'7999 元：联想 ThinkBook 14 AI 办公本开启预约，酷睿 7 350 处理器', s:'联想 ThinkBook 14 AI 办公本现已在京东上架，售价 7999 元。新品采用英特尔 Wildcat Lake…（来源：IT之家）', u:'https://www.ithome.com/1/034/661.htm'},
     {c:'MODEL', d:'2026-11-30T18:58', t:'FAST 最佳论文得主、微软亚研刘璟，将入职犹他大学，正招募 PhD 和 RA', s:'聚焦 AI Systems、Agent Infrastructure 与 AI for Systems，探索大模型与 A…（来源：雷锋网）', u:'https://www.leiphone.com/category/academic/rmJZq02GgM9YQiAS.html'},
     {c:'INDUSTRY', d:'2026-11-30T18:46', t:'港科大张军：空间智能攻克「看不见的信号」，预测误差降幅达 76.7%', s:'AI 进入物理世界，无线信号也得补上。 作者丨张岂萍 幸丽娟 编辑丨幸丽娟 翻开各大顶会的论文清单，就能看到空间智能这个…（来源：雷锋网）', u:'https://www.leiphone.com/category/academic/5ADg9nrwtl0sHCAe.html'},
-    {c:'MEDPHARMA', d:'2026-11-30T18:21', t:'AI制药，是否存在泡沫?', s:'AI制药，是否存在泡沫?（来源：头条医药AI）', u:'https://www.toutiao.com/article/7713907152716448291/'},
     {c:'FUNDING', d:'2026-11-30T18:13', t:'《流浪地球2》背后的机器人公司IPO ，90 后博士干出全球第一', s:'优艾智合通过港交所聆讯。（来源：钛媒体）', u:'https://www.tmtpost.com/8222972.html'},
     {c:'HOT', d:'2026-11-30T18:12', t:'用AI短剧做投教，国金证券们忙着“打捞海水过滤器”', s:'比研报更有效。（来源：钛媒体）', u:'https://www.tmtpost.com/8223090.html'},
     {c:'INDUSTRY', d:'2026-11-30T17:32', t:'空调巨头涌向AI机房，液冷市场要变天了？', s:'过去几十年，格力、美的、海尔最擅长的一件事，是让人们生活得更凉快。如今，这些空调巨头开始琢磨另一件事：如何让高速运转的A…（来源：雷锋网）', u:'https://www.leiphone.com/category/weiwu/FVNc10tdKoJ2UYZc.html'},
     {c:'HOT', d:'2026-11-30T16:52', t:'70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时', s:'70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时（来源：量子位）', u:'https://www.qbitai.com/2026/11/513919.html'},
+    {c:'HOT', d:'2026-11-30T16:40', t:'阿里Accio启动品牌AI共建：120余家品牌举手加入，共建全球增长方案', s:'对品牌企业而言，当下AI应用的难点已经不是“有没有工具”，而是能否真正对业务起到增长实效。 昨日，在分众2026年品牌高…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/KF7WUEOJcvm8gAxU.html'},
   ];
   const TIMELINE = [
+    ['11-30 22:37','苹果与美联社、BBC、CNN 等媒体达成合作，将新闻内容引入 Siri AI 回答'],
     ['11-30 22:15','宇树王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是产业发展的迫切需求'],
     ['11-30 21:29','海盗船与英伟达合作，推出企业级 XR 与 AI 加速计算服务器 Corsair PRO FlexGrid VisionStream'],
     ['11-30 21:06','商务部、海关总署对部分腿式机器人相关物项实施出口管制，12 月 29 日起实施'],
     ['11-30 20:45','我国发布伦理指引规范智能机器人研发，明确以人为本等 5 项基本原则'],
     ['11-30 20:33','AI巨头“做药”，想治好谁的病?'],
-    ['11-30 20:27','美团与字节豆包必有一战'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:336124, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330428, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313374, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237403, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202620, u:'https://github.com/anthropics/skills', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:336145, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330451, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313388, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237417, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202630, u:'https://github.com/anthropics/skills', new:false},
     {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157595, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155282, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146347, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123858, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123435, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155289, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146351, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123867, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123448, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
