@@ -459,7 +459,11 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-01T18:51', t:'具身智能挤了一年泡沫，还剩什么？', s:'已有30家公司倒下，接下来只会更多。（来源：钛媒体）', u:'https://www.tmtpost.com/8224024.html'},
+    {c:'MODEL', d:'2026-12-01T18:38', t:'蚂蚁灵波掉下来的85%', s:'大语言模型走完百模大战用了一年多时间，具身智能的收敛只会更慢、更贵。（来源：钛媒体）', u:'https://www.tmtpost.com/8216474.html'},
     {c:'INDUSTRY', d:'2026-12-01T18:19', t:'以放量定义增长，2026年度AIGC行业四大标杆榜单重磅揭晓', s:'2026年11月26日，由杭州市良渚新城管理委员会指导，极新主办，水母智能、致趣百川、北航杭研院概念验证中心、良渚芯云影…（来源：OSCHINA）', u:'https://www.oschina.net/news/503960'},
+    {c:'MODEL', d:'2026-12-01T18:07', t:'助力 AI 管控：英伟达推出 Model Risk Bench 模型风险评估套件', s:'英伟达宣布推出 Model Risk Bench 工具集。该项目基于英伟达与微软此前在风险管理和模型评估领域的联合研究成…（来源：IT之家）', u:'https://www.ithome.com/1/035/210.htm'},
+    {c:'MODEL', d:'2026-12-01T18:06', t:'英伟达推出 GeoNeMo 地理空间开源工具包，利用 AI 智能体加速卫星数据分析速度', s:'英伟达宣布推出全新开源工具包 GeoNeMo，该工具包旨在帮助开发者构建地理空间基础模型和 AI 智能体，加快卫星数据分…（来源：IT之家）', u:'https://www.ithome.com/1/035/209.htm'},
     {c:'INDUSTRY', d:'2026-12-01T18:04', t:'国产算力2026：告别“堆卡”，国产算力在焦虑中换了一套算法', s:'国产算力的下一站：生态与调优。（来源：钛媒体）', u:'https://www.tmtpost.com/8223860.html'},
     {c:'HOT', d:'2026-12-01T17:55', t:'消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND', s:'据韩媒报道，三星电子正开发面向端侧 AI 的下一代存储解决方案 zNAND-O，计划采用拥有 400 层以上堆叠结构的 …（来源：IT之家）', u:'https://www.ithome.com/1/035/201.htm'},
     {c:'MODEL', d:'2026-12-01T17:54', t:'英伟达下一代 GeForce RTX 60“Rubin”显卡初现曙光，涉及 GR202~206 芯片', s:'爆料者 kopite7kimi 今日透露，英伟达内部已经开始商议讨论下一代“Rubin”系列 GeForce 显卡的发布…（来源：IT之家）', u:'https://www.ithome.com/1/035/199.htm'},
@@ -471,34 +475,30 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'FUNDING', d:'2026-12-01T17:18', t:'佰维存储：力争 2027 年度 AI 新兴端侧存储业务营业收入不低于 100 亿元', s:'据财联社今天报道，佰维存储发布投资者关系活动记录表公告，称公司将持续加强技术创新和市场拓展，提升高附加值产品收入贡献，力…（来源：IT之家）', u:'https://www.ithome.com/1/035/171.htm'},
     {c:'HOT', d:'2026-12-01T17:08', t:'后 AI 时代，创造力即生产力', s:'当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更…（来源：爱范儿）', u:'https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-01T17:07', t:'uya-agent 1.0.0：进入内置 tmux 与真 tty 时代', s:'uya-agent 是一个单文件的编程 Agent：一个静态 ELF，不要 node、python、glibc 和容器…（来源：OSCHINA）', u:'https://www.oschina.net/news/503959'},
-    {c:'MODEL', d:'2026-12-01T17:04', t:'摩尔线程张建中：预计年内推出基于“花港”架构的全功能 GPU 产品', s:'据《科创板日报》报道，摩尔线程董事长、总经理张建中今日在业绩会上表示，预计年内推出基于“花港”架构的全功能 GPU 产品…（来源：IT之家）', u:'https://www.ithome.com/1/035/164.htm'},
-    {c:'MODEL', d:'2026-12-01T16:20', t:'魅族 PANDAER 联合豆小宝推出“Pocket AI 终端”：主打儿童使用，众筹价 799 元', s:'魅族 PANDAER 联合豆小宝宣布推出一款“Pocket AI 终端”，该产品可以看作一款加上 AI 功能的儿童手表…（来源：IT之家）', u:'https://www.ithome.com/1/035/078.htm'},
     {c:'HOT', d:'2026-12-01T16:10', t:'AI杀入小红书：不出门、花9块6，“AI探店博主”是怎么悄悄起号赚钱的？', s:'探店到底要不要真实？（来源：钛媒体）', u:'https://www.tmtpost.com/8223342.html'},
     {c:'HOT', d:'2026-12-01T15:11', t:'豆包工作独家接入即梦插件，上下文直接调用，视听创作全流程更顺畅', s:'11月30日，豆包工作官宣独家接入“即梦插件”与“即梦短剧创作插件”。用户在豆包工作中处理文档、剧本及参考资料时，无需再…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/b3kSubkM8CAMahIS.html'},
     {c:'MODEL', d:'2026-12-01T15:08', t:'TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管', s:'11 月 30 日，字节跳动旗下 AI 开发工具 TRAE 内置个人开发助理 “TRAE 宝”升级为 2.0 版本。新版…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html'},
-    {c:'HOT', d:'2026-12-01T15:05', t:'AI留给密码学的时间不多了', s:'密码学家防了量子计算机这么多年，AI先赶上来了（来源：钛媒体）', u:'https://www.tmtpost.com/8223349.html'},
     {c:'HOT', d:'2026-12-01T14:55', t:'少年AI终端：在儿童手表和智能手机间劈开全新赛道', s:'《扩大消费“十五五”规划》明确将智能穿戴列入扩大数字产品消费、增加新一代智能终端有效供给的重点领域。IDC数据显示，国内…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/Khyc7evyhxY4fdqn.html'},
-    {c:'MODEL', d:'2026-12-01T14:37', t:'腿式机器人突遭出口管制：高端机型直接出海受限 头部厂商面临合规大考', s:'这不仅是一次技术清单的例行更新，更意味着中国高端机器人产业将从单纯的商业扩张，步入兼顾全球化市场与国家安全合规的阶段。（来源：钛媒体）', u:'https://www.tmtpost.com/8223700.html'},
   ];
   const TIMELINE = [
+    ['12-01 18:51','具身智能挤了一年泡沫，还剩什么？'],
+    ['12-01 18:38','蚂蚁灵波掉下来的85%'],
     ['12-01 18:19','以放量定义增长，2026年度AIGC行业四大标杆榜单重磅揭晓'],
+    ['12-01 18:07','助力 AI 管控：英伟达推出 Model Risk Bench 模型风险评估套件'],
+    ['12-01 18:06','英伟达推出 GeoNeMo 地理空间开源工具包，利用 AI 智能体加速卫星数据分析速度'],
     ['12-01 18:04','国产算力2026：告别“堆卡”，国产算力在焦虑中换了一套算法'],
-    ['12-01 17:55','消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND'],
-    ['12-01 17:54','英伟达下一代 GeForce RTX 60“Rubin”显卡初现曙光，涉及 GR202~206 芯片'],
-    ['12-01 17:39','阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片'],
-    ['12-01 17:35','逐际动力创始人张巍：具身智能不可能由少数企业通吃，规模化至少要等到 2028 年'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:336710, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:331209, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313993, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237652, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202995, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157701, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155637, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:336735, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:331236, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:314011, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237656, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203006, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157705, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155651, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146464, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124100, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123876, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124106, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123892, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
