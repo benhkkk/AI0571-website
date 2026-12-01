@@ -459,7 +459,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
-    {c:'HOT', d:'2026-12-02T05:01', t:'热到融化的城市、十年后的自己、一条街的一千年：MAGI-2 上手实测', s:'热到融化的城市、十年后的自己、一条街的一千年：MAGI-2 上手实测（来源：雷锋网）', u:'https://www.leiphone.com/category/yanxishe/znbtdWKqJWRPSoWT.html'},
     {c:'MODEL', d:'2026-12-01T23:03', t:'万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”', s:'“造车不是主要瓶颈了”（来源：量子位）', u:'https://www.qbitai.com/2026/12/514312.html'},
     {c:'MODEL', d:'2026-12-01T22:28', t:'上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降', s:'科沃斯 2025 年 4 月发布了科沃斯地宝 mini 2，水箱版定价 2199 元，上下水版定价 2999 元。今日上…（来源：IT之家）', u:'https://www.ithome.com/1/035/352.htm'},
     {c:'INDUSTRY', d:'2026-12-01T22:27', t:'梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验', s:'梅赛德斯-奔驰今日宣布与 Meta 达成战略合作，将 AI 眼镜体验整合至奔驰汽车。IT之家了解到，奔驰和 Meta 将…（来源：IT之家）', u:'https://www.ithome.com/1/035/348.htm'},
@@ -479,26 +478,27 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-01T18:30', t:'自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry', s:'车上做决定和车下改模型，可以沿着同一条记录往回查（来源：量子位）', u:'https://www.qbitai.com/2026/12/514239.html'},
     {c:'MODEL', d:'2026-12-01T18:30', t:'既做智能体又造机器人，树根科技在下一盘什么棋？', s:'图注：树根科技平衡重无人叉车亮相上海宝马展好家伙，这么猛了吗？走进三一重起宁乡产业园的起重机臂架焊接车间，弧光闪烁、火花…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html'},
     {c:'INDUSTRY', d:'2026-12-01T18:19', t:'以放量定义增长，2026年度AIGC行业四大标杆榜单重磅揭晓', s:'2026年11月26日，由杭州市良渚新城管理委员会指导，极新主办，水母智能、致趣百川、北航杭研院概念验证中心、良渚芯云影…（来源：OSCHINA）', u:'https://www.oschina.net/news/503960'},
+    {c:'INDUSTRY', d:'2026-12-01T18:04', t:'国产算力2026：告别“堆卡”，国产算力在焦虑中换了一套算法', s:'国产算力的下一站：生态与调优。（来源：钛媒体）', u:'https://www.tmtpost.com/8223860.html'},
   ];
   const TIMELINE = [
-    ['12-02 05:01','热到融化的城市、十年后的自己、一条街的一千年：MAGI-2 上手实测'],
     ['12-01 23:03','万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”'],
     ['12-01 22:28','上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降'],
     ['12-01 22:27','梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验'],
     ['12-01 22:18','《纽约时报》要求旗下摄影师不要用 Photoshop 2027，担忧 AI 功能影响新闻照片真实性'],
     ['12-01 22:03','Nothing 详解 Ear (note) 耳机配套应用程序 Essential：支持 AI 转录与 MCP 连接器'],
+    ['12-01 21:51','华为 HarmonyOS 7 系统 AI 快捷栏折叠屏、平板适配效果抢先看，默认位于桌面底部区域右侧'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:337091, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330479, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:314451, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237798, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203203, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157779, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155841, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146506, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124211, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:124112, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:337105, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330494, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:314466, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237802, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203215, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157781, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155844, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146507, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124217, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:124120, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
