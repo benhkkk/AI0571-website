@@ -459,7 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
-    {c:'MODEL', d:'2026-12-01T08:20', t:'与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道', s:'黄仁勋预计缺席 GTC 大会，与国会听证撞期 11 月 30 日，据外媒报道，英伟达首席执行官黄仁勋正面临重返岗位后的首…（来源：极客公园）', u:'http://www.geekpark.net/news/374705'},
+    {c:'INDUSTRY', d:'2026-12-01T08:35', t:'Edge AI Daily 早报（12月1日）', s:'OpenAI回应Anthropic提出的前沿AI发展节奏与立法方案，主张以能力阈值、可监测性和共享安全标准推进，跨实验室…（来源：钛媒体）', u:'https://www.tmtpost.com/8223682.html'},
+    {c:'HOT', d:'2026-12-01T08:33', t:'把算力部署到水上，三星重工业瞄准全球首个大型浮式数据中心订单', s:'据彭博社今天（1 日）凌晨报道，韩国造船企业三星重工业有望拿下美国首个大型浮式数据中心项目订单。在数据中心面临的反对压力…（来源：IT之家）', u:'https://www.ithome.com/1/034/787.htm'},
     {c:'HOT', d:'2026-12-01T08:13', t:'苹果称 OpenAI 涉嫌窃取其至少 481 项商业机密，而且这个数字只是“冰山一角”', s:'据彭博社报道，苹果公司已经查实至少 481 项其声称被 OpenAI 通过挖角窃取的商业秘密，这家 iPhone 厂商在…（来源：IT之家）', u:'https://www.ithome.com/1/034/783.htm'},
     {c:'MODEL', d:'2026-12-01T08:02', t:'早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价', s:'· Google 承认误封开发者账号，将扩大短信自助解封范围 · Cursor 桌面版更名为 Grok Build · …（来源：爱范儿）', u:'https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'HOT', d:'2026-12-01T07:57', t:'前以色列军官创办初创企业，用 AI+ 卫星影像技术提前识别建筑、桥梁坍塌风险', s:'阿米特 · 赫尔曼（Amit Hellman）和德罗尔 · 沙尔夫（Dror Sharf）都曾在以色列军队服役约六年，负…（来源：IT之家）', u:'https://www.ithome.com/1/034/776.htm'},
@@ -469,36 +470,35 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-01T07:23', t:'Anthropic 发布格密码理论论文，称尚未对现实安全系统构成威胁', s:'今天，Anthropic 宣布发布一组格密码理论论文。格密码依靠极高复杂度的数学难题实现数据加密，这类难题原本被认为就算…（来源：IT之家）', u:'https://www.ithome.com/1/034/768.htm'},
     {c:'MODEL', d:'2026-12-01T07:20', t:'【钛晨报】中国发布伦理指引规范智能机器人研发；中国对部分腿式机器人相关物项实施出口管制；大摩最新发声：新一轮上涨行情开启，应提高周期股以及高风险股票配置比例', s:'生物制造产业发展“十五五”规划发布；品胜旗舰店已下架全部充电宝；奈雪的茶回应网传创始人资不抵税：为不实信息；腾讯混元研究…（来源：钛媒体）', u:'https://www.tmtpost.com/8223572.html'},
     {c:'HOT', d:'2026-12-01T07:14', t:'英国首相伯纳姆证实：养老金部门网络攻击由 AI 助力实施', s:'英国首相安迪 · 伯纳姆（Andy Burnham）确认，针对英国福利与养老金部门的网络攻击，很可能是借助 AI 工具实…（来源：IT之家）', u:'https://www.ithome.com/1/034/765.htm'},
-    {c:'MODEL', d:'2026-12-01T07:11', t:'苹果 iOS 27.3 开发者预览版 Beta 3 发布：Siri AI 解锁视频新能力', s:'苹果今天（12 月 1 日）推送 iOS / iPadOS 27.3 Beta 3 开发者预览版，距离 Beta 2 更…（来源：IT之家）', u:'https://www.ithome.com/1/034/764.htm'},
     {c:'MODEL', d:'2026-12-01T06:16', t:'刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了', s:'「我们宁愿永远不构建超级智能，也不愿以牺牲人类对自身未来的控制权为代价构建它。」#欢迎关注爱范儿官方微信公众号：爱范儿（…（来源：爱范儿）', u:'https://www.ifanr.com/1696778?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'INDUSTRY', d:'2026-11-30T22:43', t:'请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕', s:'11月28日，WISE2026商业之王大会在北京亦庄收官。（来源：量子位）', u:'https://www.qbitai.com/2026/11/513962.html'},
-    {c:'MODEL', d:'2026-11-30T22:14', t:'腾讯想对豆包，再来一次「偷袭珍珠港」', s:'头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念…（来源：极客公园）', u:'http://www.geekpark.net/news/374702'},
-    {c:'MODEL', d:'2026-11-30T22:10', t:'GLM-5.4 实测：Loop 给大模型带来了什么', s:'头图来源：智谱 近日，智谱发布了新一代旗舰大模型 GLM-5.4。这一次，模型迭代的逻辑和过去有所不同。 前两年，每一代…（来源：极客公园）', u:'http://www.geekpark.net/news/374703'},
-    {c:'MODEL', d:'2026-11-30T22:05', t:'体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新', s:'头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开…（来源：极客公园）', u:'http://www.geekpark.net/news/374701'},
     {c:'HOT', d:'2026-11-30T21:20', t:'「机器人黑手党」要来了，这群从 DeepMind 出走的人，正在搅动硅谷', s:'DeepMind凭RT-2、PaLM-E等核心项目，汇聚了一批对VLA范式有底层创新的研究者，已成具身智能领域不可忽视的…（来源：雷锋网）', u:'https://www.leiphone.com/category/robot/UkImYjWVGQylI4iz.html'},
-    {c:'HOT', d:'2026-11-30T20:52', t:'全世界的密码学专家，被 AI 吓「应激」了', s:'作者｜桦林舞王 编辑｜靖宇 过去三十年，全球密码学家和金融机构一直悬着一把剑，叫量子计算。但造出大型容错量子计算机的物理…（来源：极客公园）', u:'http://www.geekpark.net/news/374698'},
     {c:'MEDPHARMA', d:'2026-11-30T20:33', t:'AI巨头“做药”，想治好谁的病?', s:'AI巨头“做药”，想治好谁的病?（来源：头条医药AI）', u:'https://www.toutiao.com/article/7713756037551096346/'},
     {c:'HOT', d:'2026-11-30T20:27', t:'美团与字节豆包必有一战', s:'外卖战之后，在AI对话框里重开一局。（来源：钛媒体）', u:'https://www.tmtpost.com/8222323.html'},
+    {c:'MODEL', d:'2026-11-30T20:27', t:'牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态', s:'AI 新故事，得借 DeepSeek 来圆。（来源：钛媒体）', u:'https://www.tmtpost.com/8222638.html'},
+    {c:'MODEL', d:'2026-11-30T20:17', t:'腾讯发布语音助手，AI下半场，大家都不敲键盘了？', s:'假如有一天，新的工具足以接住与人类自然思维流速相匹配的脑力，体验将大不一样。（来源：钛媒体）', u:'https://www.tmtpost.com/8222934.html'},
+    {c:'HOT', d:'2026-11-30T20:06', t:'三星首款人形机器人曝光：灵巧手复用折叠屏铰链工艺', s:'三星亮首款自研人形机器人原型，拟2027CES公开。（来源：钛媒体）', u:'https://www.tmtpost.com/8222781.html'},
+    {c:'MODEL', d:'2026-11-30T18:58', t:'FAST 最佳论文得主、微软亚研刘璟，将入职犹他大学，正招募 PhD 和 RA', s:'聚焦 AI Systems、Agent Infrastructure 与 AI for Systems，探索大模型与 A…（来源：雷锋网）', u:'https://www.leiphone.com/category/academic/rmJZq02GgM9YQiAS.html'},
   ];
   const TIMELINE = [
-    ['12-01 08:20','与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道'],
+    ['12-01 08:35','Edge AI Daily 早报（12月1日）'],
+    ['12-01 08:33','把算力部署到水上，三星重工业瞄准全球首个大型浮式数据中心订单'],
     ['12-01 08:13','苹果称 OpenAI 涉嫌窃取其至少 481 项商业机密，而且这个数字只是“冰山一角”'],
     ['12-01 08:02','早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价'],
     ['12-01 07:57','前以色列军官创办初创企业，用 AI+ 卫星影像技术提前识别建筑、桥梁坍塌风险'],
     ['12-01 07:46','从提出构想到试验分析，AI 已能自主推进化学发现'],
-    ['12-01 07:34','谷歌让步：用户不用再为了阻止 AI 训练而关闭搜索历史记录功能'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:336412, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330807, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313685, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237526, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202814, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157645, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155447, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146415, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123988, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123616, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:336424, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330827, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:313695, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237527, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:202820, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157647, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155454, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146418, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:123993, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:123625, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
