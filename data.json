@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-01T20:02:29",
+  "updated": "2026-12-01T20:31:47",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-01T20:01",
+      "t": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
+      "s": "作者｜ Moonshot 编辑｜郑玄 这是我第三次体验 AI 视频创作工具 LibTV，这一次，我拿它来玩梗了。 第一次…（来源：极客公园）",
+      "u": "http://www.geekpark.net/news/374751"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-01T19:50",
+      "t": "英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线",
+      "s": "英伟达今日在华盛顿 GTC 大会上宣布扩展其开源模型阵容，Nemotron 4 系列的首款模型 Nemotron 4 S…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/035/306.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-01T19:40",
@@ -42,6 +56,13 @@
       "t": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
       "s": "车上做决定和车下改模型，可以沿着同一条记录往回查（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/514239.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-01T18:30",
+      "t": "既做智能体又造机器人，树根科技在下一盘什么棋？",
+      "s": "图注：树根科技平衡重无人叉车亮相上海宝马展好家伙，这么猛了吗？走进三一重起宁乡产业园的起重机臂架焊接车间，弧光闪烁、火花…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html"
     },
     {
       "c": "INDUSTRY",
@@ -119,30 +140,17 @@
       "t": "逐际动力创始人张巍：具身智能不可能由少数企业通吃，规模化至少要等到 2028 年",
       "s": "11 月 30 日，在首届 AI 开放日上，逐际动力创始人张巍提出一个反共识判断：当前具身智能产业的瓶颈更多在技能，而不…（来源：IT之家）",
       "u": "https://www.ithome.com/1/035/186.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-01T17:30",
-      "t": "谷歌 Antigravity 为所有用户重置 Gemini 额度，允许从其他智能体框架调用 AGY",
-      "s": "谷歌 Antigravity 负责人 Varun Mohan 今日在 X 平台上宣布，Antigravity（简称 AG…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/035/177.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-01T17:25",
-      "t": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "s": "梗图、论文、CAD工程图全能重绘，还能拆开改（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/514133.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-01T17:08",
-      "t": "后 AI 时代，创造力即生产力",
-      "s": "当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更…（来源：爱范儿）",
-      "u": "https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "timeline": [
+    [
+      "12-01 20:01",
+      "在手机上做 AI 视频，LibTV APP 真让我玩爽了"
+    ],
+    [
+      "12-01 19:50",
+      "英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线"
+    ],
     [
       "12-01 19:40",
       "AI“掏空”消费电子"
@@ -158,14 +166,6 @@
     [
       "12-01 18:51",
       "具身智能挤了一年泡沫，还剩什么？"
-    ],
-    [
-      "12-01 18:38",
-      "蚂蚁灵波掉下来的85%"
-    ],
-    [
-      "12-01 18:30",
-      "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 336774,
+      "s": 336798,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 331279,
+      "s": 331303,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 314051,
+      "s": 314080,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 237670,
+      "s": 237678,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 203024,
+      "s": 203035,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 157709,
+      "s": 157717,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 155668,
+      "s": 155683,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146471,
+      "s": 146477,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124116,
+      "s": 124126,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 123910,
+      "s": 123921,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     }
