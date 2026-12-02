@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-02T22:24', t:'Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体', s:'亚马逊 AWS 今天宣布，Amazon Bedrock 现已联合 Anthropic 推出 Claude Managed…（来源：IT之家）', u:'https://www.ithome.com/1/036/008.htm'},
     {c:'MEDPHARMA', d:'2026-12-02T22:15', t:'腾讯的AI制药阳谋', s:'腾讯的AI制药阳谋（来源：头条医药AI）', u:'https://www.toutiao.com/article/7714709393996120602/'},
     {c:'MODEL', d:'2026-12-02T21:57', t:'字节：近期火山 AI 版权商业化平台会上架近百个 IP，如李连杰及其经典动作电影、英皇金曲 MV、TVB 经典电视剧、动漫等', s:'字节火山引擎今日宣布，火山 AI 版权商业化平台正式推出“版权安全沙箱”。据介绍，企业可以基于 Seedance、See…（来源：IT之家）', u:'https://www.ithome.com/1/036/003.htm'},
     {c:'MODEL', d:'2026-12-02T21:55', t:'官方 CLI 钓鱼提示词注入？阿里云回应称将优化风控策略、仅用于恶意利用确凿场景', s:'昨日有开发者发现，阿里云官方 CLI 向 AI Agent 返回疑似提示词注入内容，试图诱导 AI 上报用户隐私信息。对…（来源：IT之家）', u:'https://www.ithome.com/1/036/002.htm'},
@@ -467,38 +468,37 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-02T19:46', t:'JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化', s:'JetBrains 首席执行官基里尔 · 斯克里甘今日发布公开信，宣布推出自愿离职与支持计划，符合条件的员工可接受离职补…（来源：IT之家）', u:'https://www.ithome.com/1/035/957.htm'},
     {c:'MEDDEVICE', d:'2026-12-02T19:46', t:'填补多项空白!解码北京医疗器械检验硬核实力', s:'填补多项空白!解码北京医疗器械检验硬核实力（来源：头条设备AI）', u:'https://www.toutiao.com/article/7714671396474864162/'},
     {c:'MEDPHARMA', d:'2026-12-02T19:14', t:'谷歌 DeepMind 开源细胞反应预测模型“CellGemma”', s:'Google DeepMind 推出了新的开源模型，用来预测细胞对药物的反应。它做到的成果是：在一个实验室里，用算法找出…（来源：OSCHINA）', u:'https://www.oschina.net/news/504003/google-deepmind-cellgemma'},
-    {c:'MODEL', d:'2026-12-02T19:07', t:'5999 → 4499 元：努比亚 NaviX Ultra 第二代豆包手机直降，赠百万安全保障服务', s:'努比亚 NaviX Ultra 手机今日正式发布，也就是大家俗称的第二代豆包手机。售价 5999 元起，首发国补到手价 …（来源：IT之家）', u:'https://www.ithome.com/1/035/929.htm'},
-    {c:'HOT', d:'2026-12-02T18:23', t:'75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩', s:'robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。 作者丨齐铖湧 编辑…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html'},
+    {c:'HOT', d:'2026-12-02T19:07', t:'5999 → 4499 元：努比亚 NaviX Ultra 第二代豆包手机直降，赠百万安全保障服务', s:'努比亚 NaviX Ultra 手机（第二代豆包手机）售价 5999 元起，首发国补到手价 5499 元起。今日京东直降…（来源：IT之家）', u:'https://www.ithome.com/1/035/929.htm'},
     {c:'INDUSTRY', d:'2026-12-02T18:14', t:'携程 CEO 孙洁：来自 AI 相关渠道的流量和预订量正快速增长', s:'据新浪财经报道，携程 CEO 孙洁今日在公司财报业绩会上透露，携程来自 AI 相关渠道的流量和预订量正在快速增长。孙洁表…（来源：IT之家）', u:'https://www.ithome.com/1/035/845.htm'},
     {c:'HOT', d:'2026-12-02T18:14', t:'黄仁勋的女婿Nico Caprez：一把锋利的瑞士军刀', s:'要让英伟达从一家芯片公司变成 AI 基础设施的规则制定者，就需要有人去做那些最脏、最险、最不能被放在台面上的事。这个人不…（来源：钛媒体）', u:'https://www.tmtpost.com/8226288.html'},
-    {c:'MODEL', d:'2026-12-02T18:10', t:'小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1', s:'小米今日发布 Xiaomi-Robotics-U1：面向具身智能，将基于机器人状态的多视角场景生成，与基于指令的通用多视…（来源：IT之家）', u:'https://www.ithome.com/1/035/837.htm'},
     {c:'HOT', d:'2026-12-02T18:06', t:'以前修图靠手艺，现在还能靠小艺？', s:'带上 AI 摄影搭子小艺，开启一天广州街拍。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第…（来源：爱范儿）', u:'https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'HOT', d:'2026-12-02T18:03', t:'前安克CMO海外淘金，卖了百万后，“钱景”在哪？', s:'从赚硬件的钱到赚软件的钱，看起来只隔着一个AI，做起来却是两门完全不同的生意。（来源：钛媒体）', u:'https://www.tmtpost.com/8225727.html'},
     {c:'MODEL', d:'2026-12-02T17:59', t:'这款编程 Agent 为了优化体验，专门开发“定制”字体 OpenMono', s:'一个等宽字体，90 种样式、9 个字重、5 种宽度、55 个代码连字，免费开源。 OpenMono 由 Anomaly …（来源：OSCHINA）', u:'https://www.oschina.net/news/504002'},
     {c:'HOT', d:'2026-12-02T17:57', t:'AI四周年，人类在焦虑什么？', s:'红利和困境并存。（来源：钛媒体）', u:'https://www.tmtpost.com/8226200.html'},
     {c:'HOT', d:'2026-12-02T17:56', t:'巴菲特给AI时代留下的最扎心一课', s:'复制知识，不等于复制能力。（来源：钛媒体）', u:'https://www.tmtpost.com/8226128.html'},
     {c:'MODEL', d:'2026-12-02T17:56', t:'大模型研发要放缓？两派吵起来了', s:'两大巨头打的好算盘。（来源：钛媒体）', u:'https://www.tmtpost.com/8226096.html'},
-    {c:'MEDPHARMA', d:'2026-12-02T17:56', t:'虚拟细胞，AI制药的新战场', s:'虚拟细胞，AI制药的新战场（来源：头条医药AI）', u:'https://www.toutiao.com/article/7714643198957650467/'},
+    {c:'HOT', d:'2026-12-02T17:44', t:'这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志', s:'是智能怀表，还是电子宠物？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign'},
+    {c:'MODEL', d:'2026-12-02T17:01', t:'阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」', s:'旗舰模型也要卷能效比#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign'},
   ];
   const TIMELINE = [
+    ['12-02 22:24','Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体'],
     ['12-02 22:15','腾讯的AI制药阳谋'],
     ['12-02 21:57','字节：近期火山 AI 版权商业化平台会上架近百个 IP，如李连杰及其经典动作电影、英皇金曲 MV、TVB 经典电视剧、动漫等'],
     ['12-02 21:55','官方 CLI 钓鱼提示词注入？阿里云回应称将优化风控策略、仅用于恶意利用确凿场景'],
     ['12-02 21:46','英特尔 Iron Rapids 至强处理器曝光：陈立武新成立团队开发，预计 2029 年推出'],
     ['12-02 21:01','机械革命星耀 15 柔光版轻薄本上架：AI 9 H 365，到手价 5949.15 元'],
-    ['12-02 19:46','JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:337632, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:331099, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:314989, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237992, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203519, u:'https://github.com/anthropics/skills', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:337655, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:331120, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:315022, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237998, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203527, u:'https://github.com/anthropics/skills', new:false},
     {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157867, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156147, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146578, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:124480, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124384, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156159, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146581, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:124493, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124393, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
