@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-02T17:01:44",
+  "updated": "2026-12-02T17:31:53",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-02T17:16",
+      "t": "消息称三星人形机器人将采用双电池组设计，续航 2-4 小时",
+      "s": "据韩媒 The Elec 今天报道，业内人士透露，三星电子计划明年推出的人形机器人将采用双电池组设计，电芯将由三星 SD…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/035/803.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-02T17:12",
+      "t": "阿里云升级 AgentCore 并推出多款新工具，每单交付耗时降低约 75%",
+      "s": "12 月 2 日，阿里云在上海举行“码上 2027”大会，宣布升级企业级 Agent 构建与治理平台 AgentCore…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/035/801.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-02T17:01",
+      "t": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+      "s": "旗舰模型也要卷能效比#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）",
+      "u": "https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-02T16:59",
@@ -119,30 +140,21 @@
       "t": "魅族回应新机入网：为 AI 端侧产品“AI 小方块”，尚在系统测试阶段",
       "s": "魅族有一款新机于今年 11 月入网，型号 M2621Q，支持 4G 网络，机型未知。据蓝鲸新闻今日报道，魅族方面回应称…（来源：IT之家）",
       "u": "https://www.ithome.com/1/035/712.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-02T15:48",
-      "t": "剑桥大学研究：AI 辅导学生掌握难题表现不及人类教师",
-      "s": "当地时间 11 月 30 日，据外媒 Phys.org 报道，一项发表于《英国教育技术学杂志》的研究发现，AI 辅导工具…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/035/709.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-02T15:30",
-      "t": "工信部：开展“智赋万企”人工智能赋能中小企业全国行活动",
-      "s": "工业和信息化部办公厅今日发布关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知。IT之家注意到，该通知提出，到 2…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/035/671.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-02T15:27",
-      "t": "所有人都用 AI 作弊，这家公司干脆要求技术面试时必须用 AI",
-      "s": "一家 AI 创业公司把考核应聘者的“远程技术测试”环节取消了，理由很直接：\"所有人都在这上面作弊。\" 说这话的是 War…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/503996"
     }
   ],
   "timeline": [
+    [
+      "12-02 17:16",
+      "消息称三星人形机器人将采用双电池组设计，续航 2-4 小时"
+    ],
+    [
+      "12-02 17:12",
+      "阿里云升级 AgentCore 并推出多款新工具，每单交付耗时降低约 75%"
+    ],
+    [
+      "12-02 17:01",
+      "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」"
+    ],
     [
       "12-02 16:59",
       "百度开源 0.5B 参数的小模型，能把任何图片重画成可编辑的 SVG 矢量图"
@@ -154,18 +166,6 @@
     [
       "12-02 16:38",
       "产品还在试产，ERP 却要先行：一家智能机器人企业这样“先发制人”"
-    ],
-    [
-      "12-02 16:37",
-      "华强北B300整机喊到2400万元前夜，DeepSeek摊开了国产推理算力的经济账"
-    ],
-    [
-      "12-02 16:36",
-      "Agent抢了模型和芯片的风头：亚马逊云科技在re:Invent 2026全栈重构"
-    ],
-    [
-      "12-02 16:34",
-      "礼来不死心!10亿美元再押AI制药，上次合作0产出"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 337423,
+      "s": 337443,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 330880,
+      "s": 330907,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 314815,
+      "s": 314825,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 237918,
+      "s": 237922,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 203411,
+      "s": 203424,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 157830,
+      "s": 157836,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 156030,
+      "s": 156041,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146551,
+      "s": 146550,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 124345,
+      "s": 124357,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124308,
+      "s": 124319,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
