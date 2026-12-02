@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-02T23:31:54",
+  "updated": "2026-12-03T00:03:11",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-02T23:33",
+      "t": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
+      "s": "欧盟《人工智能法案》（AI Act）针对 AI 脱衣应用的禁令于当地时间 12 月 2 日正式施行。欧盟委员会表示，近年…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/036/046.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-02T23:18",
+      "t": "OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡",
+      "s": "OpenAI 宣布为 ChatGPT 增加电影等活动搜索功能，用户可以在对话中查询附近影院及放映时间，也能按城市或场馆查…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/036/042.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-02T23:02",
@@ -49,20 +63,6 @@
       "t": "英特尔 Iron Rapids 至强处理器曝光：陈立武新成立团队开发，预计 2029 年推出",
       "s": "当地时间 12 月 1 日，英特尔 CFO 戴夫・津斯纳（Dave Zinsner）在 UBS 全球科技与 AI 大会上…（来源：IT之家）",
       "u": "https://www.ithome.com/1/035/999.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-02T21:01",
-      "t": "机械革命星耀 15 柔光版轻薄本上架：AI 9 H 365，到手价 5949.15 元",
-      "s": "机械革命 (Mechrevo) 现已在电商平台上架星耀 15 柔光版轻薄笔记本电脑。这一配置基于 AMD 锐龙 AI 9…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/035/988.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-02T19:46",
-      "t": "JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化",
-      "s": "JetBrains 首席执行官基里尔 · 斯克里甘今日发布公开信，宣布推出自愿离职与支持计划，符合条件的员工可接受离职补…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/035/957.htm"
     },
     {
       "c": "MEDDEVICE",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-02 23:33",
+      "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%"
+    ],
+    [
+      "12-02 23:18",
+      "OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡"
+    ],
+    [
       "12-02 23:02",
       "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等"
     ],
@@ -158,14 +166,6 @@
     [
       "12-02 22:15",
       "腾讯的AI制药阳谋"
-    ],
-    [
-      "12-02 21:57",
-      "字节：近期火山 AI 版权商业化平台会上架近百个 IP，如李连杰及其经典动作电影、英皇金曲 MV、TVB 经典电视剧、动漫等"
-    ],
-    [
-      "12-02 21:55",
-      "官方 CLI 钓鱼提示词注入？阿里云回应称将优化风控策略、仅用于恶意利用确凿场景"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 337671,
+      "s": 337688,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 331140,
+      "s": 331151,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 315046,
+      "s": 315062,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238002,
+      "s": 238011,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 203532,
+      "s": 203544,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 157870,
+      "s": 157873,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 156167,
+      "s": 156176,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146583,
+      "s": 146588,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 124509,
+      "s": 124537,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124396,
+      "s": 124399,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
