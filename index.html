@@ -461,6 +461,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   const NEWS = [
     {c:'MODEL', d:'2026-12-02T12:53', t:'当 AI 帮人下单，货架开放权该由谁掌握？', s:'AI购物Agent来袭，亚马逊与Meta Muse都不想放手。（来源：钛媒体）', u:'https://www.tmtpost.com/8225387.html'},
     {c:'HOT', d:'2026-12-02T12:33', t:'用友与金蝶：传统SaaS龙头的AI转型进度到哪了？', s:'以三季报为观察窗口，以Adobe为参照系。（来源：钛媒体）', u:'https://www.tmtpost.com/8225370.html'},
+    {c:'HOT', d:'2026-12-02T12:16', t:'机器人开始求签了，年轻人还想让它干点什么？', s:'具身智能正在从「少数人的玩具」，走向大众应用。作者｜Li Yuan编辑｜郑玄神明会眷顾机械臂吗？在自变量「具亮计划·全球…（来源：极客公园）', u:'http://www.geekpark.net/news/374784'},
     {c:'HOT', d:'2026-12-02T12:13', t:'一口气官宣十档AI综艺，蓝台们慌了？', s:'谁的生意最危险。（来源：钛媒体）', u:'https://www.tmtpost.com/8225360.html'},
     {c:'MODEL', d:'2026-12-02T12:13', t:'DeepSeek开源生产级代码，挑战英伟达基石', s:'DeepSeek开源自研的推理框架DeepInfer，或将终结英伟达的“卖铲子”神话。（来源：钛媒体）', u:'https://www.tmtpost.com/8225358.html'},
     {c:'HOT', d:'2026-12-02T12:11', t:'披着双重身份验证器、AI 图像编辑器的外皮，多款恶意应用一度现身微软商店', s:'据外媒 Neowin 今天（2 日）上午报道，今年 9 月至 11 月期间，微软商店接连出现多款伪装成双重身份验证（2F…（来源：IT之家）', u:'https://www.ithome.com/1/035/622.htm'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-02T10:47', t:'买得到模型，管不好数据：AI时代存储厂商的新生意', s:'作者 | 陈悦琳编辑 | 包永刚 在最近一次客户拜访中，联想凌拓首席执行官杨旭发现，对方的存储设备已经使用了十年，至今仍…（来源：雷锋网）', u:'https://www.leiphone.com/category/chips/o7OMLoO2TSz75QHi.html'},
     {c:'MODEL', d:'2026-12-02T10:47', t:'DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性', s:'DeepSeek 开源了一套能在华为昇腾上跑的生产级推理代码。关键不止是"能跑"，是它跑在真实业务流量上，而且给出了收入…（来源：OSCHINA）', u:'https://www.oschina.net/news/503972'},
     {c:'FUNDING', d:'2026-12-02T10:10', t:'蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿', s:'李斌：蔚来在国内还有翻倍空间（来源：量子位）', u:'https://www.qbitai.com/2026/12/514369.html'},
-    {c:'MODEL', d:'2026-12-02T09:20', t:'娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才', s:'要闻提示1.英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片2.宗馥莉接手娃哈哈…（来源：雷锋网）', u:'https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html'},
   ];
   const TIMELINE = [
     ['12-02 12:53','当 AI 帮人下单，货架开放权该由谁掌握？'],
     ['12-02 12:33','用友与金蝶：传统SaaS龙头的AI转型进度到哪了？'],
+    ['12-02 12:16','机器人开始求签了，年轻人还想让它干点什么？'],
     ['12-02 12:13','一口气官宣十档AI综艺，蓝台们慌了？'],
     ['12-02 12:13','DeepSeek开源生产级代码，挑战英伟达基石'],
     ['12-02 12:11','披着双重身份验证器、AI 图像编辑器的外皮，多款恶意应用一度现身微软商店'],
-    ['12-02 11:55','31 克的最轻 iOS 设备：把 iOS 10 塞进 2012 年的 iPod nano'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:337291, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330730, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:314679, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237874, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203334, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157813, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155956, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146525, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124264, u:'https://github.com/JuliusBrussee/caveman', new:false},
-    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:124246, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:337305, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:330745, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:314695, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:237876, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203345, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157814, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:155967, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146528, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124268, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:124254, u:'https://github.com/Leonxlnx/taste-skill', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
