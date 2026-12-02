@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-02T18:31:39",
+  "updated": "2026-12-02T19:01:35",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-02T18:14",
+      "t": "携程 CEO 孙洁：来自 AI 相关渠道的流量和预订量正快速增长",
+      "s": "据新浪财经报道，携程 CEO 孙洁今日在公司财报业绩会上透露，携程来自 AI 相关渠道的流量和预订量正在快速增长。孙洁表…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/035/845.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-02T18:14",
       "t": "黄仁勋的女婿Nico Caprez：一把锋利的瑞士军刀",
       "s": "要让英伟达从一家芯片公司变成 AI 基础设施的规则制定者，就需要有人去做那些最脏、最险、最不能被放在台面上的事。这个人不…（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8226288.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-02T18:10",
+      "t": "小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1",
+      "s": "小米今日发布 Xiaomi-Robotics-U1：面向具身智能，将基于机器人状态的多视角场景生成，与基于指令的通用多视…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/035/837.htm"
     },
     {
       "c": "HOT",
@@ -126,26 +140,20 @@
       "t": "9 部门：到 2030 年建成一批“AI + 城市治理”标志性创新工程",
       "s": "住房城乡建设部等 9 部门今日发布《关于实施“人工智能 + 城市治理”行动的意见》（IT之家注：下称《意见》）。《意见》…（来源：IT之家）",
       "u": "https://www.ithome.com/1/035/774.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-02T16:10",
-      "t": "谷歌升级媒体工具，新增 AI 搜索流量分析功能",
-      "s": "据科技媒体 TechCrunch 昨天报道，随着 AI 持续改变用户获取信息方式，网络媒体、出版商正面临越来越严重的流量…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/035/766.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-02T16:09",
-      "t": "小屏 + LCD 党全满足：DOOGEE 官宣三款高刷阔直板新机，覆盖 5.26 / 6.18 / 6.38 三种英寸",
-      "s": "DOOGEE 宣布，在 2026 年 12 月 8 日至 11 日期间，将以“DOOGEE AI, Connect Be…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/035/764.htm"
     }
   ],
   "timeline": [
     [
       "12-02 18:14",
+      "携程 CEO 孙洁：来自 AI 相关渠道的流量和预订量正快速增长"
+    ],
+    [
+      "12-02 18:14",
       "黄仁勋的女婿Nico Caprez：一把锋利的瑞士军刀"
+    ],
+    [
+      "12-02 18:10",
+      "小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1"
     ],
     [
       "12-02 18:06",
@@ -158,14 +166,6 @@
     [
       "12-02 17:59",
       "这款编程 Agent 为了优化体验，专门开发“定制”字体 OpenMono"
-    ],
-    [
-      "12-02 17:57",
-      "阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成"
-    ],
-    [
-      "12-02 17:57",
-      "AI四周年，人类在焦虑什么？"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 337488,
+      "s": 337507,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 330956,
+      "s": 330973,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 314850,
+      "s": 314862,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 237934,
+      "s": 237942,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 203443,
+      "s": 203451,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 157842,
+      "s": 157846,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 156058,
+      "s": 156066,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146552,
+      "s": 146556,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 124380,
+      "s": 124392,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124338,
+      "s": 124343,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
