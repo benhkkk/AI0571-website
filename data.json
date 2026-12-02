@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-02T14:02:03",
+  "updated": "2026-12-02T14:31:24",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-02T14:13",
+      "t": "丹麦最新研究：只靠一张面部照片，AI 就有望帮患者预测死亡风险",
+      "s": "一张面部照片竟然能透露多少健康信息？当地时间 11 月 30 日，据外媒 Medical Xpress 报道，丹麦一项发…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/035/638.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-02T13:46",
@@ -28,6 +35,13 @@
       "t": "用友与金蝶：传统SaaS龙头的AI转型进度到哪了？",
       "s": "以三季报为观察窗口，以Adobe为参照系。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8225370.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-02T12:16",
+      "t": "机器人开始求签了，年轻人还想让它干点什么？",
+      "s": "具身智能正在从「少数人的玩具」，走向大众应用。作者｜Li Yuan编辑｜郑玄神明会眷顾机械臂吗？在自变量「具亮计划·全球…（来源：极客公园）",
+      "u": "http://www.geekpark.net/news/374784"
     },
     {
       "c": "HOT",
@@ -101,13 +115,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-02T11:17",
-      "t": "阿里旗下智能体编程平台 Qoder 发布 QBot：一支 7×24 小时在线的 AI 团队",
-      "s": "阿里旗下智能体编程平台 Qoder 今日发布了 QBot，官方称这是一支 7×24 小时在线的 AI 团队，用户可以像和…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/035/475.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-02T10:59",
       "t": "Renomee v0.3.6 发布：UI 全面升级，修复重复支付记录",
       "s": "Renomee 是一款面向 Windows 和 macOS 的 AI 文件批量重命名工具。 与传统重命名工具依赖正则表达…（来源：OSCHINA）",
@@ -133,16 +140,13 @@
       "t": "DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性",
       "s": "DeepSeek 开源了一套能在华为昇腾上跑的生产级推理代码。关键不止是\"能跑\"，是它跑在真实业务流量上，而且给出了收入…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/503972"
-    },
-    {
-      "c": "FUNDING",
-      "d": "2026-12-02T10:10",
-      "t": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-      "s": "李斌：蔚来在国内还有翻倍空间（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/514369.html"
     }
   ],
   "timeline": [
+    [
+      "12-02 14:13",
+      "丹麦最新研究：只靠一张面部照片，AI 就有望帮患者预测死亡风险"
+    ],
     [
       "12-02 13:46",
       "加拿大总理卡尼确认：黑客利用 AI 工具窃取了部分政府数据"
@@ -160,12 +164,8 @@
       "用友与金蝶：传统SaaS龙头的AI转型进度到哪了？"
     ],
     [
-      "12-02 12:13",
-      "一口气官宣十档AI综艺，蓝台们慌了？"
-    ],
-    [
-      "12-02 12:13",
-      "DeepSeek开源生产级代码，挑战英伟达基石"
+      "12-02 12:16",
+      "机器人开始求签了，年轻人还想让它干点什么？"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 337317,
+      "s": 337332,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 330755,
+      "s": 330778,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 314711,
+      "s": 314728,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 237883,
+      "s": 237885,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 203354,
+      "s": 203362,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 157817,
+      "s": 157819,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 155983,
+      "s": 155989,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146529,
+      "s": 146532,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124273,
+      "s": 124281,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 124263,
+      "s": 124278,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     }
