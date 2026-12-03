@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MEDDEVICE', d:'2026-12-04T02:34', t:'医疗AI平台有哪些，影像场景如何选型', s:'医疗AI平台有哪些，影像场景如何选型（来源：头条设备AI）', u:'https://www.toutiao.com/article/7715147883616289307/'},
     {c:'MODEL', d:'2026-12-04T00:11', t:'2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖', s:'AI 退居幕后，好设计依然是主角。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您…（来源：爱范儿）', u:'https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'INDUSTRY', d:'2026-12-03T22:55', t:'法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者', s:'据彭博社报道，法国总统马克龙今日在法国巴黎大皇宫出席第二届 Adopt AI 峰会。他在讲话中表示，为应对中美竞争，欧洲…（来源：IT之家）', u:'https://www.ithome.com/1/036/638.htm'},
     {c:'MODEL', d:'2026-12-03T22:49', t:'299 美元：Meta 正式推出 Muse Charm AI 随身设备', s:'Meta 今日正式推出 Muse Charm，售价 299 美元（IT之家注：现汇率约合 1,996 元人民币），仅在美…（来源：IT之家）', u:'https://www.ithome.com/1/036/635.htm'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-03T15:39', t:'两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来', s:'Laravel 这两天连着发了两个新框架：12 月 1 日 Laravel Rust，12 月 2 日 Laravel …（来源：OSCHINA）', u:'https://www.oschina.net/news/504036/laravel-for-rust-golang'},
     {c:'MODEL', d:'2026-12-03T14:55', t:'OpenAI 和 SpaceX 达成协议，Grok Build 可接入 GPT 模型', s:'OpenAI 官宣和 SpaceX 达成新协议，旗下包括 Astra 在内的模型会继续留在 Grok Build 里。 …（来源：OSCHINA）', u:'https://www.oschina.net/news/504024/openai-models-stay-grok-build-after-spacex'},
     {c:'MODEL', d:'2026-12-03T14:50', t:'开源版 qOntology 本体工程平台 v1.1.5 发布：新增智能问答，支持自然语言查询知识图谱', s:'qOntology 本体工程平台开源版 v1.1.5 正式发布。本次更新新增智能问答功能，支持通过自然语言提问，自动完成…（来源：OSCHINA）', u:'https://www.oschina.net/news/504023'},
-    {c:'INDUSTRY', d:'2026-12-03T14:41', t:'对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”', s:'AI数据行业的游戏规则变了（来源：量子位）', u:'https://www.qbitai.com/2026/12/514545.html'},
   ];
   const TIMELINE = [
+    ['12-04 02:34','医疗AI平台有哪些，影像场景如何选型'],
     ['12-04 00:11','2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖'],
     ['12-03 22:55','法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者'],
     ['12-03 22:49','299 美元：Meta 正式推出 Muse Charm AI 随身设备'],
     ['12-03 21:47','DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛'],
     ['12-03 21:45','小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布'],
-    ['12-03 21:43','MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338570, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:332219, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:315879, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238292, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204019, u:'https://github.com/anthropics/skills', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338582, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:332227, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:315894, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238295, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204022, u:'https://github.com/anthropics/skills', new:false},
     {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158010, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156681, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146769, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125169, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124704, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156683, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146772, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125173, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124710, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
