@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-03T21:04', t:'国内首起 AI 开发者涉黄获刑案二审宣判：罪名微调、刑期不变', s:'据新京报报道，12 月 3 日上午，国内首起 AI 服务提供者涉黄获刑案在上海市第一中级人民法院二审当庭宣判。法院终审判…（来源：IT之家）', u:'https://www.ithome.com/1/036/607.htm'},
     {c:'INDUSTRY', d:'2026-12-03T20:50', t:'Anthropic 将在印度设立前沿 AI 应用实验室，进一步扩大政府、研究机构合作', s:'美国人工智能企业 Anthropic 今日表示，计划于 2027 年初在印度设立一家前沿 AI 应用实验室，进一步扩大与…（来源：IT之家）', u:'https://www.ithome.com/1/036/602.htm'},
     {c:'INDUSTRY', d:'2026-12-03T20:24', t:'Omdia：2031 年人形机器人出货量将超 112 万台，灵巧手与触觉感知是商用核心瓶颈', s:'人形机器人代表着一个快速增长的新兴市场，当前部署主要集中在低风险、容错率较高的企业级岗位。现阶段人形机器人的运动控制与环…（来源：IT之家）', u:'https://www.ithome.com/1/036/596.htm'},
     {c:'MODEL', d:'2026-12-03T20:17', t:'小米预告 AI 眼镜旗舰新品，预计近期发布', s:'小米 AI 眼镜旗舰新品今日在官网开启 1 元预定，并推出好礼三选一活动，包括 Xiaomi Tag UWB、20 英寸…（来源：IT之家）', u:'https://www.ithome.com/1/036/594.htm'},
@@ -471,34 +472,33 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-03T18:34', t:'大厂“模型自由”终结：一场用组织换数据的静默交易', s:'腾讯传闻与阿里、字节动作显示，大厂正以权限管控把AI变为组织基础设施，用内部工作流换反馈数据；模型自由收窄，竞争转向企业…（来源：钛媒体）', u:'https://www.tmtpost.com/8225051.html'},
     {c:'MODEL', d:'2026-12-03T18:03', t:'英特尔 CFO：AI 智能体推动 CPU 需求增长、2027 下半年增长更明显，计划将 Granite Rapids 产能翻倍', s:'当地时间 12 月 1 日，英特尔 CFO 戴夫 · 津斯纳（Dave Zinsner）出席第 30 届瑞银全球科技与人…（来源：IT之家）', u:'https://www.ithome.com/1/036/510.htm'},
     {c:'MODEL', d:'2026-12-03T17:48', t:'猎豹移动傅盛入局 AI 智能轮椅：发布猎户星空 X1 雷达避障代步车，自己是第二个用户', s:'猎豹移动 CEO 傅盛今日发文，宣布推出一款智能代步车 —— 猎户星空 X1 雷达避障代步车。傅盛表示，今年大年初一他滑…（来源：IT之家）', u:'https://www.ithome.com/1/036/498.htm'},
-    {c:'MODEL', d:'2026-12-03T17:46', t:'SemiAnalysis：Claude 和谷歌 AI Ultra 最高订阅额度价值均超 1 万美元，为 ChatGPT 五倍以上', s:'半导体与 AI 行业研究机构 SemiAnalysis 今日发布最新报告称，按 API 标价折算，Claude Ultr…（来源：IT之家）', u:'https://www.ithome.com/1/036/497.htm'},
     {c:'MODEL', d:'2026-12-03T17:10', t:'通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二', s:'通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二 通用代码生成器光船已发布特默尔尝鲜版三，使用人工智能…（来源：OSCHINA）', u:'https://www.oschina.net/news/504038'},
     {c:'MODEL', d:'2026-12-03T16:05', t:'刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系', s:'从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。#欢迎关注爱范儿官方微信公众号：爱范儿（微…（来源：爱范儿）', u:'https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'HOT', d:'2026-12-03T15:39', t:'两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来', s:'Laravel 这两天连着发了两个新框架：12 月 1 日 Laravel Rust，12 月 2 日 Laravel …（来源：OSCHINA）', u:'https://www.oschina.net/news/504036/laravel-for-rust-golang'},
     {c:'MODEL', d:'2026-12-03T14:55', t:'OpenAI 和 SpaceX 达成协议，Grok Build 可接入 GPT 模型', s:'OpenAI 官宣和 SpaceX 达成新协议，旗下包括 Astra 在内的模型会继续留在 Grok Build 里。 …（来源：OSCHINA）', u:'https://www.oschina.net/news/504024/openai-models-stay-grok-build-after-spacex'},
     {c:'MODEL', d:'2026-12-03T14:50', t:'开源版 qOntology 本体工程平台 v1.1.5 发布：新增智能问答，支持自然语言查询知识图谱', s:'qOntology 本体工程平台开源版 v1.1.5 正式发布。本次更新新增智能问答功能，支持通过自然语言提问，自动完成…（来源：OSCHINA）', u:'https://www.oschina.net/news/504023'},
     {c:'INDUSTRY', d:'2026-12-03T14:41', t:'对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”', s:'AI数据行业的游戏规则变了（来源：量子位）', u:'https://www.qbitai.com/2026/12/514545.html'},
-    {c:'HOT', d:'2026-12-03T14:05', t:'魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km', s:'魏牌迈向全动力布局（来源：量子位）', u:'https://www.qbitai.com/2026/12/514540.html'},
+    {c:'INDUSTRY', d:'2026-12-03T14:08', t:'有多少企业，其实根本没学会怎么用好 AI Coding？', s:'作者｜Cynthia 编辑｜靖宇 如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云…（来源：极客公园）', u:'http://www.geekpark.net/news/374844'},
   ];
   const TIMELINE = [
+    ['12-03 21:04','国内首起 AI 开发者涉黄获刑案二审宣判：罪名微调、刑期不变'],
     ['12-03 20:50','Anthropic 将在印度设立前沿 AI 应用实验室，进一步扩大政府、研究机构合作'],
     ['12-03 20:24','Omdia：2031 年人形机器人出货量将超 112 万台，灵巧手与触觉感知是商用核心瓶颈'],
     ['12-03 20:17','小米预告 AI 眼镜旗舰新品，预计近期发布'],
     ['12-03 19:51','20年后，亚马逊云科技为什么要重做云计算？'],
     ['12-03 19:17','微软 CEO 纳德拉承认 Copilot 此前模型性能不足，难以胜任复杂 Excel 任务'],
-    ['12-03 18:56','谷歌 Antigravity 面向中国香港、澳门地区开放，Gemini 4 模型权限与套餐挂钩'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338292, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:331907, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:315614, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238196, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203894, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157967, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156503, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146716, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:124993, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124587, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338312, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:331922, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:315624, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238200, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203904, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157968, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156512, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146718, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125002, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124593, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);

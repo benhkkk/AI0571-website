@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-03T21:02:51",
+  "updated": "2026-12-03T21:32:12",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-03T21:04",
+      "t": "国内首起 AI 开发者涉黄获刑案二审宣判：罪名微调、刑期不变",
+      "s": "据新京报报道，12 月 3 日上午，国内首起 AI 服务提供者涉黄获刑案在上海市第一中级人民法院二审当庭宣判。法院终审判…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/036/607.htm"
+    },
     {
       "c": "INDUSTRY",
       "d": "2026-12-03T20:50",
@@ -87,13 +94,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-03T17:46",
-      "t": "SemiAnalysis：Claude 和谷歌 AI Ultra 最高订阅额度价值均超 1 万美元，为 ChatGPT 五倍以上",
-      "s": "半导体与 AI 行业研究机构 SemiAnalysis 今日发布最新报告称，按 API 标价折算，Claude Ultr…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/036/497.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-03T17:10",
       "t": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二",
       "s": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二 通用代码生成器光船已发布特默尔尝鲜版三，使用人工智能…（来源：OSCHINA）",
@@ -135,14 +135,18 @@
       "u": "https://www.qbitai.com/2026/12/514545.html"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-03T14:05",
-      "t": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-      "s": "魏牌迈向全动力布局（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/514540.html"
+      "c": "INDUSTRY",
+      "d": "2026-12-03T14:08",
+      "t": "有多少企业，其实根本没学会怎么用好 AI Coding？",
+      "s": "作者｜Cynthia 编辑｜靖宇 如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云…（来源：极客公园）",
+      "u": "http://www.geekpark.net/news/374844"
     }
   ],
   "timeline": [
+    [
+      "12-03 21:04",
+      "国内首起 AI 开发者涉黄获刑案二审宣判：罪名微调、刑期不变"
+    ],
     [
       "12-03 20:50",
       "Anthropic 将在印度设立前沿 AI 应用实验室，进一步扩大政府、研究机构合作"
@@ -162,10 +166,6 @@
     [
       "12-03 19:17",
       "微软 CEO 纳德拉承认 Copilot 此前模型性能不足，难以胜任复杂 Excel 任务"
-    ],
-    [
-      "12-03 18:56",
-      "谷歌 Antigravity 面向中国香港、澳门地区开放，Gemini 4 模型权限与套餐挂钩"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 338292,
+      "s": 338312,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 331907,
+      "s": 331922,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 315614,
+      "s": 315624,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238196,
+      "s": 238200,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 203894,
+      "s": 203904,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 157967,
+      "s": 157968,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 156503,
+      "s": 156512,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146716,
+      "s": 146718,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 124993,
+      "s": 125002,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124587,
+      "s": 124593,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
