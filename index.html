@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-03T19:17', t:'微软 CEO 纳德拉承认 Copilot 此前模型性能不足，难以胜任复杂 Excel 任务', s:'据科技媒体 Windows Latest 今天报道，微软 CEO 萨提亚 · 纳德拉近日在 Sources 播客节目表示…（来源：IT之家）', u:'https://www.ithome.com/1/036/580.htm'},
+    {c:'MODEL', d:'2026-12-03T18:56', t:'谷歌 Antigravity 面向中国香港、澳门地区开放，Gemini 4 模型权限与套餐挂钩', s:'当地时间 12 月 3 日，谷歌更新了 FAQ 页面，其中 Google Antigravity 支持地区中新增了 Ho…（来源：IT之家）', u:'https://www.ithome.com/1/036/558.htm'},
     {c:'HOT', d:'2026-12-03T18:48', t:'实测豆包购物：会推荐商品，但还不太会陪人逛街', s:'把商城装进AI，好用吗？（来源：钛媒体）', u:'https://www.tmtpost.com/8227217.html'},
     {c:'MEDDEVICE', d:'2026-12-03T18:48', t:'超40亿融资，对话OceanBase CTO 杨传辉：数据库如何被AGENT重做？', s:'当数据库的用户从人变成Agent。（来源：钛媒体）', u:'https://www.tmtpost.com/8227256.html'},
     {c:'INDUSTRY', d:'2026-12-03T18:45', t:'给工程机械设备“换脑”：三一集团向AI原生机器人公司转型', s:'市场更为关注的是，这家装备制造企业在用“AI原生”重新定义自己后，未来它交出的那台无人装载机，能够被数据驱动着在矿山、港…（来源：钛媒体）', u:'https://www.tmtpost.com/8227288.html'},
@@ -471,34 +473,32 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-03T17:10', t:'通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二', s:'通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二 通用代码生成器光船已发布特默尔尝鲜版三，使用人工智能…（来源：OSCHINA）', u:'https://www.oschina.net/news/504038'},
     {c:'HOT', d:'2026-12-03T17:03', t:'2199 → 1525 元：华为 Sound X5 智能音箱国补直降，全新悦彰音质 + 鸿蒙 AI 随时响应', s:'华为 Sound X 5 今年 5 月上市，定价 2199~2499 元。今日京东国补后低至 1525 元，悦彰震撼听感…（来源：IT之家）', u:'https://www.ithome.com/1/036/428.htm'},
     {c:'FUNDING', d:'2026-12-03T16:37', t:'价值判断： 涨停板的机会与风险（12月1日）｜上市公司观察', s:'本期6只标的分处两端：3只首板折价、收盘价落在济安定价46%至56%，中原环保受污水处理工程与机器人题材推动，宁波韵升受…（来源：钛媒体）', u:'https://www.tmtpost.com/8227446.html'},
-    {c:'HOT', d:'2026-12-03T16:32', t:'Steam《壁纸引擎》遭 AI 投毒：攻击者刷好评、操纵投票提高曝光率', s:'Steam 平台热门动态壁纸软件《Wallpaper Engine》（壁纸引擎）遭遇有组织的恶意软件攻击。当地时间 12…（来源：IT之家）', u:'https://www.ithome.com/1/036/400.htm'},
-    {c:'INDUSTRY', d:'2026-12-03T16:19', t:'香港政府：正考虑完善 AI 相关法律法规，已初步检视超 600 条现行法例', s:'据界面新闻今天报道，12 月 2 日，香港科技大学联同清华大学及新加坡国立大学举办“2026 人工智能合作与治理国际论坛…（来源：IT之家）', u:'https://www.ithome.com/1/036/397.htm'},
-    {c:'HOT', d:'2026-12-03T16:11', t:'15999的新PICO，装得下字节的新“世界”吗？', s:'为了追赶字节的AI节奏，新PICO狂奔三个月。（来源：钛媒体）', u:'https://www.tmtpost.com/8227260.html'},
     {c:'MODEL', d:'2026-12-03T16:05', t:'刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系', s:'从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。#欢迎关注爱范儿官方微信公众号：爱范儿（微…（来源：爱范儿）', u:'https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'HOT', d:'2026-12-03T15:39', t:'两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来', s:'Laravel 这两天连着发了两个新框架：12 月 1 日 Laravel Rust，12 月 2 日 Laravel …（来源：OSCHINA）', u:'https://www.oschina.net/news/504036/laravel-for-rust-golang'},
     {c:'MODEL', d:'2026-12-03T14:55', t:'OpenAI 和 SpaceX 达成协议，Grok Build 可接入 GPT 模型', s:'OpenAI 官宣和 SpaceX 达成新协议，旗下包括 Astra 在内的模型会继续留在 Grok Build 里。 …（来源：OSCHINA）', u:'https://www.oschina.net/news/504024/openai-models-stay-grok-build-after-spacex'},
     {c:'MODEL', d:'2026-12-03T14:50', t:'开源版 qOntology 本体工程平台 v1.1.5 发布：新增智能问答，支持自然语言查询知识图谱', s:'qOntology 本体工程平台开源版 v1.1.5 正式发布。本次更新新增智能问答功能，支持通过自然语言提问，自动完成…（来源：OSCHINA）', u:'https://www.oschina.net/news/504023'},
     {c:'INDUSTRY', d:'2026-12-03T14:41', t:'对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”', s:'AI数据行业的游戏规则变了（来源：量子位）', u:'https://www.qbitai.com/2026/12/514545.html'},
+    {c:'HOT', d:'2026-12-03T14:05', t:'魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km', s:'魏牌迈向全动力布局（来源：量子位）', u:'https://www.qbitai.com/2026/12/514540.html'},
   ];
   const TIMELINE = [
+    ['12-03 19:17','微软 CEO 纳德拉承认 Copilot 此前模型性能不足，难以胜任复杂 Excel 任务'],
+    ['12-03 18:56','谷歌 Antigravity 面向中国香港、澳门地区开放，Gemini 4 模型权限与套餐挂钩'],
     ['12-03 18:48','实测豆包购物：会推荐商品，但还不太会陪人逛街'],
     ['12-03 18:48','超40亿融资，对话OceanBase CTO 杨传辉：数据库如何被AGENT重做？'],
     ['12-03 18:45','给工程机械设备“换脑”：三一集团向AI原生机器人公司转型'],
     ['12-03 18:34','大厂“模型自由”终结：一场用组织换数据的静默交易'],
-    ['12-03 18:03','英特尔 CFO：AI 智能体推动 CPU 需求增长、2027 下半年增长更明显，计划将 Granite Rapids 产能翻倍'],
-    ['12-03 17:48','猎豹移动傅盛入局 AI 智能轮椅：发布猎户星空 X1 雷达避障代步车，自己是第二个用户'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338223, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:331829, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:315564, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238178, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203858, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157959, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156468, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146696, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:124958, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124566, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338239, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:331845, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:315573, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238188, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:203866, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:157961, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156474, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146701, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:124961, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124573, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);

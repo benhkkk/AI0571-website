@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T19:03:04",
+  "updated": "2026-12-03T19:32:29",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-03T19:17",
+      "t": "微软 CEO 纳德拉承认 Copilot 此前模型性能不足，难以胜任复杂 Excel 任务",
+      "s": "据科技媒体 Windows Latest 今天报道，微软 CEO 萨提亚 · 纳德拉近日在 Sources 播客节目表示…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/036/580.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-03T18:56",
+      "t": "谷歌 Antigravity 面向中国香港、澳门地区开放，Gemini 4 模型权限与套餐挂钩",
+      "s": "当地时间 12 月 3 日，谷歌更新了 FAQ 页面，其中 Google Antigravity 支持地区中新增了 Ho…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/036/558.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-03T18:48",
@@ -86,27 +100,6 @@
       "u": "https://www.tmtpost.com/8227446.html"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-03T16:32",
-      "t": "Steam《壁纸引擎》遭 AI 投毒：攻击者刷好评、操纵投票提高曝光率",
-      "s": "Steam 平台热门动态壁纸软件《Wallpaper Engine》（壁纸引擎）遭遇有组织的恶意软件攻击。当地时间 12…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/036/400.htm"
-    },
-    {
-      "c": "INDUSTRY",
-      "d": "2026-12-03T16:19",
-      "t": "香港政府：正考虑完善 AI 相关法律法规，已初步检视超 600 条现行法例",
-      "s": "据界面新闻今天报道，12 月 2 日，香港科技大学联同清华大学及新加坡国立大学举办“2026 人工智能合作与治理国际论坛…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/036/397.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-03T16:11",
-      "t": "15999的新PICO，装得下字节的新“世界”吗？",
-      "s": "为了追赶字节的AI节奏，新PICO狂奔三个月。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8227260.html"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-03T16:05",
       "t": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
@@ -140,9 +133,24 @@
       "t": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
       "s": "AI数据行业的游戏规则变了（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/514545.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-03T14:05",
+      "t": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+      "s": "魏牌迈向全动力布局（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/514540.html"
     }
   ],
   "timeline": [
+    [
+      "12-03 19:17",
+      "微软 CEO 纳德拉承认 Copilot 此前模型性能不足，难以胜任复杂 Excel 任务"
+    ],
+    [
+      "12-03 18:56",
+      "谷歌 Antigravity 面向中国香港、澳门地区开放，Gemini 4 模型权限与套餐挂钩"
+    ],
     [
       "12-03 18:48",
       "实测豆包购物：会推荐商品，但还不太会陪人逛街"
@@ -158,14 +166,6 @@
     [
       "12-03 18:34",
       "大厂“模型自由”终结：一场用组织换数据的静默交易"
-    ],
-    [
-      "12-03 18:03",
-      "英特尔 CFO：AI 智能体推动 CPU 需求增长、2027 下半年增长更明显，计划将 Granite Rapids 产能翻倍"
-    ],
-    [
-      "12-03 17:48",
-      "猎豹移动傅盛入局 AI 智能轮椅：发布猎户星空 X1 雷达避障代步车，自己是第二个用户"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 338223,
+      "s": 338239,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 331829,
+      "s": 331845,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 315564,
+      "s": 315573,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238178,
+      "s": 238188,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 203858,
+      "s": 203866,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 157959,
+      "s": 157961,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 156468,
+      "s": 156474,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146696,
+      "s": 146701,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 124958,
+      "s": 124961,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124566,
+      "s": 124573,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
