@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-04T05:02:32",
+  "updated": "2026-12-04T05:31:44",
   "news": [
-    {
-      "c": "MEDDEVICE",
-      "d": "2026-12-04T02:34",
-      "t": "医疗AI平台有哪些，影像场景如何选型",
-      "s": "医疗AI平台有哪些，影像场景如何选型（来源：头条设备AI）",
-      "u": "https://www.toutiao.com/article/7715147883616289307/"
-    },
     {
       "c": "MODEL",
       "d": "2026-12-04T00:11",
@@ -140,13 +133,16 @@
       "t": "开源版 qOntology 本体工程平台 v1.1.5 发布：新增智能问答，支持自然语言查询知识图谱",
       "s": "qOntology 本体工程平台开源版 v1.1.5 正式发布。本次更新新增智能问答功能，支持通过自然语言提问，自动完成…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504023"
+    },
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-03T14:41",
+      "t": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "s": "AI数据行业的游戏规则变了（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/514545.html"
     }
   ],
   "timeline": [
-    [
-      "12-04 02:34",
-      "医疗AI平台有哪些，影像场景如何选型"
-    ],
     [
       "12-04 00:11",
       "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖"
@@ -166,6 +162,10 @@
     [
       "12-03 21:45",
       "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布"
+    ],
+    [
+      "12-03 21:43",
+      "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 338534,
+      "s": 338549,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 332187,
+      "s": 332201,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 315843,
+      "s": 315856,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238283,
+      "s": 238287,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 204004,
+      "s": 204009,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158002,
+      "s": 158003,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 156660,
+      "s": 156668,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 125150,
+      "s": 125157,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124692,
+      "s": 124699,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
