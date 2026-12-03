@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-03T11:03:22",
+  "updated": "2026-12-03T11:32:45",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-03T11:28",
+      "t": "AI 撼动密码学安全体系？后量子加密技术仍然安全",
+      "s": "美国国家安全局（NSA）近日发布公告，建议立即向后量子加密技术（Post-quantum cryptography）迁移…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504010/post-quantum-cryptography-is-still-safe"
+    },
     {
       "c": "HOT",
       "d": "2026-12-03T10:55",
@@ -56,13 +63,6 @@
       "t": "OpenAI 盯上 AI 智能体商店，Cowboy Labs 成潜在收购目标",
       "s": "科技媒体 The Information 今天（12 月 3 日）发布博文，援引多位知情人士消息，OpenAI 公司正在…（来源：IT之家）",
       "u": "https://www.ithome.com/1/036/128.htm"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-03T10:02",
-      "t": "AI制药产业催化密集，港股通医疗ETF易方达(520850)标的指数...",
-      "s": "AI制药产业催化密集，港股通医疗ETF易方达(520850)标的指数...（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7714892425969353257/"
     },
     {
       "c": "MODEL",
@@ -122,13 +122,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-03T08:49",
-      "t": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
-      "s": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量 12 月 2 日消息，DeepSeek 宣布开源 Deep…（来源：极客公园）",
-      "u": "http://www.geekpark.net/news/374816"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-03T07:20",
       "t": "【钛晨报】事关基础教育，中办、国办部署5方面17项重点任务；国务院国资委：经国务院批准，组建中国特种化工集团有限公司；沃伦·巴菲特逝世，享年96岁",
       "s": "腾讯混元 Hy4 单日 Tokens 调用破 100 万亿；比亚迪与速卖通达成出海合作，首站落地英国；OpenAI正式推…（来源：钛媒体）",
@@ -140,9 +133,20 @@
       "t": "Verre 0.5.3 发布，新增额度总览与会话选项记忆",
       "s": "开源轻量级 AI 编程命令行统一客户端 Verre 已发布 0.5.3 版本。Verre（法语“玻璃”）基于 Rust …（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504004"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-03T02:08",
+      "t": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
+      "s": "12 月 2 日(中国，北京)，PICO 正式发布全新分体式 MR 设备 PICO Space Pro。作为 PICO …（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html"
     }
   ],
   "timeline": [
+    [
+      "12-03 11:28",
+      "AI 撼动密码学安全体系？后量子加密技术仍然安全"
+    ],
     [
       "12-03 10:55",
       "谷歌就误封开发者账号公开道歉，称与 AI 使用无关"
@@ -162,10 +166,6 @@
     [
       "12-03 10:38",
       "前 OpenAI 研究员阿申布伦纳预警“人工超级智能”：明年或是“还算正常”的最后一年"
-    ],
-    [
-      "12-03 10:35",
-      "微软仍计划年底前为 Win11 任务栏搜索集成 Copilot，采用自愿开启模式"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 337979,
+      "s": 337992,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 331532,
+      "s": 331550,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 315373,
+      "s": 315387,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238097,
+      "s": 238104,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 203698,
+      "s": 203706,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 157935,
+      "s": 157936,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 156350,
+      "s": 156357,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146650,
+      "s": 146654,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 124759,
+      "s": 124778,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124487,
+      "s": 124491,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
