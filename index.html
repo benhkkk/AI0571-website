@@ -459,6 +459,10 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-04T11:42', t:'趋动科技王鲲：虚拟一张卡，探索GPU超卖的边界', s:'“针对时间维度上的浪费问题，民航业早已有成熟的应对方式：超卖”（来源：钛媒体）', u:'https://www.tmtpost.com/8228438.html'},
+    {c:'HOT', d:'2026-12-04T11:33', t:'Momenta 拿下长沙市自动驾驶汽车测试号牌，可在当地开展路测', s:'Momenta 今天（4 日）上午通过公众号宣布，11 月 30 日，Momenta 获颁长沙市自动驾驶汽车测试号牌，可…（来源：IT之家）', u:'https://www.ithome.com/1/036/849.htm'},
+    {c:'MODEL', d:'2026-12-04T11:14', t:'Claude AI 解析约 2 分钟行车异响录音，帮车主精准定位后轮轴承问题', s:'网友 u/poetry_in_shm 于 12 月 3 日在 Reddit 社区发帖，称其调用 AI 模型 Claude…（来源：IT之家）', u:'https://www.ithome.com/1/036/842.htm'},
+    {c:'MODEL', d:'2026-12-04T11:13', t:'GPT-6.2 市场反响平平，曝 OpenAI 今年 Q4 营收未能跟上内部目标', s:'《华尔街日报》今天（4 日）上午援引知情人士消息称，OpenAI 第四季度营收未能跟上内部目标，进一步加大了公司在未来可…（来源：IT之家）', u:'https://www.ithome.com/1/036/840.htm'},
     {c:'MODEL', d:'2026-12-04T11:11', t:'AI安全进入下半场，如何管住Agent？', s:'AI正在将网络安全攻防推向机器速度，而拥有自主行动能力的Agent，也成为企业安全治理的新对象。（来源：钛媒体）', u:'https://www.tmtpost.com/8228059.html'},
     {c:'MODEL', d:'2026-12-04T10:55', t:'MiniMax M4 发布，2.74 万亿参数的原生多模态模型', s:'MiniMax 宣布推出最新多模态模型 M4：2.74 万亿参数、单 Token 激活 660 亿、百万 Token 上…（来源：OSCHINA）', u:'https://www.oschina.net/news/504057/minimax-m4'},
     {c:'HOT', d:'2026-12-04T10:47', t:'人形机器人，需要一道新的围栏', s:'随着人形机器人接近真正的通用生产力，安全不再只是一个工程问题，也在成为决定其商业价值的重要因素。（来源：钛媒体）', u:'https://www.tmtpost.com/8228220.html'},
@@ -473,32 +477,28 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MEDPHARMA', d:'2026-12-04T10:04', t:'2036 年 AI 制药:中国贡献全球 30% FIC，5 家进 30 强', s:'2036 年 AI 制药:中国贡献全球 30% FIC，5 家进 30 强（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715263859409453610/'},
     {c:'HOT', d:'2026-12-04T10:02', t:'对话播放过亿AI漫剧《长生无忌》制作人：普通人AI做漫剧赚钱吗？', s:'一人剧组。（来源：钛媒体）', u:'https://www.tmtpost.com/8227854.html'},
     {c:'INDUSTRY', d:'2026-12-04T09:57', t:'单部成本千元，监管收紧，一人短剧对普通人来说是门好生意吗', s:'一个人独立完成一部短剧所需要的技术能力、成本预算在不断降低，市场也以日均千部的上新量，制造着AI短剧供给的狂热。在这股浪…（来源：钛媒体）', u:'https://www.tmtpost.com/8227630.html'},
-    {c:'MODEL', d:'2026-12-04T09:55', t:'AMD 发布适用于 Polaris / Vega GPU 的 26.12.1 驱动，修复异常写入问题', s:'AMD 现已发布针对 Polaris (GCN 4.0)、Vega (GCN 5.0) 架构 GPU 的 AMD Sof…（来源：IT之家）', u:'https://www.ithome.com/1/036/746.htm'},
     {c:'MEDPHARMA', d:'2026-12-04T09:49', t:'【启思会】共议“AI制药:定义下一个十年”', s:'【启思会】共议“AI制药:定义下一个十年”（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715260032359481910/'},
-    {c:'HOT', d:'2026-12-04T09:35', t:'Anthropic 将于 12 月 21 日纳入纳斯达克 100 指数', s:'当地时间 12 月 3 日，纳斯达克宣布，人工智能公司 Anthropic 将成为纳斯达克 100 指数成分股，纳入安排…（来源：IT之家）', u:'https://www.ithome.com/1/036/735.htm'},
-    {c:'MODEL', d:'2026-12-04T09:29', t:'ChatGPT 调整外部链接打开方式引发乌龙，Statcounter AI 机器人市场流量统计出现大幅偏差', s:'Statcounter 最新公布的 2026 年 11 月全球 AI 聊天机器人市场份额数据显示，ChatGPT 的市场…（来源：IT之家）', u:'https://www.ithome.com/1/036/725.htm'},
-    {c:'MODEL', d:'2026-12-04T08:48', t:'MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道', s:'MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片 1…（来源：极客公园）', u:'http://www.geekpark.net/news/374873'},
     {c:'MODEL', d:'2026-12-04T08:24', t:'早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机', s:'· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移 · OPPO 与阿里巴巴深化 AI 合作，将…（来源：爱范儿）', u:'https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign'},
   ];
   const TIMELINE = [
+    ['12-04 11:42','趋动科技王鲲：虚拟一张卡，探索GPU超卖的边界'],
+    ['12-04 11:33','Momenta 拿下长沙市自动驾驶汽车测试号牌，可在当地开展路测'],
+    ['12-04 11:14','Claude AI 解析约 2 分钟行车异响录音，帮车主精准定位后轮轴承问题'],
+    ['12-04 11:13','GPT-6.2 市场反响平平，曝 OpenAI 今年 Q4 营收未能跟上内部目标'],
     ['12-04 11:11','AI安全进入下半场，如何管住Agent？'],
     ['12-04 10:55','MiniMax M4 发布，2.74 万亿参数的原生多模态模型'],
-    ['12-04 10:47','人形机器人，需要一道新的围栏'],
-    ['12-04 10:40','梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？'],
-    ['12-04 10:38','央视谈 AI 破解“抗量子密码”：现行密码系统仍然安全，公众不必因为这一理论发现而恐慌'],
-    ['12-04 10:37','白宫超级智能工作组与六家企业会面，要求年底前落实 AI 模型安全监督机制'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338678, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:332339, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:316044, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238318, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204093, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158028, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156740, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146789, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125242, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124747, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338686, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:332353, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:316056, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238321, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204103, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158034, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156749, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146790, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125257, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124752, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
