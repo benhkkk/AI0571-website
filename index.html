@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-04T11:11', t:'AI安全进入下半场，如何管住Agent？', s:'AI正在将网络安全攻防推向机器速度，而拥有自主行动能力的Agent，也成为企业安全治理的新对象。（来源：钛媒体）', u:'https://www.tmtpost.com/8228059.html'},
     {c:'MODEL', d:'2026-12-04T10:55', t:'MiniMax M4 发布，2.74 万亿参数的原生多模态模型', s:'MiniMax 宣布推出最新多模态模型 M4：2.74 万亿参数、单 Token 激活 660 亿、百万 Token 上…（来源：OSCHINA）', u:'https://www.oschina.net/news/504057/minimax-m4'},
     {c:'HOT', d:'2026-12-04T10:47', t:'人形机器人，需要一道新的围栏', s:'随着人形机器人接近真正的通用生产力，安全不再只是一个工程问题，也在成为决定其商业价值的重要因素。（来源：钛媒体）', u:'https://www.tmtpost.com/8228220.html'},
     {c:'MODEL', d:'2026-12-04T10:40', t:'梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？', s:'开源与否不再是一个简单的商业决策。（来源：钛媒体）', u:'https://www.tmtpost.com/8228197.html'},
@@ -476,29 +477,28 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MEDPHARMA', d:'2026-12-04T09:49', t:'【启思会】共议“AI制药:定义下一个十年”', s:'【启思会】共议“AI制药:定义下一个十年”（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715260032359481910/'},
     {c:'HOT', d:'2026-12-04T09:35', t:'Anthropic 将于 12 月 21 日纳入纳斯达克 100 指数', s:'当地时间 12 月 3 日，纳斯达克宣布，人工智能公司 Anthropic 将成为纳斯达克 100 指数成分股，纳入安排…（来源：IT之家）', u:'https://www.ithome.com/1/036/735.htm'},
     {c:'MODEL', d:'2026-12-04T09:29', t:'ChatGPT 调整外部链接打开方式引发乌龙，Statcounter AI 机器人市场流量统计出现大幅偏差', s:'Statcounter 最新公布的 2026 年 11 月全球 AI 聊天机器人市场份额数据显示，ChatGPT 的市场…（来源：IT之家）', u:'https://www.ithome.com/1/036/725.htm'},
+    {c:'MODEL', d:'2026-12-04T08:48', t:'MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道', s:'MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片 1…（来源：极客公园）', u:'http://www.geekpark.net/news/374873'},
     {c:'MODEL', d:'2026-12-04T08:24', t:'早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机', s:'· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移 · OPPO 与阿里巴巴深化 AI 合作，将…（来源：爱范儿）', u:'https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'MODEL', d:'2026-12-04T04:35', t:'Verre 0.5.5 发布，升级语音输入与会话搜索', s:'开源 AI 编程命令行客户端 Verre 于 12 月 3 日先后发布 0.5.4 和 0.5.5。本次更新涵盖语音输入…（来源：OSCHINA）', u:'https://www.oschina.net/news/504046'},
-    {c:'MODEL', d:'2026-12-04T00:11', t:'2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖', s:'AI 退居幕后，好设计依然是主角。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您…（来源：爱范儿）', u:'https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign'},
   ];
   const TIMELINE = [
+    ['12-04 11:11','AI安全进入下半场，如何管住Agent？'],
     ['12-04 10:55','MiniMax M4 发布，2.74 万亿参数的原生多模态模型'],
     ['12-04 10:47','人形机器人，需要一道新的围栏'],
     ['12-04 10:40','梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？'],
     ['12-04 10:38','央视谈 AI 破解“抗量子密码”：现行密码系统仍然安全，公众不必因为这一理论发现而恐慌'],
     ['12-04 10:37','白宫超级智能工作组与六家企业会面，要求年底前落实 AI 模型安全监督机制'],
-    ['12-04 10:30','微软推出智能终端 0.3.3301.0 版本：支持 OSC 7501 开放标准、改进 AI 智能体状态反馈机制'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338665, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:332321, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:316027, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238312, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204086, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158027, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156732, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146786, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125237, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124738, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338678, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:332339, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:316044, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238318, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204093, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158028, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156740, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146789, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125242, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124747, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
