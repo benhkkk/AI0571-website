@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-04T19:01:39",
+  "updated": "2026-12-04T19:31:37",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-04T19:22",
+      "t": "谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型",
+      "s": "谷歌今日宣布，Gemini 4 Neon 模型开始向全球 Google AI Pro 和 Ultra 订阅用户开放，并正…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/037/259.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-04T19:15",
+      "t": "抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论",
+      "s": "抖音开放平台 12 月 3 日宣布推出官方命令行工具，开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/037/258.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-04T18:21",
@@ -93,20 +107,6 @@
       "u": "https://www.ithome.com/1/037/083.htm"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-04T16:30",
-      "t": "云、算力、Token 等新兴业务快速演进，工信部规范互联网数据中心业务计费管理工作",
-      "s": "今日，工业和信息化部印发《关于规范互联网数据中心业务计费管理工作的通知》，官方就相关内容解读进行解读。据介绍，互联网数据…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/075.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-04T16:29",
-      "t": "腾讯开放 Hy4 数学原始思维链：开源 HyProver 系统，评测幻觉率仅 9.5%",
-      "s": "腾讯混元团队今日发文，宣布开放 Hy4 大模型在数学研究任务中的原始思维链轨迹，并开源了用于数学证明的多智能体系统 Hy…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/073.htm"
-    },
-    {
       "c": "MEDDEVICE",
       "d": "2026-12-04T16:11",
       "t": "医疗器械临床试验数字化转型:行业正在发生什么变化?",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-04 19:22",
+      "谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型"
+    ],
+    [
+      "12-04 19:15",
+      "抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论"
+    ],
+    [
       "12-04 18:21",
       "AI时代，我们能从Rockstar和GTA学到什么"
     ],
@@ -158,14 +166,6 @@
     [
       "12-04 18:07",
       "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务"
-    ],
-    [
-      "12-04 17:41",
-      "消息称 Waymo 讨论一轮 5 亿美元员工持股出售，企业估值达 1400 亿美元"
-    ],
-    [
-      "12-04 17:26",
-      "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 338898,
+      "s": 338914,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 332563,
+      "s": 332578,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 316215,
+      "s": 316228,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238422,
+      "s": 238427,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 204217,
+      "s": 204228,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158065,
+      "s": 158066,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 156875,
+      "s": 156884,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146835,
+      "s": 146836,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 125404,
+      "s": 125417,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124810,
+      "s": 124816,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
