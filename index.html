@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-04T20:15', t:'安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元', s:'安克今日宣布推出睡眠耳机 Sleep 4，现已开始预约，新品首发价 1699 元，首发补贴价 1299 元。这款耳机提供…（来源：IT之家）', u:'https://www.ithome.com/1/037/267.htm'},
+    {c:'HOT', d:'2026-12-04T20:05', t:'台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti', s:'根据 Reddit 英伟达板块上的一篇热门文章，英伟达入门级显卡 RTX 5050 所采用的 GPU 芯片成本约为 39…（来源：IT之家）', u:'https://www.ithome.com/1/037/265.htm'},
     {c:'HOT', d:'2026-12-04T19:40', t:'940 → 398 元：洒拖 LITE2 擦窗机器人新低，冬季可用不伤玻璃胶条', s:'洒拖（SATUO）LITE2 擦窗机器人日常 940 元，冬季可用，不伤玻璃胶条，今日仅需 398 元破冰新低。擦拭压力…（来源：IT之家）', u:'https://www.ithome.com/1/037/262.htm'},
     {c:'MODEL', d:'2026-12-04T19:30', t:'QuotaPanel v0.4.0 支持自定义额度源，界面支持俄语', s:'额度源从 17 个开到 28 个，你还能自己再接一个。 QuotaPanel 是个桌面小面板，把 Claude、Code…（来源：OSCHINA）', u:'https://www.oschina.net/news/504072'},
     {c:'MODEL', d:'2026-12-04T19:22', t:'谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型', s:'谷歌今日宣布，Gemini 4 Neon 模型开始向全球 Google AI Pro 和 Ultra 订阅用户开放，并正…（来源：IT之家）', u:'https://www.ithome.com/1/037/259.htm'},
@@ -472,8 +474,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-04T17:35', t:'让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划', s:'模型进入实验室的速度，正在追上它进入办公室的速度。 作者丨周蕾 编辑丨岑峰 12月4日，阶跃星辰宣布正式发起“阶跃科研助…（来源：雷锋网）', u:'https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html'},
     {c:'HOT', d:'2026-12-04T17:26', t:'聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列', s:'工业和信息化部今日公布 2026 年国家先进制造业集群名单，上海人工智能集群、深广韶人工智能集群、杭甬人工智能集群等 1…（来源：IT之家）', u:'https://www.ithome.com/1/037/122.htm'},
     {c:'MEDPHARMA', d:'2026-12-04T17:21', t:'美股异动丨礼来盘前涨1.8% 再签合作 今年AI制药合作潜在总金...', s:'美股异动丨礼来盘前涨1.8% 再签合作 今年AI制药合作潜在总金...（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715376406150218281/'},
-    {c:'MODEL', d:'2026-12-04T17:16', t:'魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子', s:'魅族今日宣布 Flyme AI 助手全新升级，新增工作模式，接入千问办公、WorkBuddy 及百度搭子三大 AI 智能…（来源：IT之家）', u:'https://www.ithome.com/1/037/120.htm'},
-    {c:'MODEL', d:'2026-12-04T17:00', t:'中国电信发布星辰大模型 Xing4.1-Preview，基于国产芯片、框架完成训练', s:'中国电信今日正式发布星辰大模型系列新成员 Xing4.1-Preview，此前该模型已在各大平台开源。据介绍，作为一款全…（来源：IT之家）', u:'https://www.ithome.com/1/037/086.htm'},
     {c:'HOT', d:'2026-12-04T16:48', t:'AI 已经能「开盒」所有人', s:'AI 已经不知不觉中，改变了人类社会里太多的规则#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内…（来源：爱范儿）', u:'https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-04T16:47', t:'即梦上线全新桌面客户端，提供一站式 AI 创作体验', s:'12月3日，即梦AI正式上线全新桌面客户端，面向专业视频创作者，构建一站式AI创作工作台，提供大屏高清创作、工程化项目管…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html'},
     {c:'INDUSTRY', d:'2026-12-04T16:45', t:'首批嘉宾公布：GAIR 全球人工智能与机器人大会', s:'2016 年，AlphaGo 落下第 37 手“神之一手”，深度神经网络从默默蓄力的实验室走向公众视野，也宣告了一个十年…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'INDUSTRY', d:'2026-12-04T15:43', t:'2026稀土掘金JueJinXLab 年度大会观众报名开启', s:'聚焦「AI 带来的新生意」，2026JueJinXLab年度大会开放观众报名2026 年 12 月 26 日（周六）09…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/7fKwYk54it56GKvV.html'},
   ];
   const TIMELINE = [
+    ['12-04 20:15','安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元'],
+    ['12-04 20:05','台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti'],
     ['12-04 19:40','940 → 398 元：洒拖 LITE2 擦窗机器人新低，冬季可用不伤玻璃胶条'],
     ['12-04 19:30','QuotaPanel v0.4.0 支持自定义额度源，界面支持俄语'],
     ['12-04 19:22','谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型'],
     ['12-04 19:15','抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论'],
-    ['12-04 18:25','phimint：Rust 写的终端 AI 编程 agent — v0.16.0 发布：doctor 探针裁决、模型降级链与发布签名校验'],
-    ['12-04 18:21','AI时代，我们能从Rockstar和GTA学到什么'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338938, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:332587, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:316246, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238432, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204235, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158068, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156893, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146839, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125430, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124821, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:338963, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:332596, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:316256, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238436, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204241, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158071, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:156901, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146843, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125439, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124824, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
