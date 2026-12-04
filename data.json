@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-04T21:31:09",
+  "updated": "2026-12-04T22:01:48",
   "news": [
+    {
+      "c": "MEDDEVICE",
+      "d": "2026-12-04T20:59",
+      "t": "AI健康医疗来了:能帮医生大忙，别把它当成能自己看病的机器医生",
+      "s": "AI健康医疗来了:能帮医生大忙，别把它当成能自己看病的机器医生（来源：头条设备AI）",
+      "u": "https://www.toutiao.com/article/7715336288748814848/"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-04T20:15",
@@ -133,16 +140,13 @@
       "t": "医疗器械临床试验数字化转型:行业正在发生什么变化?",
       "s": "医疗器械临床试验数字化转型:行业正在发生什么变化?（来源：头条设备AI）",
       "u": "https://www.toutiao.com/article/7715357903338603059/"
-    },
-    {
-      "c": "INDUSTRY",
-      "d": "2026-12-04T15:43",
-      "t": "2026稀土掘金JueJinXLab 年度大会观众报名开启",
-      "s": "聚焦「AI 带来的新生意」，2026JueJinXLab年度大会开放观众报名2026 年 12 月 26 日（周六）09…（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/industrynews/7fKwYk54it56GKvV.html"
     }
   ],
   "timeline": [
+    [
+      "12-04 20:59",
+      "AI健康医疗来了:能帮医生大忙，别把它当成能自己看病的机器医生"
+    ],
     [
       "12-04 20:15",
       "安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元"
@@ -162,10 +166,6 @@
     [
       "12-04 19:22",
       "谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型"
-    ],
-    [
-      "12-04 19:15",
-      "抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 339019,
+      "s": 339053,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 332611,
+      "s": 332625,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 316280,
+      "s": 316304,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238449,
+      "s": 238453,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 204260,
+      "s": 204271,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158078,
+      "s": 158082,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 156922,
+      "s": 156929,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146846,
+      "s": 146848,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 125467,
+      "s": 125477,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124828,
+      "s": 124835,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
