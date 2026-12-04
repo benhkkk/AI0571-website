@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-04T23:31:23",
+  "updated": "2026-12-05T00:01:45",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-04T23:37",
+      "t": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
+      "s": "据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/037/311.htm"
+    },
     {
       "c": "MEDDEVICE",
       "d": "2026-12-04T22:27",
@@ -101,13 +108,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-04T18:07",
-      "t": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
-      "s": "阿里巴巴今日宣布，开放“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合，加速科学发现与创新进程。官方表…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/190.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-04T17:35",
       "t": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
       "s": "模型进入实验室的速度，正在追上它进入办公室的速度。 作者丨周蕾 编辑丨岑峰 12月4日，阶跃星辰宣布正式发起“阶跃科研助…（来源：雷锋网）",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-04 23:37",
+      "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场"
+    ],
+    [
       "12-04 22:27",
       "湖南“人工智能进万家”启幕 医疗器械企业加码智能家庭健康消费"
     ],
@@ -162,10 +166,6 @@
     [
       "12-04 20:15",
       "安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元"
-    ],
-    [
-      "12-04 20:05",
-      "台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 339159,
+      "s": 339192,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 332661,
+      "s": 332669,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 316349,
+      "s": 316378,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238470,
+      "s": 238475,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 204297,
+      "s": 204302,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158090,
+      "s": 158091,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 156957,
+      "s": 156971,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146857,
+      "s": 146861,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 125505,
+      "s": 125516,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124854,
+      "s": 124856,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
