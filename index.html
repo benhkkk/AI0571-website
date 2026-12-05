@@ -459,6 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-05T16:16', t:'豆包开始卖AI同事：字节想让AI真正进入企业', s:'豆包开始卖AI同事：字节想让AI真正进入企业（来源：钛媒体）', u:'https://www.tmtpost.com/8229788.html'},
+    {c:'INDUSTRY', d:'2026-12-05T16:16', t:'2026年AI短剧：狂欢、清场与还债', s:'进入强监管时代。（来源：钛媒体）', u:'https://www.tmtpost.com/8229709.html'},
+    {c:'MODEL', d:'2026-12-05T16:01', t:'大模型越强，机器人的“大脑”越不值钱', s:'具身智能进入“大脑贬值，身体升值”的时代（来源：钛媒体）', u:'https://www.tmtpost.com/8229539.html'},
     {c:'HOT', d:'2026-12-05T15:52', t:'盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失', s:'比尔 · 盖茨（Bill Gates）昨日（12 月 4 日）发表致美国国会的公开信，直言许多工作岗位会因 AI 而消失…（来源：IT之家）', u:'https://www.ithome.com/1/037/457.htm'},
     {c:'MODEL', d:'2026-12-05T15:28', t:'MiniMax M4 获 Artificial Analysis 47 分，下一代 M4.1 模型已在开发中并承诺继续缩小与 Opus 5.5 的差距', s:'稀宇科技（MiniMax）开发者关系负责人 Ryan Lee 今日表示，新一代大模型 M4.1 已在研发中，公司已经找到…（来源：IT之家）', u:'https://www.ithome.com/1/037/451.htm'},
     {c:'HOT', d:'2026-12-05T15:28', t:'孟京辉把AI请进剧场，现场还成立吗？', s:'现场正在被重新发明（来源：钛媒体）', u:'https://www.tmtpost.com/8229508.html'},
@@ -476,29 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-05T10:03', t:'用了 AI 之后，我变得不幸福了', s:'年轻人的 AI 困境#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-05T09:07', t:'Edge AI Daily 早报（12月5日）', s:'谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Met…（来源：钛媒体）', u:'https://www.tmtpost.com/8229909.html'},
     {c:'HOT', d:'2026-12-05T08:28', t:'早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排', s:'· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记…（来源：爱范儿）', u:'https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'INDUSTRY', d:'2026-12-04T23:08', t:'IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长', s:'中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。2026年…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html'},
-    {c:'MEDDEVICE', d:'2026-12-04T22:27', t:'湖南“人工智能进万家”启幕 医疗器械企业加码智能家庭健康消费', s:'湖南“人工智能进万家”启幕 医疗器械企业加码智能家庭健康消费（来源：头条设备AI）', u:'https://www.toutiao.com/article/7715455403043193370/'},
-    {c:'MODEL', d:'2026-12-04T19:30', t:'QuotaPanel v0.4.0 支持自定义额度源，界面支持俄语', s:'额度源从 17 个开到 28 个，你还能自己再接一个。 QuotaPanel 是个桌面小面板，把 Claude、Code…（来源：OSCHINA）', u:'https://www.oschina.net/news/504072'},
   ];
   const TIMELINE = [
+    ['12-05 16:16','豆包开始卖AI同事：字节想让AI真正进入企业'],
+    ['12-05 16:16','2026年AI短剧：狂欢、清场与还债'],
+    ['12-05 16:01','大模型越强，机器人的“大脑”越不值钱'],
     ['12-05 15:52','盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失'],
     ['12-05 15:28','MiniMax M4 获 Artificial Analysis 47 分，下一代 M4.1 模型已在开发中并承诺继续缩小与 Opus 5.5 的差距'],
     ['12-05 15:28','孟京辉把AI请进剧场，现场还成立吗？'],
-    ['12-05 15:16','英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架'],
-    ['12-05 15:16','Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进'],
-    ['12-05 15:14','OpenAI被困在增长里'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:339829, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:332986, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:316728, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238618, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204501, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158155, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:157203, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146922, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125712, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124963, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:339857, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:332998, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:316740, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238620, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204507, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158156, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:157216, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146923, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125721, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124966, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
