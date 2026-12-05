@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:31:24",
+  "updated": "2026-12-05T14:01:47",
   "news": [
     {
       "c": "MEDPHARMA",
@@ -80,13 +80,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-05T08:10",
-      "t": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
-      "s": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车…（来源：极客公园）",
-      "u": "http://www.geekpark.net/news/374930"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-05T08:08",
       "t": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
       "s": "当地时间 4 日，YouTube 通过官方博客宣布，完全由 AI 生成的音乐将无法获得 YouTube Premium …（来源：IT之家）",
@@ -140,6 +133,13 @@
       "t": "AI Coding狂飙，离企业生产力还有多远？",
       "s": "“30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做…（来源：雷锋网）",
       "u": "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-04T18:25",
+      "t": "phimint：Rust 写的终端 AI 编程 agent — v0.16.0 发布：doctor 探针裁决、模型降级链与发布签名校验",
+      "s": "phimint v0.16.0 已发布（2026-12-04）。phimint 是一个用 Rust 写的终端 AI 编程…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504071"
     }
   ],
   "timeline": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 339719,
+      "s": 339742,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 332919,
+      "s": 332929,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 316674,
+      "s": 316686,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238593,
+      "s": 238598,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 204470,
+      "s": 204475,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158146,
+      "s": 158148,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157165,
+      "s": 157173,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146911,
+      "s": 146913,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 125674,
+      "s": 125684,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124942,
+      "s": 124945,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
