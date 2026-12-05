@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-05T07:31:38",
+  "updated": "2026-12-05T08:03:03",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-05T07:41",
+      "t": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
+      "s": "穆罕默德 · 祖拉利持续记录着将 AI 整合进自己 1994 款 Jeep 切诺基的进展。继利用 Anthropic 的…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/037/335.htm"
+    },
     {
       "c": "FUNDING",
       "d": "2026-12-05T07:11",
@@ -63,13 +70,6 @@
       "t": "台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti",
       "s": "根据 Reddit 英伟达板块上的一篇热门文章，英伟达入门级显卡 RTX 5050 所采用的 GPU 芯片成本约为 39…（来源：IT之家）",
       "u": "https://www.ithome.com/1/037/265.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-04T19:40",
-      "t": "940 → 398 元：洒拖 LITE2 擦窗机器人新低，冬季可用不伤玻璃胶条",
-      "s": "洒拖（SATUO）LITE2 擦窗机器人日常 940 元，冬季可用，不伤玻璃胶条，今日仅需 398 元破冰新低。擦拭压力…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/262.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-05 07:41",
+      "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷"
+    ],
+    [
       "12-05 07:11",
       "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”"
     ],
@@ -162,10 +166,6 @@
     [
       "12-04 22:27",
       "湖南“人工智能进万家”启幕 医疗器械企业加码智能家庭健康消费"
-    ],
-    [
-      "12-04 22:15",
-      "马斯克再次点赞中国制造：中国非常了不起，推荐大家去中国看看"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 339502,
+      "s": 339512,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 332825,
+      "s": 332835,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 316574,
+      "s": 316586,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238545,
+      "s": 238543,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 204402,
+      "s": 204404,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158119,
+      "s": 158125,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157101,
+      "s": 157104,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146885,
+      "s": 146888,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 125607,
+      "s": 125613,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124901,
+      "s": 124905,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
