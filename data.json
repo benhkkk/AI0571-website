@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-05T19:31:21",
+  "updated": "2026-12-05T20:01:26",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-05T19:28",
+      "t": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+      "s": "12 月 4 日，抖音生活服务更新《抖音生活服务 AIGC 创作规范》，明确 AI 标识、素材授权、营销真实性等要求。据…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/037/527.htm"
+    },
     {
       "c": "MEDPHARMA",
       "d": "2026-12-05T18:58",
@@ -133,16 +140,13 @@
       "t": "中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：生成 3D 动画的稳定性确实存在一定问题，非常重视用户意见",
       "s": "在 2026 数智科技生态大会上，中电信人工智能科技有限公司（中国电信旗下公司）总经理何忠江回应了自研大模型 Xing4…（来源：IT之家）",
       "u": "https://www.ithome.com/1/037/475.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-05T16:07",
-      "t": "日本开发者向数据黑市投放 6 亿条 AI 假信息，故意建漏洞网站诱捕黑客",
-      "s": "日本开发者、媒体艺术家半田壮玄（Sogen Handa）利用 AI 生成 6 亿条虚构的个人信息，并将这些数据放入一个故…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/468.htm"
     }
   ],
   "timeline": [
+    [
+      "12-05 19:28",
+      "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象"
+    ],
     [
       "12-05 18:58",
       "狂揽144亿美元!AI制药翻倍狂飙，「卖水人」先吃红利"
@@ -162,10 +166,6 @@
     [
       "12-05 18:38",
       "云厂商和芯片厂商，开始互换身份"
-    ],
-    [
-      "12-05 17:51",
-      "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 339982,
+      "s": 339996,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 333055,
+      "s": 333063,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 316784,
+      "s": 316790,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238652,
+      "s": 238656,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 204552,
+      "s": 204560,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158172,
+      "s": 158173,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157249,
+      "s": 157253,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 125768,
+      "s": 125773,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
