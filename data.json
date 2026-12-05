@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-05T08:31:16",
+  "updated": "2026-12-05T09:01:40",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-05T08:31",
+      "t": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
+      "s": "据彭博社今天（5 日）凌晨报道，Anthropic 和 OpenAI 披露的夏季安全事件引起欧盟关注。由于两家公司的 A…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/037/345.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-05T08:28",
@@ -73,13 +80,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-04T22:08",
-      "t": "谷歌更新 Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有效性",
-      "s": "谷歌宣布已在 Gemini Interactions API 中推出会话中途修改系统指令和工具列表的功能，目前暂处于预览…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/286.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-04T19:30",
       "t": "QuotaPanel v0.4.0 支持自定义额度源，界面支持俄语",
       "s": "额度源从 17 个开到 28 个，你还能自己再接一个。 QuotaPanel 是个桌面小面板，把 Claude、Code…（来源：OSCHINA）",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-05 08:31",
+      "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查"
+    ],
+    [
       "12-05 08:28",
       "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排"
     ],
@@ -162,10 +166,6 @@
     [
       "12-05 07:11",
       "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”"
-    ],
-    [
-      "12-05 02:08",
-      "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 339524,
+      "s": 339541,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 332833,
+      "s": 332844,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 316587,
+      "s": 316602,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238546,
+      "s": 238551,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 204403,
+      "s": 204409,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158125,
+      "s": 158131,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157108,
+      "s": 157117,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146889,
+      "s": 146887,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 125617,
+      "s": 125624,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 124908,
+      "s": 124911,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
