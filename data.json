@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:01:22",
+  "updated": "2026-12-06T05:31:20",
   "news": [
     {
       "c": "HOT",
@@ -7,6 +7,13 @@
       "t": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
       "s": "据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩…（来源：IT之家）",
       "u": "https://www.ithome.com/1/037/556.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-05T22:16",
+      "t": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
+      "s": "作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？ 当拍摄…（来源：极客公园）",
+      "u": "http://www.geekpark.net/news/374938"
     },
     {
       "c": "MEDPHARMA",
@@ -133,19 +140,16 @@
       "t": "人形机器人正在逃离替代窄门",
       "s": "算不平替代账，游乐设施或成新解（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8229920.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-05T16:38",
-      "t": "AI 是水电，但修路的人不赚钱",
-      "s": "48.5% 的企业说，AI 项目回报低于预期。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8229888.html"
     }
   ],
   "timeline": [
     [
       "12-05 23:15",
       "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民"
+    ],
+    [
+      "12-05 22:16",
+      "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27"
     ],
     [
       "12-05 22:06",
@@ -162,10 +166,6 @@
     [
       "12-05 20:18",
       "Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI"
-    ],
-    [
-      "12-05 19:46",
-      "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的…"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 340388,
+      "s": 340402,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 333260,
+      "s": 333276,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 317064,
+      "s": 317074,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238764,
+      "s": 238766,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 204728,
+      "s": 204735,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158226,
+      "s": 158229,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157395,
+      "s": 157403,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 146977,
+      "s": 146979,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 125929,
+      "s": 125935,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125063,
+      "s": 125065,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
