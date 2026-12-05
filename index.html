@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-05T20:18', t:'Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI', s:'Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）在 X 上发文称，谷歌 Gemini …（来源：IT之家）', u:'https://www.ithome.com/1/037/535.htm'},
+    {c:'MODEL', d:'2026-12-05T19:46', t:'首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄', s:'以破解初代 iPhone 闻名的传奇黑客乔治 · 霍兹（George Hotz，网名 geohot）公开承认，人工智能在…（来源：IT之家）', u:'https://www.ithome.com/1/037/528.htm'},
     {c:'MODEL', d:'2026-12-05T19:28', t:'抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象', s:'12 月 4 日，抖音生活服务更新《抖音生活服务 AIGC 创作规范》，明确 AI 标识、素材授权、营销真实性等要求。据…（来源：IT之家）', u:'https://www.ithome.com/1/037/527.htm'},
     {c:'MEDPHARMA', d:'2026-12-05T18:58', t:'狂揽144亿美元!AI制药翻倍狂飙，「卖水人」先吃红利', s:'狂揽144亿美元!AI制药翻倍狂飙，「卖水人」先吃红利（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715772688899342858/'},
     {c:'HOT', d:'2026-12-05T18:55', t:'50万人一夜爆仓！比特币跌破4.3万美元', s:'AI砸出来的坑，谁来填?（来源：钛媒体）', u:'https://www.tmtpost.com/8230137.html'},
@@ -468,37 +470,35 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-05T17:51', t:'阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等', s:'千问 AI 眼镜官方微博 12 月 5 日宣布，千问 AI 眼镜 N1 系列开始推送 OTA 1.8.0 版本，官方称本…（来源：IT之家）', u:'https://www.ithome.com/1/037/503.htm'},
     {c:'MODEL', d:'2026-12-05T17:41', t:'OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证', s:'OpenAI 在其公开数学研究仓库中发布了一组关于四维光滑庞加莱猜想的预印本论文，声称利用内部 AI 模型构造出了该猜想…（来源：IT之家）', u:'https://www.ithome.com/1/037/501.htm'},
     {c:'HOT', d:'2026-12-05T17:32', t:'特斯拉：Terafab 芯片超级工厂有望成为地球上最大的建筑', s:'特斯拉今日发文称，超大规模 AI 芯片制造项目 Terafab 迎来更多建设进展。据其透露，特斯拉奥斯汀芯片超级工厂将于…（来源：IT之家）', u:'https://www.ithome.com/1/037/499.htm'},
-    {c:'MODEL', d:'2026-12-05T17:22', t:'DeepSeek爆改成循环Transformer！4张GPU就能循环8轮', s:'循环放进编码器，真的更有用吗？（来源：量子位）', u:'https://www.qbitai.com/2026/12/515552.html'},
-    {c:'MODEL', d:'2026-12-05T17:19', t:'Claude预训练loss曲线公开！烧掉的算力远低预期', s:'Anthropic公开历代Claude训练底牌（来源：量子位）', u:'https://www.qbitai.com/2026/12/515539.html'},
-    {c:'MODEL', d:'2026-12-05T17:13', t:'上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品', s:'1999年，Agent就得有记忆了（来源：量子位）', u:'https://www.qbitai.com/2026/12/515519.html'},
-    {c:'HOT', d:'2026-12-05T17:05', t:'刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！', s:'两条技术路线，寻找四维空间的反例（来源：量子位）', u:'https://www.qbitai.com/2026/12/515507.html'},
     {c:'HOT', d:'2026-12-05T17:03', t:'我国首台自研 4500 米级深海遥控潜水器：“海马”号水下机器人完成 1000 潜次作业任务', s:'据央视新闻从自然资源部了解到，今天（12 月 5 日），我国首台自主研发的 4500 米级深海遥控潜水器“海马”号，圆满…（来源：IT之家）', u:'https://www.ithome.com/1/037/491.htm'},
     {c:'HOT', d:'2026-12-05T16:52', t:'人形机器人正在逃离替代窄门', s:'算不平替代账，游乐设施或成新解（来源：钛媒体）', u:'https://www.tmtpost.com/8229920.html'},
     {c:'HOT', d:'2026-12-05T16:38', t:'AI 是水电，但修路的人不赚钱', s:'48.5% 的企业说，AI 项目回报低于预期。（来源：钛媒体）', u:'https://www.tmtpost.com/8229888.html'},
     {c:'MODEL', d:'2026-12-05T16:23', t:'比尔盖茨炮轰马斯克：警告 AI 巨头掌握“前所未有权力”并呼吁政府加强监管，马斯克回应称盖茨怎么看都不是个好人', s:'当地时间 12 月 3 日，《经济学人》发布了一篇对微软联合创始人比尔 · 盖茨的专访文章。在此次专访中，比尔 · 盖茨…（来源：IT之家）', u:'https://www.ithome.com/1/037/485.htm'},
     {c:'HOT', d:'2026-12-05T16:16', t:'豆包开始卖AI同事：字节想让AI真正进入企业', s:'豆包开始卖AI同事：字节想让AI真正进入企业（来源：钛媒体）', u:'https://www.tmtpost.com/8229788.html'},
     {c:'INDUSTRY', d:'2026-12-05T16:16', t:'2026年AI短剧：狂欢、清场与还债', s:'进入强监管时代。（来源：钛媒体）', u:'https://www.tmtpost.com/8229709.html'},
-    {c:'MODEL', d:'2026-12-05T16:09', t:'中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：生成 3D 动画的稳定性确实存在一定问题，非常重视用户意见', s:'在 2026 数智科技生态大会上，中电信人工智能科技有限公司（中国电信旗下公司）总经理何忠江回应了自研大模型 Xing4…（来源：IT之家）', u:'https://www.ithome.com/1/037/475.htm'},
+    {c:'MEDPHARMA', d:'2026-12-05T12:18', t:'Gingko拿下自动化实验室大单，AI制药催生了一门新生意', s:'Gingko拿下自动化实验室大单，AI制药催生了一门新生意（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715669397897052726/'},
+    {c:'MODEL', d:'2026-12-05T12:00', t:'每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了', s:'给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent#欢迎关注爱范儿官方微信公众号：爱范儿（微信…（来源：爱范儿）', u:'https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign'},
+    {c:'MEDPHARMA', d:'2026-12-05T10:06', t:'英伟达、谷歌轮番祭出生物模型:AI制药浪潮正盛 湿实验仍是硬门槛', s:'英伟达、谷歌轮番祭出生物模型:AI制药浪潮正盛 湿实验仍是硬门槛（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715635441458594331/'},
   ];
   const TIMELINE = [
+    ['12-05 20:18','Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI'],
+    ['12-05 19:46','首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的…'],
     ['12-05 19:28','抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象'],
     ['12-05 18:58','狂揽144亿美元!AI制药翻倍狂飙，「卖水人」先吃红利'],
     ['12-05 18:55','50万人一夜爆仓！比特币跌破4.3万美元'],
     ['12-05 18:44','从硅谷到春晚：拉新补贴，到底有多少钱白花了'],
-    ['12-05 18:39','具身智能“数据”生意：百亿资本押注，商业化待解'],
-    ['12-05 18:38','云厂商和芯片厂商，开始互换身份'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:339996, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:333063, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:316790, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238656, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204560, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158173, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:157253, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146938, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125773, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:124999, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:340013, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:333068, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:316805, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238661, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204570, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158178, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:157259, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146939, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125783, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125005, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
