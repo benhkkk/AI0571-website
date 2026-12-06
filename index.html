@@ -460,6 +460,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
     {c:'INDUSTRY', d:'2026-12-06T09:47', t:'Edge AI Daily 早报（12月6日）', s:'前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁…（来源：钛媒体）', u:'https://www.tmtpost.com/8230339.html'},
+    {c:'MODEL', d:'2026-12-06T09:39', t:'Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题', s:'一名任职于 Anthropic 的数学家上个月利用 Claude，破解了数学界最知名的未解难题。不过为这道难题设立百万美…（来源：IT之家）', u:'https://www.ithome.com/1/037/599.htm'},
     {c:'MODEL', d:'2026-12-06T09:25', t:'美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段', s:'从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RS…（来源：钛媒体）', u:'https://www.tmtpost.com/8230262.html'},
     {c:'HOT', d:'2026-12-06T09:06', t:'GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师', s:'据 Business Insider 报道，当地时间本周在拉斯维加斯举办的 AI Insider 线下活动上，前 Git…（来源：IT之家）', u:'https://www.ithome.com/1/037/593.htm'},
     {c:'MODEL', d:'2026-12-06T08:59', t:'全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态', s:'据“成都发布”官方今日消息，野鸟（成都）科技有限公司自主研发的全自动上门垃圾清收机器人 X2，经科技查新认定，为全球首款…（来源：IT之家）', u:'https://www.ithome.com/1/037/591.htm'},
@@ -469,7 +470,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'INDUSTRY', d:'2026-12-06T07:00', t:'马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用', s:'在特斯拉 2026 年年度股东大会上，埃隆 · 马斯克（Elon Musk）表示，目前在 AI4 上运行的 FSD 软件…（来源：IT之家）', u:'https://www.ithome.com/1/037/567.htm'},
     {c:'INDUSTRY', d:'2026-12-06T06:50', t:'消息称 OpenAI 年化营收约 500 亿美元，增长未达预期', s:'据消息人士向《华尔街日报》透露，截至 11 月底，OpenAI 的年化营收约为 500 亿美元（IT之家注：现汇率约合 …（来源：IT之家）', u:'https://www.ithome.com/1/037/563.htm'},
     {c:'MODEL', d:'2026-12-06T06:48', t:'Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学', s:'Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的…（来源：IT之家）', u:'https://www.ithome.com/1/037/562.htm'},
-    {c:'INDUSTRY', d:'2026-12-06T02:00', t:'Omdia：全球智能头显出货量 2030 年将达 6000 万部，AI 眼镜将贡献主要增量', s:'Omdia 发文，预测全球智能头显设备年出货量将从 2025 年的 1540 万部增长至 2030 年的 6000 万部…（来源：IT之家）', u:'https://www.ithome.com/1/037/559.htm'},
     {c:'MEDPHARMA', d:'2026-12-05T22:06', t:'AI制药如何落地破局?武汉学者、企业家共探靶点发现与药物设计', s:'AI制药如何落地破局?武汉学者、企业家共探靶点发现与药物设计（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715820862431117850/'},
     {c:'MEDPHARMA', d:'2026-12-05T18:58', t:'狂揽144亿美元!AI制药翻倍狂飙，「卖水人」先吃红利', s:'狂揽144亿美元!AI制药翻倍狂飙，「卖水人」先吃红利（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715772688899342858/'},
     {c:'HOT', d:'2026-12-05T18:55', t:'50万人一夜爆仓！比特币跌破4.3万美元', s:'AI砸出来的坑，谁来填?（来源：钛媒体）', u:'https://www.tmtpost.com/8230137.html'},
@@ -482,23 +482,23 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   ];
   const TIMELINE = [
     ['12-06 09:47','Edge AI Daily 早报（12月6日）'],
+    ['12-06 09:39','Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题'],
     ['12-06 09:25','美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段'],
     ['12-06 09:06','GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师'],
     ['12-06 08:59','全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态'],
     ['12-06 08:05','马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理'],
-    ['12-06 07:42','刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:340536, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:333357, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:317167, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238785, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204793, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158242, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:157443, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146996, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126003, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125093, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:340546, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:333365, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:317177, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238790, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204800, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158244, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:157445, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146998, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126012, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125096, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
