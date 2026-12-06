@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-06T08:59', t:'全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态', s:'据“成都发布”官方今日消息，野鸟（成都）科技有限公司自主研发的全自动上门垃圾清收机器人 X2，经科技查新认定，为全球首款…（来源：IT之家）', u:'https://www.ithome.com/1/037/591.htm'},
+    {c:'MODEL', d:'2026-12-06T08:38', t:'AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元', s:'Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12…（来源：极客公园）', u:'http://www.geekpark.net/news/374941'},
     {c:'HOT', d:'2026-12-06T08:05', t:'马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理', s:'SpaceX 创始人埃隆 · 马斯克（Elon Musk）近日针对一则 AI 显卡硬件租金回落的报道作出回应。他表示，小…（来源：IT之家）', u:'https://www.ithome.com/1/037/580.htm'},
     {c:'HOT', d:'2026-12-06T07:42', t:'刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁', s:'人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。#欢迎关注爱范儿官方微信公众号：爱范儿（…（来源：爱范儿）', u:'https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'INDUSTRY', d:'2026-12-06T07:13', t:'中国首个，哈尔滨工程大学深海机器人研究院成立', s:'哈尔滨工程大学深海机器人研究院于 11 月底在黑龙江哈尔滨举行成立大会。这是由国家队成立的中国首个深海机器人研究院，世航…（来源：IT之家）', u:'https://www.ithome.com/1/037/570.htm'},
@@ -467,8 +469,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-06T06:48', t:'Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学', s:'Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的…（来源：IT之家）', u:'https://www.ithome.com/1/037/562.htm'},
     {c:'INDUSTRY', d:'2026-12-06T02:00', t:'Omdia：全球智能头显出货量 2030 年将达 6000 万部，AI 眼镜将贡献主要增量', s:'Omdia 发文，预测全球智能头显设备年出货量将从 2025 年的 1540 万部增长至 2030 年的 6000 万部…（来源：IT之家）', u:'https://www.ithome.com/1/037/559.htm'},
     {c:'HOT', d:'2026-12-05T23:15', t:'62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民', s:'据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩…（来源：IT之家）', u:'https://www.ithome.com/1/037/556.htm'},
+    {c:'MODEL', d:'2026-12-05T22:16', t:'刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27', s:'作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？ 当拍摄…（来源：极客公园）', u:'http://www.geekpark.net/news/374938'},
     {c:'MEDPHARMA', d:'2026-12-05T22:06', t:'AI制药如何落地破局?武汉学者、企业家共探靶点发现与药物设计', s:'AI制药如何落地破局?武汉学者、企业家共探靶点发现与药物设计（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715820862431117850/'},
-    {c:'HOT', d:'2026-12-05T20:39', t:'业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米', s:'英特尔于当地时间 12 月 4 日举行的先进封装技术媒体圆桌会上宣布，公司已启动约 120×120 毫米、相当于 9 倍…（来源：IT之家）', u:'https://www.ithome.com/1/037/539.htm'},
     {c:'MEDPHARMA', d:'2026-12-05T18:58', t:'狂揽144亿美元!AI制药翻倍狂飙，「卖水人」先吃红利', s:'狂揽144亿美元!AI制药翻倍狂飙，「卖水人」先吃红利（来源：头条医药AI）', u:'https://www.toutiao.com/article/7715772688899342858/'},
     {c:'HOT', d:'2026-12-05T18:55', t:'50万人一夜爆仓！比特币跌破4.3万美元', s:'AI砸出来的坑，谁来填?（来源：钛媒体）', u:'https://www.tmtpost.com/8230137.html'},
     {c:'HOT', d:'2026-12-05T18:44', t:'从硅谷到春晚：拉新补贴，到底有多少钱白花了', s:'从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年…（来源：钛媒体）', u:'https://www.tmtpost.com/8230048.html'},
@@ -477,28 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-05T17:22', t:'DeepSeek爆改成循环Transformer！4张GPU就能循环8轮', s:'循环放进编码器，真的更有用吗？（来源：量子位）', u:'https://www.qbitai.com/2026/12/515552.html'},
     {c:'MODEL', d:'2026-12-05T17:19', t:'Claude预训练loss曲线公开！烧掉的算力远低预期', s:'Anthropic公开历代Claude训练底牌（来源：量子位）', u:'https://www.qbitai.com/2026/12/515539.html'},
     {c:'MODEL', d:'2026-12-05T17:13', t:'上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品', s:'1999年，Agent就得有记忆了（来源：量子位）', u:'https://www.qbitai.com/2026/12/515519.html'},
-    {c:'HOT', d:'2026-12-05T17:05', t:'刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！', s:'两条技术路线，寻找四维空间的反例（来源：量子位）', u:'https://www.qbitai.com/2026/12/515507.html'},
-    {c:'HOT', d:'2026-12-05T16:52', t:'人形机器人正在逃离替代窄门', s:'算不平替代账，游乐设施或成新解（来源：钛媒体）', u:'https://www.tmtpost.com/8229920.html'},
   ];
   const TIMELINE = [
+    ['12-06 08:59','全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态'],
+    ['12-06 08:38','AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元'],
     ['12-06 08:05','马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理'],
     ['12-06 07:42','刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁'],
     ['12-06 07:13','中国首个，哈尔滨工程大学深海机器人研究院成立'],
     ['12-06 07:00','马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用'],
-    ['12-06 06:50','消息称 OpenAI 年化营收约 500 亿美元，增长未达预期'],
-    ['12-06 06:48','Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:340494, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:333338, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:317138, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238780, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204777, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158238, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:157438, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146992, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:125993, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125089, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:340513, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:333351, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:317158, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:238781, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:204782, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158241, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:157442, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:146994, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126001, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125094, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
