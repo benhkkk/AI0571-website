@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-06T19:31:28",
+  "updated": "2026-12-06T20:01:45",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-06T19:55",
+      "t": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+      "s": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8230850.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-06T18:47",
@@ -133,16 +140,13 @@
       "t": "AI制药如何落地破局?武汉学者、企业家共探靶点发现与药物设计",
       "s": "AI制药如何落地破局?武汉学者、企业家共探靶点发现与药物设计（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7715820862431117850/"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-05T18:58",
-      "t": "狂揽144亿美元!AI制药翻倍狂飙，「卖水人」先吃红利",
-      "s": "狂揽144亿美元!AI制药翻倍狂飙，「卖水人」先吃红利（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7715772688899342858/"
     }
   ],
   "timeline": [
+    [
+      "12-06 19:55",
+      "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化"
+    ],
     [
       "12-06 18:47",
       "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况"
@@ -162,10 +166,6 @@
     [
       "12-06 18:24",
       "中美Agent创业，为什么不直接做生意？"
-    ],
-    [
-      "12-06 18:24",
-      "一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 340873,
+      "s": 340887,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 333567,
+      "s": 333583,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 317350,
+      "s": 317363,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238869,
+      "s": 238873,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 204936,
+      "s": 204945,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157582,
+      "s": 157593,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126195,
+      "s": 126210,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125160,
+      "s": 125163,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
