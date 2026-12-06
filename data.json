@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07T06:31:35",
+  "updated": "2026-12-07T07:01:17",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-07T06:56",
+      "t": "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "s": "据路透社当地时间 12 月 6 日报道，两名知情人士透露，由于越来越担心人工智能能够找出支撑数字经济的加密算法漏洞，美国…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/037/798.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-06T23:44",
@@ -93,13 +100,6 @@
       "u": "https://www.ithome.com/1/037/750.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-06T17:48",
-      "t": "摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练",
-      "s": "摩尔线程今日公告称，公司全功能 GPU 产品 MTT S5000 累计 20,000 卡订单对应产品已全部完成交付，应用…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/721.htm"
-    },
-    {
       "c": "INDUSTRY",
       "d": "2026-12-06T15:00",
       "t": "你的音乐年度报告，怎么越来越有 AI 味了？",
@@ -121,13 +121,6 @@
       "u": "https://www.qbitai.com/2026/12/515585.html"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-06T08:38",
-      "t": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
-      "s": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12…（来源：极客公园）",
-      "u": "http://www.geekpark.net/news/374941"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-06T07:42",
       "t": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
@@ -140,9 +133,20 @@
       "t": "AI制药爆发:新药以后靠“算”吗?",
       "s": "AI制药爆发:新药以后靠“算”吗?（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7715834051046720043/"
+    },
+    {
+      "c": "MEDPHARMA",
+      "d": "2026-12-05T22:06",
+      "t": "AI制药如何落地破局?武汉学者、企业家共探靶点发现与药物设计",
+      "s": "AI制药如何落地破局?武汉学者、企业家共探靶点发现与药物设计（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7715820862431117850/"
     }
   ],
   "timeline": [
+    [
+      "12-07 06:56",
+      "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究"
+    ],
     [
       "12-06 23:44",
       "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店"
@@ -162,10 +166,6 @@
     [
       "12-06 19:55",
       "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化"
-    ],
-    [
-      "12-06 18:47",
-      "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 341197,
+      "s": 341209,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 333863,
+      "s": 333873,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 317674,
+      "s": 317683,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 238985,
+      "s": 238988,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205117,
+      "s": 205123,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158342,
+      "s": 158345,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157791,
+      "s": 157797,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147080,
+      "s": 147081,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126386,
+      "s": 126393,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125246,
+      "s": 125253,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
