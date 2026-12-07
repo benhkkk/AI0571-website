@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-07T15:31:30",
+  "updated": "2026-12-07T16:01:52",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-07T15:59",
+      "t": "密码学的量子倒计时",
+      "s": "当量子计算与 AI 双重浪潮扑面而来，整个互联网赖以生存的加密基石正在被重新审视。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8231307.html"
+    },
     {
       "c": "INDUSTRY",
       "d": "2026-12-07T15:24",
       "t": "李开复：中国 AI 将以压倒性低价普及",
       "s": "据日经中文网今天报道，零一万物 CEO 李开复最近谈到中美 AI 竞争时表示，美国的 AI 战略就像是苹果 iPhone…（来源：IT之家）",
       "u": "https://www.ithome.com/1/038/014.htm"
+    },
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-07T15:16",
+      "t": "硅谷一线观察：五大问题看清AI周期的泡沫、监管与下一代｜2026 T-EDGE",
+      "s": "兴奋与焦虑之外，一个多面的硅谷正在成形。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8231445.html"
     },
     {
       "c": "MODEL",
@@ -59,13 +73,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-07T14:21",
-      "t": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
-      "s": "奥特曼：我根本没派活（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/515687.html"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-07T13:59",
       "t": "阶跃星辰困在期权诉讼里",
       "s": "一家估值百亿美元、正在冲刺港股的大模型公司，最近被十来个离职员工拖进了法院。公司据称为此备好了1亿元人民币回购款，但谈判…（来源：钛媒体）",
@@ -98,13 +105,6 @@
       "t": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
       "s": "模型、数据、训练框架都开源了（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/515669.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-07T12:30",
-      "t": "代码变快之后，交付仍在原地",
-      "s": "AI Coding的瓶颈，正在从生成能力转向工程能力。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8231263.html"
     },
     {
       "c": "HOT",
@@ -144,8 +144,16 @@
   ],
   "timeline": [
     [
+      "12-07 15:59",
+      "密码学的量子倒计时"
+    ],
+    [
       "12-07 15:24",
       "李开复：中国 AI 将以压倒性低价普及"
+    ],
+    [
+      "12-07 15:16",
+      "硅谷一线观察：五大问题看清AI周期的泡沫、监管与下一代｜2026 T-EDGE"
     ],
     [
       "12-07 15:11",
@@ -158,14 +166,6 @@
     [
       "12-07 14:49",
       "OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体，预示未来经济形态"
-    ],
-    [
-      "12-07 14:47",
-      "张朝阳谈 AI 短剧：就是电子榨菜，看多了也有点烦"
-    ],
-    [
-      "12-07 14:45",
-      "Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 341492,
+      "s": 341508,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 334083,
+      "s": 334097,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 317869,
+      "s": 317881,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239052,
+      "s": 239057,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205263,
+      "s": 205271,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158369,
+      "s": 158372,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157934,
+      "s": 157941,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147107,
+      "s": 147109,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126513,
+      "s": 126525,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125301,
+      "s": 125307,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
