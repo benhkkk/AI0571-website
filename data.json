@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07T22:02:27",
+  "updated": "2026-12-07T22:31:44",
   "news": [
+    {
+      "c": "FUNDING",
+      "d": "2026-12-07T21:57",
+      "t": "CoreWeave 拟以每股 60 美元组合价发行股票及认股权证，计划募资约 30 亿美元",
+      "s": "AI 云服务商 CoreWeave 今日向美国证券交易委员会（SEC）提交初步招股说明书补充文件，计划发行 700 万股…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/038/291.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-07T21:32",
@@ -49,13 +56,6 @@
       "t": "中国电信香港 AI 智算中心揭幕，规划总容量超 100MW",
       "s": "中国电信 · 香港 AI 智算中心今日揭幕。IT之家获悉，该中心规划总容量超 100MW，连接三大海缆登陆站，为 AI …（来源：IT之家）",
       "u": "https://www.ithome.com/1/038/246.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-07T18:53",
-      "t": "Kimi Code 桌面端官宣支持 Remote SSH，像操作本地电脑一样操作服务器",
-      "s": "Kimi 官方今日宣布，Kimi Code 桌面端现已支持 Remote SSH。通过 Kimi Code 桌面端，用户…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/038/244.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-07 21:57",
+      "CoreWeave 拟以每股 60 美元组合价发行股票及认股权证，计划募资约 30 亿美元"
+    ],
+    [
       "12-07 21:32",
       "SQLite 已发布最后一个纯人工编写版本，项目将引入 AI 协作"
     ],
@@ -162,10 +166,6 @@
     [
       "12-07 19:30",
       "夏普 Poketomo 口袋同萌聊天陪伴 AI 机器人上新，拥有“傲娇嘴硬”个性"
-    ],
-    [
-      "12-07 19:07",
-      "蓝色起源首次引入外部资本：英伟达 OpenAI 等参投，估值约 1400 亿美元"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 341723,
+      "s": 341737,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 334243,
+      "s": 334258,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 317995,
+      "s": 318018,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239126,
+      "s": 239134,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205381,
+      "s": 205392,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158402,
+      "s": 158401,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 158033,
+      "s": 158043,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147131,
+      "s": 147136,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126642,
+      "s": 126649,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125378,
+      "s": 125380,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
