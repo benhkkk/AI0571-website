@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-08T05:02:32",
+  "updated": "2026-12-08T05:32:14",
   "news": [
-    {
-      "c": "MODEL",
-      "d": "2026-12-08T01:43",
-      "t": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
-      "s": "作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款内部代号 M78的模型测试名额。 几…（来源：极客公园）",
-      "u": "http://www.geekpark.net/news/375030"
-    },
     {
       "c": "MODEL",
       "d": "2026-12-07T22:56",
@@ -35,13 +28,6 @@
       "t": "华为计算：让生成快于播放，Atlas 150 加速 MiniMax-H3 实现端到端实时率 < 1",
       "s": "华为计算今日发文，使用 8 张 Atlas 150 加速卡，5 秒视频生成仅需 4.379 秒，15 秒视频生成仅需 1…（来源：IT之家）",
       "u": "https://www.ithome.com/1/038/297.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-07T22:19",
-      "t": "国产大模型，出了一口恶气",
-      "s": "作者｜宇航猿 编辑｜靖宇 刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。 一头是海外巨头收紧了反蒸馏防线。1…（来源：极客公园）",
-      "u": "http://www.geekpark.net/news/375027"
     },
     {
       "c": "HOT",
@@ -140,13 +126,23 @@
       "t": "碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺",
       "s": "副标题-活体神经计算原型的实证边界·假说拆解·工程推演·文明风险的完整审计面向科普受众、脑工程与AI从业者、社会文明思辨…（来源：雷锋网）",
       "u": "https://www.leiphone.com/category/industrynews/PQ27vBfd0GqpN4Pg.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-07T16:59",
+      "t": "微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash",
+      "s": "微软最近开源的 Freehand 是一个 agent harness（智能体运行框架），它做的事情可以用一句话说完：把决…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504114"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-07T16:17",
+      "t": "合成数据：具身智能的\"预制菜\"，不是\"满汉全席\"",
+      "s": "2026年超千亿资本涌入世界模型与合成数据，叙事是\"真机太贵，仿真将取代它\"。本文拆六派玩家、用四十年理论史证明：合成数…（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8231374.html"
     }
   ],
   "timeline": [
-    [
-      "12-08 01:43",
-      "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了"
-    ],
     [
       "12-07 22:56",
       "漫威影业总裁凯文・费奇：《复仇者联盟 5》未使用 AI，对 AI 生成剧本与表演没兴趣"
@@ -164,8 +160,12 @@
       "华为计算：让生成快于播放，Atlas 150 加速 MiniMax-H3 实现端到端实时率 < 1"
     ],
     [
-      "12-07 22:19",
-      "国产大模型，出了一口恶气"
+      "12-07 22:15",
+      "Epic CEO 斯威尼回怼《堡垒之夜》使用 AI 素材争议：我们全面拥抱 AI"
+    ],
+    [
+      "12-07 21:57",
+      "CoreWeave 拟以每股 60 美元组合价发行股票及认股权证，计划募资约 30 亿美元"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 341920,
+      "s": 341934,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 334400,
+      "s": 334403,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 318390,
+      "s": 318416,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239193,
+      "s": 239200,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205490,
+      "s": 205496,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158428,
+      "s": 158429,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 158149,
+      "s": 158156,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147154,
+      "s": 147156,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126758,
+      "s": 126764,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125428,
+      "s": 125430,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
