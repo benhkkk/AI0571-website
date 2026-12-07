@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:32:26",
+  "updated": "2026-12-07T23:55:47",
   "news": [
     {
       "c": "MODEL",
@@ -28,6 +28,13 @@
       "t": "华为计算：让生成快于播放，Atlas 150 加速 MiniMax-H3 实现端到端实时率 < 1",
       "s": "华为计算今日发文，使用 8 张 Atlas 150 加速卡，5 秒视频生成仅需 4.379 秒，15 秒视频生成仅需 1…（来源：IT之家）",
       "u": "https://www.ithome.com/1/038/297.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-07T22:19",
+      "t": "国产大模型，出了一口恶气",
+      "s": "作者｜宇航猿 编辑｜靖宇 刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。 一头是海外巨头收紧了反蒸馏防线。1…（来源：极客公园）",
+      "u": "http://www.geekpark.net/news/375027"
     },
     {
       "c": "HOT",
@@ -133,13 +140,6 @@
       "t": "微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash",
       "s": "微软最近开源的 Freehand 是一个 agent harness（智能体运行框架），它做的事情可以用一句话说完：把决…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504114"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-07T16:17",
-      "t": "合成数据：具身智能的\"预制菜\"，不是\"满汉全席\"",
-      "s": "2026年超千亿资本涌入世界模型与合成数据，叙事是\"真机太贵，仿真将取代它\"。本文拆六派玩家、用四十年理论史证明：合成数…（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8231374.html"
     }
   ],
   "timeline": [
@@ -160,12 +160,12 @@
       "华为计算：让生成快于播放，Atlas 150 加速 MiniMax-H3 实现端到端实时率 < 1"
     ],
     [
-      "12-07 22:15",
-      "Epic CEO 斯威尼回怼《堡垒之夜》使用 AI 素材争议：我们全面拥抱 AI"
+      "12-07 22:19",
+      "国产大模型，出了一口恶气"
     ],
     [
-      "12-07 21:57",
-      "CoreWeave 拟以每股 60 美元组合价发行股票及认股权证，计划募资约 30 亿美元"
+      "12-07 22:15",
+      "Epic CEO 斯威尼回怼《堡垒之夜》使用 AI 素材争议：我们全面拥抱 AI"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 341768,
+      "s": 341781,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 334283,
+      "s": 334291,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 318062,
+      "s": 318075,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239149,
+      "s": 239152,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205411,
+      "s": 205417,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158406,
+      "s": 158408,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 158071,
+      "s": 158074,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126675,
+      "s": 126685,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125394,
+      "s": 125393,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
