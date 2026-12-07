@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T21:31:44",
+  "updated": "2026-12-07T22:02:27",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-07T21:32",
+      "t": "SQLite 已发布最后一个纯人工编写版本，项目将引入 AI 协作",
+      "s": "SQLite 作者 Richard Hipp 上周接受 HackerNoon 专访时表示，2026 年 10 月 16 …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/038/289.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-07T21:24",
+      "t": "视频生成模型 MAGI-2 API 上线：1080P 每秒 0.5 元，Batch API 每秒 0.3 元",
+      "s": "Sand.ai 三呆科技今日宣布面向国内开发者、AI 创作平台及企业客户开放 MAGI-2 标准 API 和 Batch…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/038/287.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-07T20:46",
@@ -86,13 +100,6 @@
       "u": "https://www.tmtpost.com/8231597.html"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-07T18:37",
-      "t": "杰普特：与北美某 AI 数据通信客户签订 5 亿美金战略框架协议",
-      "s": "杰普特今日发布公告称，公司近日与北美 AI 数据通信领域某客户签署战略合作协议。2027 年度，该客户预计向杰普特采购高…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/038/241.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-07T18:21",
       "t": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
@@ -105,13 +112,6 @@
       "t": "AI芯片越做越大，先进封装怎么跟？",
       "s": "AI的快速发展，正在重新定义性能。过去，性能在很大程度上取决于算力，而算力的提升有赖于更快的晶体管、更多的晶体管和更先进…（来源：雷锋网）",
       "u": "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-07T17:49",
-      "t": "本月亮相：荣耀 Magic9 Pro Max 手机全新配色“幸运红”公布",
-      "s": "荣耀全球首席营销官关海涛公布了荣耀 Magic9 Pro Max 手机全新配色“幸运红”。关海涛表示，感受到了大家的期待…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/038/196.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-07 21:32",
+      "SQLite 已发布最后一个纯人工编写版本，项目将引入 AI 协作"
+    ],
+    [
+      "12-07 21:24",
+      "视频生成模型 MAGI-2 API 上线：1080P 每秒 0.5 元，Batch API 每秒 0.3 元"
+    ],
+    [
       "12-07 20:46",
       "微软 CEO 纳德拉：企业使用最好的前沿 AI 模型未必会带来提升，动态调度更重要"
     ],
@@ -158,14 +166,6 @@
     [
       "12-07 19:07",
       "蓝色起源首次引入外部资本：英伟达 OpenAI 等参投，估值约 1400 亿美元"
-    ],
-    [
-      "12-07 19:05",
-      "中国电信香港 AI 智算中心揭幕，规划总容量超 100MW"
-    ],
-    [
-      "12-07 18:53",
-      "Kimi Code 桌面端官宣支持 Remote SSH，像操作本地电脑一样操作服务器"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 341704,
+      "s": 341723,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 334233,
+      "s": 334243,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 317986,
+      "s": 317995,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239119,
+      "s": 239126,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205370,
+      "s": 205381,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 158031,
+      "s": 158033,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147129,
+      "s": 147131,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126633,
+      "s": 126642,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125368,
+      "s": 125378,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
