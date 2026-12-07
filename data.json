@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07T09:31:31",
+  "updated": "2026-12-07T10:01:28",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-07T09:30",
+      "t": "韩国首尔市长吴世勋到访深圳，考察亿航空中交通、小马智行自动驾驶、优必选人形机器人",
+      "s": "韩国首尔市长吴世勋于 12 月 4 日至 12 日赴中国深圳、香港、上海，以及泰国曼谷、日本东京等亚洲五座城市进行为期 …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/037/835.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-07T08:30",
@@ -133,16 +140,13 @@
       "t": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
       "s": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。#欢迎关注爱范儿官方微信公众号：爱范儿（…（来源：爱范儿）",
       "u": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-05T22:57",
-      "t": "AI制药爆发:新药以后靠“算”吗?",
-      "s": "AI制药爆发:新药以后靠“算”吗?（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7715834051046720043/"
     }
   ],
   "timeline": [
+    [
+      "12-07 09:30",
+      "韩国首尔市长吴世勋到访深圳，考察亿航空中交通、小马智行自动驾驶、优必选人形机器人"
+    ],
     [
       "12-07 08:30",
       "Edge AI Daily 早报（12月7日）"
@@ -162,10 +166,6 @@
     [
       "12-07 06:56",
       "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究"
-    ],
-    [
-      "12-06 23:44",
-      "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 341279,
+      "s": 341299,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 333925,
+      "s": 333939,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 317738,
+      "s": 317747,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239006,
+      "s": 239010,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205165,
+      "s": 205171,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158349,
+      "s": 158353,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157833,
+      "s": 157836,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126424,
+      "s": 126433,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125262,
+      "s": 125266,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
