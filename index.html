@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'INDUSTRY', d:'2026-12-07T17:16', t:'OpenAI 奥尔特曼：密码学是“重大国家安全议题”，美国政府有权监管', s:'OpenAI 首席执行官萨姆 · 奥尔特曼最近在《The a16z Show》播客表示，密码学是“重大的国家安全议题”…（来源：IT之家）', u:'https://www.ithome.com/1/038/106.htm'},
+    {c:'MODEL', d:'2026-12-07T16:59', t:'微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash', s:'微软最近开源的 Freehand 是一个 agent harness（智能体运行框架），它做的事情可以用一句话说完：把决…（来源：OSCHINA）', u:'https://www.oschina.net/news/504114'},
     {c:'HOT', d:'2026-12-07T16:39', t:'美国加州新规：AI 客服必须能转人工', s:'据《旧金山纪事报》报道，美国加利福尼亚州近日通过 AB 1609 法案，要求在加州运营的部分企业在使用 AI 客服时必须…（来源：IT之家）', u:'https://www.ithome.com/1/038/094.htm'},
     {c:'MEDPHARMA', d:'2026-12-07T16:36', t:'OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药', s:'OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药（来源：头条医药AI）', u:'https://www.toutiao.com/article/7716478119342768683/'},
     {c:'MODEL', d:'2026-12-07T16:17', t:'合成数据：具身智能的"预制菜"，不是"满汉全席"', s:'2026年超千亿资本涌入世界模型与合成数据，叙事是"真机太贵，仿真将取代它"。本文拆六派玩家、用四十年理论史证明：合成数…（来源：钛媒体）', u:'https://www.tmtpost.com/8231374.html'},
@@ -474,30 +476,28 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'INDUSTRY', d:'2026-12-07T15:16', t:'硅谷一线观察：五大问题看清AI周期的泡沫、监管与下一代｜2026 T-EDGE', s:'兴奋与焦虑之外，一个多面的硅谷正在成形。（来源：钛媒体）', u:'https://www.tmtpost.com/8231445.html'},
     {c:'MODEL', d:'2026-12-07T15:11', t:'小米 AI 眼镜 Pro 外观公布：经典 D 型方框、全新半圆小框可选', s:'小米 AI 眼镜 Pro 将于 12 月 10 日晚 7 点发布，官方现已公布新品的外观海报。据介绍，小米 AI 眼镜 …（来源：IT之家）', u:'https://www.ithome.com/1/038/007.htm'},
     {c:'MODEL', d:'2026-12-07T15:03', t:'MiniMax 创始人闫俊杰：M4 模型内部自评 50 分，强化学习算力占比将提升至 50%', s:'12 月 6 日，2026 MiniMax 伙伴日在上海举办，MiniMax 创始人闫俊杰发表题为「Dare to Dr…（来源：IT之家）', u:'https://www.ithome.com/1/038/002.htm'},
-    {c:'MODEL', d:'2026-12-07T14:49', t:'OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体，预示未来经济形态', s:'萨姆 · 奥尔特曼（Sam Altman）表示，一些小型团队正在采用全新运作模式，可能会颠覆我们对企业组建方式的固有认知…（来源：IT之家）', u:'https://www.ithome.com/1/037/997.htm'},
     {c:'MODEL', d:'2026-12-07T14:21', t:'离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…', s:'奥特曼：我根本没派活（来源：量子位）', u:'https://www.qbitai.com/2026/12/515687.html'},
+    {c:'MODEL', d:'2026-12-07T14:01', t:'伯克利 ICSI Pamela Wisniewski ：用 AI 防「青少年诱拐」，需注意哪 4 点？| ACM MM 2026', s:'有时候，大模型比现实中的网络罪犯更懂心理操控。 作者丨徐晓飞 编辑丨张 驰 第九届 GAIR 大会即将召开，AIR 十年…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html'},
     {c:'MODEL', d:'2026-12-07T13:59', t:'阶跃星辰困在期权诉讼里', s:'一家估值百亿美元、正在冲刺港股的大模型公司，最近被十来个离职员工拖进了法院。公司据称为此备好了1亿元人民币回购款，但谈判…（来源：钛媒体）', u:'https://www.tmtpost.com/8231159.html'},
-    {c:'HOT', d:'2026-12-07T13:16', t:'新一代机器人走进了果园', s:'未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。（来源：钛媒体）', u:'https://www.tmtpost.com/8231053.html'},
-    {c:'FUNDING', d:'2026-12-07T13:16', t:'今年投出11个IPO，雷军换了打法', s:'宇树科技，Momenta，智谱，MiniMax，群核科技，这都是今年资本市场的热门IPO项目，背后都有一个共同的投资人…（来源：钛媒体）', u:'https://www.tmtpost.com/8231087.html'},
   ];
   const TIMELINE = [
+    ['12-07 17:16','OpenAI 奥尔特曼：密码学是“重大国家安全议题”，美国政府有权监管'],
+    ['12-07 16:59','微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash'],
     ['12-07 16:39','美国加州新规：AI 客服必须能转人工'],
     ['12-07 16:36','OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药'],
     ['12-07 16:17','合成数据：具身智能的"预制菜"，不是"满汉全席"'],
     ['12-07 16:09','AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS'],
-    ['12-07 16:03','评测，正在成为端侧AI的“最后一公里”'],
-    ['12-07 16:01','AI 大模型周榜：Gemini 4 Carbon High 居首，GLM 5.4 首登场'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:341558, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:334126, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:317899, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239065, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:205295, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158380, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:157956, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147112, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126544, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:341575, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:334139, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:317905, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239073, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:205309, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158384, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:157972, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147113, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126554, u:'https://github.com/Leonxlnx/taste-skill', new:false},
     {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125322, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
