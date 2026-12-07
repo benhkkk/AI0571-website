@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-07T15:02:46",
+  "updated": "2026-12-07T15:31:30",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-07T15:24",
+      "t": "李开复：中国 AI 将以压倒性低价普及",
+      "s": "据日经中文网今天报道，零一万物 CEO 李开复最近谈到中美 AI 竞争时表示，美国的 AI 战略就像是苹果 iPhone…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/038/014.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-07T15:11",
+      "t": "小米 AI 眼镜 Pro 外观公布：经典 D 型方框、全新半圆小框可选",
+      "s": "小米 AI 眼镜 Pro 将于 12 月 10 日晚 7 点发布，官方现已公布新品的外观海报。据介绍，小米 AI 眼镜 …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/038/007.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-07T15:03",
+      "t": "MiniMax 创始人闫俊杰：M4 模型内部自评 50 分，强化学习算力占比将提升至 50%",
+      "s": "12 月 6 日，2026 MiniMax 伙伴日在上海举办，MiniMax 创始人闫俊杰发表题为「Dare to Dr…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/038/002.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-07T14:49",
@@ -42,27 +63,6 @@
       "t": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
       "s": "奥特曼：我根本没派活（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/515687.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-07T14:11",
-      "t": "因担心 AI 破解风险，《富爸爸穷爸爸》作者清崎清仓全部加密货币",
-      "s": "《富爸爸穷爸爸》的作者罗伯特 · 清崎（Robert Kiyosaki）表示，他已经卖掉了手里所有加密货币。就在 16 …（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/951.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-07T14:07",
-      "t": "全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布",
-      "s": "据小米智能生态消息，全新小米 AI 眼镜 Pro 登场，定档 12 月 10 日晚 7 点发布。第一人称 Vlog 相机…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/950.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-07T14:07",
-      "t": "1699 → 841 元：华为智能眼镜 2 国补直降，支持 AI 语音助手 + 双耳立体声 + 手势控制",
-      "s": "华为智能眼镜 2 于 2023 年上市（至今无系列迭代新款），扬声器镜腿较上代更纤细，配备同向双振膜澎湃单元。各款售价如…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/949.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,18 @@
   ],
   "timeline": [
     [
+      "12-07 15:24",
+      "李开复：中国 AI 将以压倒性低价普及"
+    ],
+    [
+      "12-07 15:11",
+      "小米 AI 眼镜 Pro 外观公布：经典 D 型方框、全新半圆小框可选"
+    ],
+    [
+      "12-07 15:03",
+      "MiniMax 创始人闫俊杰：M4 模型内部自评 50 分，强化学习算力占比将提升至 50%"
+    ],
+    [
       "12-07 14:49",
       "OpenAI CEO 奥尔特曼：小团队搭配大量 AI 智能体，预示未来经济形态"
     ],
@@ -154,18 +166,6 @@
     [
       "12-07 14:45",
       "Anthropic CEO 阿莫迪：将积极推动建立严格的 AI 监管护栏"
-    ],
-    [
-      "12-07 14:32",
-      "阿里云灵骏真武 M890 超节点新增中卫可用区，单集群可达 10 万卡规模"
-    ],
-    [
-      "12-07 14:28",
-      "数据中心融资与审批承压，研究称 AI 新云厂商资本开支预期下调四成"
-    ],
-    [
-      "12-07 14:21",
-      "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 341479,
+      "s": 341492,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 334073,
+      "s": 334083,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 317859,
+      "s": 317869,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239045,
+      "s": 239052,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205256,
+      "s": 205263,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158366,
+      "s": 158369,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157928,
+      "s": 157934,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147104,
+      "s": 147107,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126510,
+      "s": 126513,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125297,
+      "s": 125301,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
