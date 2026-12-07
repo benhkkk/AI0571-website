@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-08T01:43', t:'2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了', s:'作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款内部代号 M78的模型测试名额。 几…（来源：极客公园）', u:'http://www.geekpark.net/news/375030'},
     {c:'MODEL', d:'2026-12-07T22:56', t:'漫威影业总裁凯文・费奇：《复仇者联盟 5》未使用 AI，对 AI 生成剧本与表演没兴趣', s:'据韩国 YTN 电视台今日报道，漫威影业总裁凯文・费奇表示，《复仇者联盟 5：毁灭之日》未使用 AI，漫威电影迄今也未用…（来源：IT之家）', u:'https://www.ithome.com/1/038/303.htm'},
     {c:'MODEL', d:'2026-12-07T22:45', t:'哈佛研究：美国仅 2.9% 消费者为 AI 付费，OpenAI ChatGPT、谷歌 Gemini 等一年留存率暴跌超 5 成', s:'据《财富》杂志 12 月 6 日报道，哈佛商学院教授马克 · 伊根（Mark Egan）等人于今年十月发表了 NBER …（来源：IT之家）', u:'https://www.ithome.com/1/038/300.htm'},
     {c:'MODEL', d:'2026-12-07T22:42', t:'Meta 旗下 AI 智能体应用 Muse 登陆欧盟地区 App Store', s:'据科技媒体 Macrumors 今天报道，Meta 旗下 Muse AI 智能体应用现已登陆欧盟地区的 App Stor…（来源：IT之家）', u:'https://www.ithome.com/1/038/299.htm'},
@@ -470,35 +471,34 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-07T21:24', t:'视频生成模型 MAGI-2 API 上线：1080P 每秒 0.5 元，Batch API 每秒 0.3 元', s:'Sand.ai 三呆科技今日宣布面向国内开发者、AI 创作平台及企业客户开放 MAGI-2 标准 API 和 Batch…（来源：IT之家）', u:'https://www.ithome.com/1/038/287.htm'},
     {c:'HOT', d:'2026-12-07T18:53', t:'三大门户的AI避险记', s:'26年后，搜狐、网易与新浪彻底走散在AI时代。（来源：钛媒体）', u:'https://www.tmtpost.com/8231640.html'},
     {c:'MODEL', d:'2026-12-07T18:51', t:'技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌', s:'12月5日，由CANN开源社区主办、南京大学承办的2026 CANN挑战赛全国总决赛正式收官。作为面向高校学子的底层AI…（来源：OSCHINA）', u:'https://www.oschina.net/news/504116'},
+    {c:'MEDPHARMA', d:'2026-12-07T18:50', t:'OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药', s:'OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药（来源：头条医药AI）', u:'https://www.toutiao.com/article/7716512616784429587/'},
     {c:'MODEL', d:'2026-12-07T18:47', t:'国产大模型的天花板，不该由英伟达决定', s:'国产大模型的上限，不该由英伟达决定#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您…（来源：爱范儿）', u:'https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'MEDPHARMA', d:'2026-12-07T18:43', t:'OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药', s:'AI制药的热钱从哪来（来源：钛媒体）', u:'https://www.tmtpost.com/8231521.html'},
     {c:'HOT', d:'2026-12-07T18:43', t:'从《姜子牙》到《疍家风云》：老牌导演，自学用AI拍动画长片', s:'资历和过往经验，全被打破（来源：钛媒体）', u:'https://www.tmtpost.com/8231535.html'},
     {c:'HOT', d:'2026-12-07T18:43', t:'具身智能热潮中，他们给AI恋人“手搓”身体', s:'情感陪伴不再只局限于App（来源：钛媒体）', u:'https://www.tmtpost.com/8231597.html'},
     {c:'HOT', d:'2026-12-07T18:21', t:'高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？', s:'20万用户验证、覆盖29省招录库（来源：量子位）', u:'https://www.qbitai.com/2026/12/515849.html'},
     {c:'HOT', d:'2026-12-07T18:18', t:'AI芯片越做越大，先进封装怎么跟？', s:'AI的快速发展，正在重新定义性能。过去，性能在很大程度上取决于算力，而算力的提升有赖于更快的晶体管、更多的晶体管和更先进…（来源：雷锋网）', u:'https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html'},
     {c:'MODEL', d:'2026-12-07T17:22', t:'一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机', s:'蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM（来源：量子位）', u:'https://www.qbitai.com/2026/12/515845.html'},
     {c:'HOT', d:'2026-12-07T16:59', t:'碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺', s:'副标题-活体神经计算原型的实证边界·假说拆解·工程推演·文明风险的完整审计面向科普受众、脑工程与AI从业者、社会文明思辨…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/PQ27vBfd0GqpN4Pg.html'},
-    {c:'MODEL', d:'2026-12-07T16:59', t:'微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash', s:'微软最近开源的 Freehand 是一个 agent harness（智能体运行框架），它做的事情可以用一句话说完：把决…（来源：OSCHINA）', u:'https://www.oschina.net/news/504114'},
   ];
   const TIMELINE = [
+    ['12-08 01:43','2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了'],
     ['12-07 22:56','漫威影业总裁凯文・费奇：《复仇者联盟 5》未使用 AI，对 AI 生成剧本与表演没兴趣'],
     ['12-07 22:45','哈佛研究：美国仅 2.9% 消费者为 AI 付费，OpenAI ChatGPT、谷歌 Gemini 等一年留存率暴跌超 5 成'],
     ['12-07 22:42','Meta 旗下 AI 智能体应用 Muse 登陆欧盟地区 App Store'],
     ['12-07 22:34','华为计算：让生成快于播放，Atlas 150 加速 MiniMax-H3 实现端到端实时率 < 1'],
     ['12-07 22:19','国产大模型，出了一口恶气'],
-    ['12-07 22:15','Epic CEO 斯威尼回怼《堡垒之夜》使用 AI 素材争议：我们全面拥抱 AI'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:341834, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:334331, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:318173, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239163, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:205444, u:'https://github.com/anthropics/skills', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:341852, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:334348, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:318211, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239173, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:205451, u:'https://github.com/anthropics/skills', new:false},
     {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158417, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158099, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158106, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147150, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126706, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125406, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126714, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125409, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
