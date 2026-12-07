@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07T12:01:23",
+  "updated": "2026-12-07T12:27:05",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-07T12:04",
+      "t": "马斯克：特斯拉将让优步司机转变为自动驾驶车队所有者",
+      "s": "Timcast IRL 主持人兼首席执行官 Tim Pool 今日在 X 平台上放出了采访马斯克的最新视频，马斯克在采访…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/037/923.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-07T12:00",
@@ -101,10 +108,10 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-07T09:52",
-      "t": "华为 MatePad Pro Max 等平板 HarmonyOS 7.0.0.130 新版本详情公布，含 AI 快捷栏、待机屏保等",
-      "s": "华为 MatePad Pro Max 等平板已于本月初率先推送了鸿蒙 HarmonyOS 7.0.0.130 版本升级…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/037/840.htm"
+      "d": "2026-12-07T09:59",
+      "t": "中国模型的大规模 RL 终于跑通了",
+      "s": "算力可以被限制，智能的上限不会被锁死。这条路，国模只能自己走通。 作者丨郑佳美 编辑丨岑 峰 这几年，国产大模型的能力一…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html"
     },
     {
       "c": "HOT",
@@ -112,6 +119,13 @@
       "t": "Edge AI Daily 早报（12月7日）",
       "s": "后量子密码迁移与AI密码审计升温：OpenAI、Anthropic提前迁移，NSA设定2027/2030节点；Claud…（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8230962.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-07T08:27",
+      "t": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
+      "s": "美国司法部：目前没有证据表明英伟达或其 CEO 黄仁勋涉嫌犯罪 12 月 6 日晚，英伟达暗盘日内涨超 7.37%。消息…（来源：极客公园）",
+      "u": "http://www.geekpark.net/news/374949"
     },
     {
       "c": "HOT",
@@ -126,23 +140,13 @@
       "t": "Termexo v0.21.5 发布，新增手机远程终端图片粘贴与上传进度",
       "s": "Termexo 是一个开源的本地 AI 编程终端工作台，可以把 Codex CLI、Claude Code 等会话集中在…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504085"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-06T19:55",
-      "t": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
-      "s": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8230850.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-06T18:48",
-      "t": "Apache Casbin 发布 AI Agent 零信任授权白皮书",
-      "s": "Apache Casbin 社区发布白皮书《Zero Trust Authorization for AI Agents…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504081"
     }
   ],
   "timeline": [
+    [
+      "12-07 12:04",
+      "马斯克：特斯拉将让优步司机转变为自动驾驶车队所有者"
+    ],
     [
       "12-07 12:00",
       "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS"
@@ -162,10 +166,6 @@
     [
       "12-07 11:25",
       "让 AI 给最近 500 年的数万篇数学论文挑错，谷歌 DeepMind 开源 Formal Papers"
-    ],
-    [
-      "12-07 11:14",
-      "Anthropic 和 OpenAI 就密码学领域最新进展发表联合声明"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 341380,
+      "s": 341390,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 334010,
+      "s": 334024,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 317786,
+      "s": 317796,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239028,
+      "s": 239030,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205205,
+      "s": 205210,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158357,
+      "s": 158359,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 157876,
+      "s": 157886,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147095,
+      "s": 147096,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126473,
+      "s": 126481,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125280,
+      "s": 125282,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
