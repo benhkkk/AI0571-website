@@ -459,8 +459,12 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-08T09:41', t:'不只是换个入口，JoyAI能帮京东抢下AI决策起点么？', s:'关键要看京东敢不敢对“用户的选择”负责。（来源：钛媒体）', u:'https://www.tmtpost.com/8231968.html'},
+    {c:'HOT', d:'2026-12-08T09:41', t:'办公agent的红火，可能只是为了划地盘的“内部路演”', s:'2027的预算快批下来啦。（来源：钛媒体）', u:'https://www.tmtpost.com/8231658.html'},
+    {c:'INDUSTRY', d:'2026-12-08T09:32', t:'不会编程的小伙做了款AI游戏，还惊动了马斯克？', s:'AI消灭的是技术门槛，不是商业竞争。（来源：钛媒体）', u:'https://www.tmtpost.com/8231769.html'},
     {c:'MODEL', d:'2026-12-08T09:27', t:'腾讯、阿里、字节收紧外部大模型使用：大厂的AI自由正在消失？', s:'大厂开始有意识地把自家的需求、算力和场景红利，留给自家的模型去练兵。（来源：钛媒体）', u:'https://www.tmtpost.com/8232003.html'},
     {c:'HOT', d:'2026-12-08T09:27', t:'具身智能的冬天，资本给“确定性”开出600亿价码', s:'赛道遇冷，人形机器人的考卷搬到了工厂线。（来源：钛媒体）', u:'https://www.tmtpost.com/8231743.html'},
+    {c:'MODEL', d:'2026-12-08T09:20', t:'Skyeye 云企业级 AI + 零代码智能制造系统 - v4.2.1 发布', s:'Skyeye 云企业级AI+零代码智能制造，智能制造一体化，采用 SpringBoot+ UNI-APP + Ant D…（来源：OSCHINA）', u:'https://www.oschina.net/news/504121'},
     {c:'MODEL', d:'2026-12-08T09:07', t:'实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐', s:'好的 AI 视频模型，应该让创作回归快乐#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时…（来源：爱范儿）', u:'https://www.ifanr.com/1699339?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'HOT', d:'2026-12-08T08:47', t:'意大利警告：科技巨头疯狂借债搞 AI，恐将重演 2008 年金融危机', s:'据路透社报道，当地时间 7 日，意大利经济部长贾恩卡洛 · 焦尔杰蒂将大型科技公司大举发债与美国引发的多轮危机相提并论…（来源：IT之家）', u:'https://www.ithome.com/1/038/339.htm'},
     {c:'INDUSTRY', d:'2026-12-08T08:47', t:'Edge AI Daily 早报（12月8日）', s:'24小时核心情报围绕三条主线：其一，英伟达因内部控制重大缺陷、延迟提交10-Q及出口管制追问，引发股价与欧洲市场对治理…（来源：钛媒体）', u:'https://www.tmtpost.com/8232120.html'},
@@ -474,31 +478,27 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-08T07:38', t:'Anthropic 报告：智能体可推动更多新研究出现，但未必能提升生产力', s:'Anthropic 公布的最新实验结果发现，AI 编程智能体能够推动研究人员启动新的研究项目，却不一定能带来研究成果数量…（来源：IT之家）', u:'https://www.ithome.com/1/038/324.htm'},
     {c:'MODEL', d:'2026-12-08T07:28', t:'微软承认自家 AI 稍稍落后于 OpenAI、Anthropic 顶尖模型：是有意而为之', s:'据《商业内幕》今天（8 日）早间报道，微软 AI 部门 CEO 穆斯塔法 · 苏莱曼表示，微软刻意让自家 AI 模型比 …（来源：IT之家）', u:'https://www.ithome.com/1/038/321.htm'},
     {c:'FUNDING', d:'2026-12-08T07:20', t:'【钛晨报】政治局会议定调2027年经济工作，楼市、股市释放新信号；特斯拉与SpaceX终止合并谈判；社保基金投资范围大幅放宽，权益投资上限可达40%', s:'英伟达GPU被曝存在漏洞；LG新能源全球工厂已陆续恢复生产；《机动车出厂合格证》强制性国家标准发布；《富爸爸穷爸爸》作者…（来源：钛媒体）', u:'https://www.tmtpost.com/8231961.html'},
-    {c:'HOT', d:'2026-12-07T18:53', t:'三大门户的AI避险记', s:'26年后，搜狐、网易与新浪彻底走散在AI时代。（来源：钛媒体）', u:'https://www.tmtpost.com/8231640.html'},
-    {c:'MODEL', d:'2026-12-07T18:51', t:'技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌', s:'12月5日，由CANN开源社区主办、南京大学承办的2026 CANN挑战赛全国总决赛正式收官。作为面向高校学子的底层AI…（来源：OSCHINA）', u:'https://www.oschina.net/news/504116'},
-    {c:'MEDPHARMA', d:'2026-12-07T18:50', t:'OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药', s:'OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药（来源：头条医药AI）', u:'https://www.toutiao.com/article/7716512616784429587/'},
-    {c:'MODEL', d:'2026-12-07T18:47', t:'国产大模型的天花板，不该由英伟达决定', s:'国产大模型的上限，不该由英伟达决定#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您…（来源：爱范儿）', u:'https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'HOT', d:'2026-12-07T18:43', t:'从《姜子牙》到《疍家风云》：老牌导演，自学用AI拍动画长片', s:'资历和过往经验，全被打破（来源：钛媒体）', u:'https://www.tmtpost.com/8231535.html'},
+    {c:'MODEL', d:'2026-12-08T00:59', t:'星奈 Sena Prompt Pet v2.2.1 发布：修复路由问题，五套皮肤回归，官方免费中转内置', s:'星奈 Sena Prompt Pet 发布 v2.2.1，修复了 v2.2.0 撤回的提示词自动角色路由问题（多模态/视…（来源：OSCHINA）', u:'https://www.oschina.net/news/504120'},
   ];
   const TIMELINE = [
+    ['12-08 09:41','不只是换个入口，JoyAI能帮京东抢下AI决策起点么？'],
+    ['12-08 09:41','办公agent的红火，可能只是为了划地盘的“内部路演”'],
+    ['12-08 09:32','不会编程的小伙做了款AI游戏，还惊动了马斯克？'],
     ['12-08 09:27','腾讯、阿里、字节收紧外部大模型使用：大厂的AI自由正在消失？'],
     ['12-08 09:27','具身智能的冬天，资本给“确定性”开出600亿价码'],
-    ['12-08 09:07','实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐'],
-    ['12-08 08:47','意大利警告：科技巨头疯狂借债搞 AI，恐将重演 2008 年金融危机'],
-    ['12-08 08:47','Edge AI Daily 早报（12月8日）'],
-    ['12-08 08:17','早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航'],
+    ['12-08 09:20','Skyeye 云企业级 AI + 零代码智能制造系统 - v4.2.1 发布'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:342069, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:334473, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:318565, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239224, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:205544, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158450, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158204, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147162, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126823, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125452, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:342093, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:334490, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:318577, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239225, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:205553, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158453, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158216, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147165, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126833, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125454, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
