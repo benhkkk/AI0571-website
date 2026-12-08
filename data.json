@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T13:01:56",
+  "updated": "2026-12-08T13:31:46",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-08T13:07",
+      "t": "韩国出台指导方针：防范公职人员招聘考试 AI 作弊",
+      "s": "据韩联社报道，韩国当地时间本周一公布了新的指导方针，旨在防范公职人员招聘考试中出现人工智能（AI）辅助作弊的行为，措施包…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/038/491.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-08T12:53",
+      "t": "曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品",
+      "s": "据财联社今日报道，接近海光信息人士透露，海光信息将于本月发布新一代国产高端 GPU 深算四号（DCU-4G）。该人士透露…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/038/490.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-08T12:19",
@@ -80,6 +94,13 @@
     },
     {
       "c": "MODEL",
+      "d": "2026-12-08T11:11",
+      "t": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
+      "s": "阶跃终端旗下大模型原生智能体手机 STEPX Neo 正式支持微信 A2A 能力。经用户授权并确认后，个人智能体阶跃 A…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html"
+    },
+    {
+      "c": "MODEL",
       "d": "2026-12-08T11:08",
       "t": "谷歌要在 Gemini App 里塞广告了？招聘信息透露端倪",
       "s": "谷歌已经在搜索的 AI 模式（AI Mode）里测试广告，如今又在为自家聊天机器人接入广告打下基础。一则招聘信息显示，G…（来源：IT之家）",
@@ -114,35 +135,22 @@
       "u": "https://www.qbitai.com/2026/12/515914.html"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-08T10:47",
-      "t": "单兵便携式自动跟瞄激光枪亮相 2026 中国航展：背起来就能走，内置 AI 识别跟踪系统",
-      "s": "第十六届中国国际航空航天博览会于 12 月 7 日在广东珠海开幕，莲洲无人装备展示区正式对外开放，同时，还进行了首场“无…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/038/400.htm"
-    },
-    {
       "c": "MEDPHARMA",
       "d": "2026-12-08T10:42",
       "t": "AI制药概念震荡反弹 百奥赛图涨超10%",
       "s": "AI制药概念震荡反弹 百奥赛图涨超10%（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7716757965143654975/"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-08T10:40",
-      "t": "具身智能的下一场战争，拼的不是机器人",
-      "s": "热闹之上，是一个“缺数据”的冷现实。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8232040.html"
-    },
-    {
-      "c": "FUNDING",
-      "d": "2026-12-08T10:39",
-      "t": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-      "s": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/515904.html"
     }
   ],
   "timeline": [
+    [
+      "12-08 13:07",
+      "韩国出台指导方针：防范公职人员招聘考试 AI 作弊"
+    ],
+    [
+      "12-08 12:53",
+      "曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品"
+    ],
     [
       "12-08 12:19",
       "亚马逊清退AI玩具：卖家手里的CPC证书，只是硬件安全"
@@ -158,14 +166,6 @@
     [
       "12-08 12:09",
       "联想来酷挂耳式 AI 耳机 FlowOpen 开售：支持 SBC / AAC 高清音频解码，599 元"
-    ],
-    [
-      "12-08 11:53",
-      "索尼新专利曝光：PS6 有望靠 AI 实现 4K 120FPS 游戏体验"
-    ],
-    [
-      "12-08 11:48",
-      "我们开源了 MDSS：让 AI 连续写几十个界面也不走样"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 342198,
+      "s": 342206,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 334553,
+      "s": 334561,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 318697,
+      "s": 318710,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239255,
+      "s": 239256,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205606,
+      "s": 205609,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 158253,
+      "s": 158258,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126871,
+      "s": 126877,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125473,
+      "s": 125475,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
