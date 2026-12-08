@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-09T00:31:23",
+  "updated": "2026-12-09T01:02:31",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-08T23:42",
+      "t": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "s": "把中国智算实战经验带向全球（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/516051.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-08T23:33",
@@ -121,13 +128,6 @@
       "u": "https://my.oschina.net/u/4806939/blog/19828603"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-08T17:45",
-      "t": "Claude用户投奔谷歌，反重力再烂都挡不住",
-      "s": "模型好才是真的好。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8232826.html"
-    },
-    {
       "c": "INDUSTRY",
       "d": "2026-12-08T17:25",
       "t": "钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始",
@@ -143,6 +143,10 @@
     }
   ],
   "timeline": [
+    [
+      "12-08 23:42",
+      "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜"
+    ],
     [
       "12-08 23:33",
       "Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满"
@@ -162,10 +166,6 @@
     [
       "12-08 22:54",
       "日本目标到 2035 财年建成 20GW AI 数据中心，将积极确保电力供给"
-    ],
-    [
-      "12-08 22:53",
-      "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 342690,
+      "s": 342705,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 334878,
+      "s": 334897,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 319242,
+      "s": 319269,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239418,
+      "s": 239427,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205803,
+      "s": 205812,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158503,
+      "s": 158507,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 158484,
+      "s": 158494,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147228,
+      "s": 147231,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 127066,
+      "s": 127080,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125580,
+      "s": 125589,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
