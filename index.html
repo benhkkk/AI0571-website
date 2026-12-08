@@ -358,7 +358,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
 <!-- ===== B. Hero ===== -->
 <section class="hero">
   <div class="container hero-inner">
-    <span class="badge mono">2026-12-08 · 今日已更新 <b id="todayCount">0</b> 条 <b id="lastCheck" style="font-weight:400;color:var(--primary)"></b></span>
+    <span class="badge mono">2026-12-09 · 今日已更新 <b id="todayCount">0</b> 条 <b id="lastCheck" style="font-weight:400;color:var(--primary)"></b></span>
     <h1 class="hero-title">洞见 AI 的每一天</h1>
     <p class="hero-sub">杭州视角 · 全球 AI 资讯速递</p>
     <div class="hero-cta">
@@ -459,6 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-08T23:33', t:'Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满', s:'据外媒 TechRadar 报道，AI 音乐创作平台 Suno 最近公开支持 YouTube 限制 AI 生成音乐参与 …（来源：IT之家）', u:'https://www.ithome.com/1/038/945.htm'},
+    {c:'HOT', d:'2026-12-08T23:32', t:'400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周', s:'美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电。但每趟运输的车辆和设备总重约 80 万磅，合 4…（来源：IT之家）', u:'https://www.ithome.com/1/038/944.htm'},
+    {c:'MODEL', d:'2026-12-08T23:22', t:'卡巴斯基：2026 年平均每天新发现 52.2 万个恶意文件，AI 仿冒攻击增长 3 倍', s:'卡巴斯基今日发布的《2026 年安全公告》显示，其安全解决方案在 2026 年平均每天发现 52.2 万个新恶意文件，较…（来源：IT之家）', u:'https://www.ithome.com/1/038/940.htm'},
     {c:'HOT', d:'2026-12-08T22:54', t:'日本目标到 2035 财年建成 20GW AI 数据中心，将积极确保电力供给', s:'日本内阁当地时间今日举行第 11 次日本成长战略会议。日本经济产业大臣赤泽亮正在会上表示，该国计划到 2031 财年建成…（来源：IT之家）', u:'https://www.ithome.com/1/038/936.htm'},
     {c:'MODEL', d:'2026-12-08T22:53', t:'天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展', s:'据优必选官方消息，天翼电信终端公司近日联合优必选，在 2026 数智科技生态大会发布超仿生人形机器人营业员“小优”，计划…（来源：IT之家）', u:'https://www.ithome.com/1/038/935.htm'},
     {c:'HOT', d:'2026-12-08T22:38', t:'英特尔酷睿 Ultra 9 4950K 现身 Geekbench AI：28 核、基础频率 3.4GHz', s:'英特尔下一代桌面处理器酷睿 Ultra 9 4950K 现身 Geekbench 数据库。11 月 27 日的一条 Ge…（来源：IT之家）', u:'https://www.ithome.com/1/038/927.htm'},
@@ -466,12 +469,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MEDPHARMA', d:'2026-12-08T20:22', t:'AI制药，礼来怎么看?', s:'AI制药，礼来怎么看?（来源：头条医药AI）', u:'https://www.toutiao.com/article/7716905718360375858/'},
     {c:'MODEL', d:'2026-12-08T19:43', t:'OpenAI 承认矫枉过正，修复 ChatGPT 不愿主动称呼用户姓名的问题', s:'OpenAI 正在调整 ChatGPT 的回复方式，修复此前因“减少用户姓名使用频率”而出现的矫枉过正问题。OpenAI…（来源：IT之家）', u:'https://www.ithome.com/1/038/863.htm'},
     {c:'HOT', d:'2026-12-08T19:33', t:'企业AI Coding的生产率J曲线，怎样越过谷底', s:'世界上没有两家完全相同的企业，哪怕做着一样的生意、卖着类似的产品，但是众多企业的探索和实践汇聚，就能观察出一些共性。（来源：钛媒体）', u:'https://www.tmtpost.com/8233169.html'},
-    {c:'MODEL', d:'2026-12-08T19:27', t:'字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战', s:'字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能…（来源：IT之家）', u:'https://www.ithome.com/1/038/841.htm'},
     {c:'MODEL', d:'2026-12-08T19:26', t:'AI新时代 共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开', s:'Agentic AI时代，技术高速演进正在重塑开发范式，开源开放的软件成为驱动AI产业持续创新的关键动力。2026年12…（来源：OSCHINA）', u:'https://www.oschina.net/news/504146'},
-    {c:'HOT', d:'2026-12-08T19:12', t:'因苹果审核收紧：氛围编程平台 Anything 将于 12 月 11 日停止 AI 应用构建，明年 1 月关闭托管服务', s:'据 TechCrunch 报道，AI 氛围编程平台 Anything 现已向用户发送通知邮件，将于 12 月 11 日停…（来源：IT之家）', u:'https://www.ithome.com/1/038/838.htm'},
     {c:'MODEL', d:'2026-12-08T18:52', t:'千问创作上线HappyWan，首次生成限时免费', s:'12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html'},
     {c:'HOT', d:'2026-12-08T18:33', t:'倒计时1天！明天一起MEET2027！', s:'就在明天，不见不散！（来源：量子位）', u:'https://www.qbitai.com/2026/12/515992.html'},
-    {c:'MODEL', d:'2026-12-08T18:12', t:'网传“美团上线酷跑”？美团官方发文辟谣，造谣者已被公安机关行政处罚', s:'针对“美团上线酷跑”传闻，美团官方账号今日发文，称网传内容全部不实。该海报系 AI 伪造，更不存在“酷跑”运力线，美团亦…（来源：IT之家）', u:'https://www.ithome.com/1/038/824.htm'},
     {c:'MEDPHARMA', d:'2026-12-08T18:07', t:'资本重点聚焦，AI制药如何重塑创新药产业?', s:'资本重点聚焦，AI制药如何重塑创新药产业?（来源：头条医药AI）', u:'https://www.toutiao.com/article/7716872685880230435/'},
     {c:'MODEL', d:'2026-12-08T17:51', t:'大模型2026，谁在领跑谁在陪跑', s:'轮番领先成常态。（来源：钛媒体）', u:'https://www.tmtpost.com/8233037.html'},
     {c:'MODEL', d:'2026-12-08T17:46', t:'活动预告 | 灵玑 OS 开源开发者线下沙龙将于 12 月 11 日举行', s:'12 月 11 日，2026 灵玑 OS 开源开发者线下沙龙将在京举行。现场将带来跨端记忆引擎、开源智能体基础框架两项技…（来源：OSCHINA）', u:'https://my.oschina.net/u/4806939/blog/19828603'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MEDPHARMA', d:'2026-12-08T16:56', t:'AI制药的下一个瓶颈在实验室?这家瑞士仪器商股价年内接近翻倍', s:'AI制药的下一个瓶颈在实验室?这家瑞士仪器商股价年内接近翻倍（来源：头条医药AI）', u:'https://www.toutiao.com/article/7716854383803204146/'},
   ];
   const TIMELINE = [
+    ['12-08 23:33','Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满'],
+    ['12-08 23:32','400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周'],
+    ['12-08 23:22','卡巴斯基：2026 年平均每天新发现 52.2 万个恶意文件，AI 仿冒攻击增长 3 倍'],
     ['12-08 22:54','日本目标到 2035 财年建成 20GW AI 数据中心，将积极确保电力供给'],
     ['12-08 22:53','天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展'],
     ['12-08 22:38','英特尔酷睿 Ultra 9 4950K 现身 Geekbench AI：28 核、基础频率 3.4GHz'],
-    ['12-08 21:10','IT之家对话 AMD 高管蒂库：云端 AI 算力不是唯一答案，本地能分担四成 Token，本地跑大模型拼的不只是带宽'],
-    ['12-08 20:22','AI制药，礼来怎么看?'],
-    ['12-08 19:43','OpenAI 承认矫枉过正，修复 ChatGPT 不愿主动称呼用户姓名的问题'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:342645, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:334849, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:319182, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239406, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:205790, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158500, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158461, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147221, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:127048, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125572, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:342666, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:334862, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:319212, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239411, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:205798, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158502, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158471, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147225, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:127054, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125576, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
