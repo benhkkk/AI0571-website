@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T11:03:19",
+  "updated": "2026-12-08T11:32:02",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-08T11:21",
+      "t": "AI 比我聪明了，然后呢？",
+      "s": "知名安全黑客 George Hotz 写了篇标题叫《AI is Now Smarter than Me》的文章。里面没有…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504125/ai-is-smarter-than-me"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-08T11:08",
+      "t": "谷歌要在 Gemini App 里塞广告了？招聘信息透露端倪",
+      "s": "谷歌已经在搜索的 AI 模式（AI Mode）里测试广告，如今又在为自家聊天机器人接入广告打下基础。一则招聘信息显示，G…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/038/408.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-08T10:55",
@@ -79,25 +93,11 @@
       "u": "https://www.ithome.com/1/038/358.htm"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-08T09:41",
-      "t": "不只是换个入口，JoyAI能帮京东抢下AI决策起点么？",
-      "s": "关键要看京东敢不敢对“用户的选择”负责。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8231968.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-08T09:41",
-      "t": "办公agent的红火，可能只是为了划地盘的“内部路演”",
-      "s": "2027的预算快批下来啦。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8231658.html"
-    },
-    {
-      "c": "INDUSTRY",
-      "d": "2026-12-08T09:32",
-      "t": "不会编程的小伙做了款AI游戏，还惊动了马斯克？",
-      "s": "AI消灭的是技术门槛，不是商业竞争。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8231769.html"
+      "c": "MODEL",
+      "d": "2026-12-08T09:23",
+      "t": "曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨",
+      "s": "要闻提示1.质询黄仁勋的23名参议员，19人接受了Anthropic政治献金！有人收了156万元2.小米卢伟冰：内存涨价…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html"
     },
     {
       "c": "MODEL",
@@ -135,14 +135,22 @@
       "u": "https://www.ithome.com/1/038/339.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-08T08:41",
-      "t": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
-      "s": "特斯拉与 SpaceX 终止合并评估，盘前跌超 10% SpaceX 在提交给美国证券交易委员会的文件中披露，董事会特别…（来源：极客公园）",
-      "u": "http://www.geekpark.net/news/375031"
+      "c": "FUNDING",
+      "d": "2026-12-08T08:17",
+      "t": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
+      "s": "· 蓝色起源首轮外部融资超 100 亿美元，亚马逊、英伟达和 OpenAI 参投 · 特斯拉上海超级工厂第 500 万辆…（来源：爱范儿）",
+      "u": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "timeline": [
+    [
+      "12-08 11:21",
+      "AI 比我聪明了，然后呢？"
+    ],
+    [
+      "12-08 11:08",
+      "谷歌要在 Gemini App 里塞广告了？招聘信息透露端倪"
+    ],
     [
       "12-08 10:55",
       "MiniMax 开源 MFlashKV，全国产 SSD 方案可降低约 99.4% 的成本"
@@ -158,14 +166,6 @@
     [
       "12-08 10:40",
       "具身智能的下一场战争，拼的不是机器人"
-    ],
-    [
-      "12-08 10:40",
-      "放弃蒸馏之后，字节开始在国产芯片上“修路”"
-    ],
-    [
-      "12-08 10:34",
-      "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 342154,
+      "s": 342171,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 334518,
+      "s": 334528,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 318615,
+      "s": 318637,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239233,
+      "s": 239244,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 205577,
+      "s": 205584,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158454,
+      "s": 158453,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 158230,
+      "s": 158239,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147168,
+      "s": 147170,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 126848,
+      "s": 126855,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125461,
+      "s": 125462,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
