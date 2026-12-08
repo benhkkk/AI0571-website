@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MEDDEVICE', d:'2026-12-08T14:45', t:'AI赋能医疗崛起 中国智能医疗器械风靡全球 国人期待新福利', s:'AI赋能医疗崛起 中国智能医疗器械风靡全球 国人期待新福利（来源：头条设备AI）', u:'https://www.toutiao.com/article/7716817504517079613/'},
+    {c:'MODEL', d:'2026-12-08T14:42', t:'消息称蚂蚁整合灵光阿宝，加码个人智能体', s:'据《科创板日报》今天报道，蚂蚁集团进一步聚焦 Personal Agent（个人智能体）领域的产品探索，近日已整合灵光…（来源：IT之家）', u:'https://www.ithome.com/1/038/545.htm'},
     {c:'HOT', d:'2026-12-08T14:20', t:'OpenAI：糟了，我成北美大豆包了', s:'留给OpenAI的时间不多了。（来源：钛媒体）', u:'https://www.tmtpost.com/8232723.html'},
     {c:'FUNDING', d:'2026-12-08T14:11', t:'“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马', s:'“中国芯片首富”虞仁荣又一次出手了。（来源：钛媒体）', u:'https://www.tmtpost.com/8232302.html'},
     {c:'FUNDING', d:'2026-12-08T14:08', t:'雷军一年收获11个IPO，押中宇树、智谱、MiniMax', s:'雷军一年投出了11个IPO！（来源：钛媒体）', u:'https://www.tmtpost.com/8232693.html'},
@@ -477,28 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'FUNDING', d:'2026-12-08T11:38', t:'亿万富翁投资人马克 · 库班吐槽 AI 智能体：能帮忙处理工作，也带来不少麻烦', s:'亿万富翁投资人马克 · 库班于 7 日在 X 平台发文感叹，让 AI 智能体接管自己的待办事项，也会带来意想不到的麻烦…（来源：IT之家）', u:'https://www.ithome.com/1/038/456.htm'},
     {c:'HOT', d:'2026-12-08T11:27', t:'英国向三家本土人工智能芯片初创企业授予 1.468 亿英镑合同', s:'英国政府当地时间昨日宣布向三家本土人工智能芯片初创企业提供合计 1.468 亿英镑（IT之家注：现汇率约合 12.73 …（来源：IT之家）', u:'https://www.ithome.com/1/038/419.htm'},
     {c:'HOT', d:'2026-12-08T11:21', t:'AI 比我聪明了，然后呢？', s:'知名安全黑客 George Hotz 写了篇标题叫《AI is Now Smarter than Me》的文章。里面没有…（来源：OSCHINA）', u:'https://www.oschina.net/news/504125/ai-is-smarter-than-me'},
-    {c:'MODEL', d:'2026-12-08T11:16', t:'Meta 智能体 Muse 接入苹果 CarPlay，但还没法用语音唤醒', s:'Meta 首席 AI 官、Scale AI 联合创始人亚历山大・王（Alexandr Wang）今日在 X（推特）账号上…（来源：IT之家）', u:'https://www.ithome.com/1/038/412.htm'},
-    {c:'HOT', d:'2026-12-08T10:58', t:'当算力狂奔，谁来调度数据中心的”算电热冷”？', s:'光合智能物理 AI 引擎，重构算力基础设施“确定性”（来源：量子位）', u:'https://www.qbitai.com/2026/12/515936.html'},
   ];
   const TIMELINE = [
+    ['12-08 14:45','AI赋能医疗崛起 中国智能医疗器械风靡全球 国人期待新福利'],
+    ['12-08 14:42','消息称蚂蚁整合灵光阿宝，加码个人智能体'],
     ['12-08 14:20','OpenAI：糟了，我成北美大豆包了'],
     ['12-08 14:11','“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马'],
     ['12-08 14:08','雷军一年收获11个IPO，押中宇树、智谱、MiniMax'],
     ['12-08 13:59','AI制药催化CXO全线走强!港股医疗ETF永赢(159366)跟踪指数全...'],
-    ['12-08 13:37','经济学家彼得 · 希夫：只要比特币没跌到 1 万美元，市场就不算真正陷入危机'],
-    ['12-08 13:27','物理AI第一章，为什么是智驾？'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:342257, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:334586, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:318761, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239262, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:205632, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158467, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158276, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147178, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126899, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125481, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:342287, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:334600, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:318781, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239266, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:205639, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158468, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:7, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158283, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147177, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:126912, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125485, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
