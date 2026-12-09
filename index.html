@@ -459,7 +459,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
-    {c:'HOT', d:'2026-12-09T20:00', t:'四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代', s:'四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代（来源：雷锋网）', u:'https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html'},
     {c:'MODEL', d:'2026-12-09T19:34', t:'Linux 7.5 内核将支持高通 Adreno 829、Adreno 753 GPU', s:'据科技媒体 Phoronix 今天报道，随着 Linux 7.5 内核即将发布，上游高通开源图形与显示驱动代码将新增 A…（来源：IT之家）', u:'https://www.ithome.com/1/039/489.htm'},
     {c:'INDUSTRY', d:'2026-12-09T19:32', t:'汽车 AI 充电也有 L0 至 L4 等级：AI 智能充电专委会在京成立，理想汽车、特来电等加入', s:'据充电联盟 EVCIPA 今日消息，在 2026 中国汽车充换电生态大会期间，AI 智能充电发展研究专题会议暨 AI 智…（来源：IT之家）', u:'https://www.ithome.com/1/039/488.htm'},
     {c:'MODEL', d:'2026-12-09T19:28', t:'开源模型解决了 65 年的经典数学问题', s:'1961 年，Hammer 问了一个看起来很简单的问题：需要多少张 X 射线，才能唯一确定一个凸体？ 这个问题后来成了几…（来源：OSCHINA）', u:'https://www.oschina.net/news/504168/tencent-research-hymath'},
@@ -479,26 +478,27 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-09T18:00', t:'苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话', s:'卡住苹果的，又是 AI#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-09T17:56', t:'浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕', s:'整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。（来源：量子位）', u:'https://www.qbitai.com/2026/12/516163.html'},
     {c:'MEDDEVICE', d:'2026-12-09T17:45', t:'银河通用王鹤：2028 年具身智能将迎来“ChatGPT 时刻”', s:'据新浪科技今天报道，银河通用机器人生态大会今日在京举办，银河通用创始人兼 CTO 王鹤在与新浪科技等媒体的交流中表示，2…（来源：IT之家）', u:'https://www.ithome.com/1/039/352.htm'},
+    {c:'MEDPHARMA', d:'2026-12-09T17:35', t:'AI制药进入下半场:模型不再稀缺，真正的竞争是做出新药', s:'AI制药进入下半场:模型不再稀缺，真正的竞争是做出新药（来源：头条医药AI）', u:'https://www.toutiao.com/article/7717235636637385216/'},
   ];
   const TIMELINE = [
-    ['12-09 20:00','四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代'],
     ['12-09 19:34','Linux 7.5 内核将支持高通 Adreno 829、Adreno 753 GPU'],
     ['12-09 19:32','汽车 AI 充电也有 L0 至 L4 等级：AI 智能充电专委会在京成立，理想汽车、特来电等加入'],
     ['12-09 19:28','开源模型解决了 65 年的经典数学问题'],
     ['12-09 19:26','欧盟拟立法限制 AI 读取员工脑数据，防范“职场脑力监控”'],
     ['12-09 19:18','Rapidus 发布 Rapidus DREAM，整合仿真、数字孪生与 AI'],
+    ['12-09 19:02','银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:343338, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:335247, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:319859, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239598, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:206155, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158880, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158605, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147393, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:127420, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125737, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:343356, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:335256, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:319873, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239606, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:206168, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158892, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158609, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147396, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:127428, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125745, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
