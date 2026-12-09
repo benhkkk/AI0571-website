@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09T20:32:18",
+  "updated": "2026-12-09T21:02:19",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-09T21:01",
+      "t": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
+      "s": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-09T20:30",
+      "t": "小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
+      "s": "小鹏集团副总裁 @托马斯电火车 今日发文回应了 BIS 新规对于小鹏的影响：图灵 AI 芯片强大的端侧算力是 AI 大模…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/039/502.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-09T19:34",
@@ -126,23 +140,17 @@
       "t": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
       "s": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/516163.html"
-    },
-    {
-      "c": "MEDDEVICE",
-      "d": "2026-12-09T17:45",
-      "t": "银河通用王鹤：2028 年具身智能将迎来“ChatGPT 时刻”",
-      "s": "据新浪科技今天报道，银河通用机器人生态大会今日在京举办，银河通用创始人兼 CTO 王鹤在与新浪科技等媒体的交流中表示，2…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/039/352.htm"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-09T17:35",
-      "t": "AI制药进入下半场:模型不再稀缺，真正的竞争是做出新药",
-      "s": "AI制药进入下半场:模型不再稀缺，真正的竞争是做出新药（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7717235636637385216/"
     }
   ],
   "timeline": [
+    [
+      "12-09 21:01",
+      "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了"
+    ],
+    [
+      "12-09 20:30",
+      "小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常"
+    ],
     [
       "12-09 19:34",
       "Linux 7.5 内核将支持高通 Adreno 829、Adreno 753 GPU"
@@ -158,14 +166,6 @@
     [
       "12-09 19:26",
       "欧盟拟立法限制 AI 读取员工脑数据，防范“职场脑力监控”"
-    ],
-    [
-      "12-09 19:18",
-      "Rapidus 发布 Rapidus DREAM，整合仿真、数字孪生与 AI"
-    ],
-    [
-      "12-09 19:02",
-      "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 343356,
+      "s": 343373,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 335256,
+      "s": 335272,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 319873,
+      "s": 319889,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239606,
+      "s": 239609,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 206168,
+      "s": 206175,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 158892,
+      "s": 158897,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147396,
+      "s": 147397,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 127428,
+      "s": 127438,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125745,
+      "s": 125746,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
