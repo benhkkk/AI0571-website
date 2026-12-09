@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-09T18:45', t:'微软 AI 负责人苏莱曼：AI 无法真正感受到痛苦', s:'据科技媒体 TechRadar 今天报道，微软 AI 负责人苏莱曼反对 ChatGPT、Claude 等聊天机器人拥有意…（来源：IT之家）', u:'https://www.ithome.com/1/039/455.htm'},
     {c:'MEDPHARMA', d:'2026-12-09T18:10', t:'蓝驰创投戎璟：AI的投资机会，藏在产业尚未解决的难题中', s:'从创新药、新材料到脑机接口，AI的投资价值最终取决于产业需求与商业兑现。（来源：钛媒体）', u:'https://www.tmtpost.com/8234370.html'},
     {c:'HOT', d:'2026-12-09T18:02', t:'暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体', s:'构建智能的前沿，以及用智能去构建的前沿（来源：量子位）', u:'https://www.qbitai.com/2026/12/516185.html'},
     {c:'HOT', d:'2026-12-09T18:00', t:'苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话', s:'卡住苹果的，又是 AI#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-09T16:13', t:'蚂蚁发布 LingDT-Decision-Fast-1.0，决策与信息抽取模型', s:'一个 agent 跑完一次任务，中间要做多少次判断？选哪个工具、走哪个分支、从一堆候选里挑一个、从原文里抠出订单号。这些…（来源：OSCHINA）', u:'https://www.oschina.net/news/504162'},
     {c:'FUNDING', d:'2026-12-09T15:57', t:'华为回应余承东不再直接负责 AI 大模型业务传闻：相关说法不实', s:'今日早些时候，有消息称华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东的管理职责出现调整，其将不再直接负责…（来源：IT之家）', u:'https://www.ithome.com/1/039/232.htm'},
     {c:'MODEL', d:'2026-12-09T15:54', t:'中国 AI 模型加速抢占编程市场：OpenRouter 开源模型份额反超闭源模型，OpenAI、Anthropic 降价应对竞争', s:'12 月 9 日，据《华尔街日报》报道，随着企业和开发者增加对中国开放模型的使用，OpenAI 和 Anthropic …（来源：IT之家）', u:'https://www.ithome.com/1/039/226.htm'},
-    {c:'MODEL', d:'2026-12-09T15:23', t:'能装下约 1.2 万部 1080P 电影：AI 找出新配方，单块硬盘有望飙到 60TB 级', s:'科技媒体 Tom\'s Hardware 于 12 月 7 日发布博文，报道称日本国立材料科学研究所（NIMS）的研究人员…（来源：IT之家）', u:'https://www.ithome.com/1/039/167.htm'},
   ];
   const TIMELINE = [
+    ['12-09 18:45','微软 AI 负责人苏莱曼：AI 无法真正感受到痛苦'],
     ['12-09 18:10','蓝驰创投戎璟：AI的投资机会，藏在产业尚未解决的难题中'],
     ['12-09 18:02','暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体'],
     ['12-09 18:00','苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话'],
     ['12-09 17:56','浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕'],
     ['12-09 17:45','银河通用王鹤：2028 年具身智能将迎来“ChatGPT 时刻”'],
-    ['12-09 17:35','灵巧手公司达显身手机器人完成数亿元人民币融资'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:343288, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:335218, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:319830, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239578, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:206138, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158847, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158595, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147387, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:127394, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125724, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:343307, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:335229, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:319840, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239587, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:206144, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:158858, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158599, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147392, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:127400, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125729, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
