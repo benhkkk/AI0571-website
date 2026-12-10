@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:32:02",
+  "updated": "2026-12-10T20:02:46",
   "news": [
     {
       "c": "HOT",
@@ -14,6 +14,13 @@
       "t": "此刻的超级工业浪潮，散热开始与芯片、HBM平起平坐",
       "s": "三星砸145亿美金，看谁还说AI基建退潮。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8235706.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-10T19:08",
+      "t": "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频",
+      "s": "通义千问团队今日发文，提出新的技术思路，也就是 Qwen-SVG 技术。这是一种以纯代码统一生成视觉、语言与音频的多模态…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/040/101.htm"
     },
     {
       "c": "FUNDING",
@@ -102,13 +109,6 @@
     {
       "c": "MODEL",
       "d": "2026-12-10T16:51",
-      "t": "华为星芒被指背刺首发用户，总经理刘赫曾宣布“先锋中的先锋用户”加赠 6 个月小艺会员",
-      "s": "华为全新子品牌 OSTA 星芒于 11 月 20 日正式发布，首款鸿蒙 AI 手机星芒 O1 Pro 同步登场，售价 5…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/039/994.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-10T16:51",
       "t": "MiMo 负责人罗福莉公布团队研究成果：循环语言模型架构“MiMiMo”",
       "s": "Looped Transformer 不算新概念，但过去几年的受控实验，最多做到几十亿参数，而且大多是重新从零训练的。到…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504197"
@@ -152,6 +152,10 @@
       "此刻的超级工业浪潮，散热开始与芯片、HBM平起平坐"
     ],
     [
+      "12-10 19:08",
+      "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频"
+    ],
+    [
       "12-10 18:42",
       "全志科技：已经实现 12nm 产品量产并积极推进 6nm 平台开发"
     ],
@@ -162,10 +166,6 @@
     [
       "12-10 18:08",
       "CDPR 确认 AI 工具可提升开发效率，《赛博朋克 2077》暂时不会有新 DLC"
-    ],
-    [
-      "12-10 18:03",
-      "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 344028,
+      "s": 344043,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 335763,
+      "s": 335775,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 320553,
+      "s": 320571,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239816,
+      "s": 239818,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 206565,
+      "s": 206572,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 159306,
+      "s": 159315,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158764,
+      "s": 158766,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147518,
+      "s": 147520,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 127800,
+      "s": 127809,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125948,
+      "s": 125952,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
