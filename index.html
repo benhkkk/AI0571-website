@@ -459,6 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-10T16:16', t:'门槛崩塌之后：AI游戏纷纷卡位产业链，产品却还是不好玩', s:'技术兴奋，布局狂奔，产品萎靡。（来源：钛媒体）', u:'https://www.tmtpost.com/8235651.html'},
+    {c:'HOT', d:'2026-12-10T16:02', t:'保险AI步入“产出期”，阳光保险长期布局价值开始兑现', s:'阳光保险的AI创新实践路径，也为保险业全面数智化转型提供了参考样本。（来源：钛媒体）', u:'https://www.tmtpost.com/8235748.html'},
+    {c:'MODEL', d:'2026-12-10T15:57', t:'北汽 L3 试点运营订单里程突破 20 万公里，163 天 0 违章、0 事故', s:'据“大北汽”公众号今日更新，北汽 L3 级自动驾驶上路通行试点运营累计订单里程突破 20 万公里（达 203,663 公…（来源：IT之家）', u:'https://www.ithome.com/1/039/901.htm'},
     {c:'MODEL', d:'2026-12-10T15:52', t:'OpenRoute 年度报告发布：Token 使用量暴涨至 3130 万亿、中国大模型领跑开源', s:'OpenRouter 近日发布的《State of AI 2026》报告把这一年的数据摊开了：3.13 quadrill…（来源：OSCHINA）', u:'https://www.oschina.net/news/504194/openrouter-ai-state-of-ai-2026'},
     {c:'MODEL', d:'2026-12-10T15:32', t:'AI 攻击应接不暇，派拓网络 CEO 阿罗拉称企业密码系统将迎“千年虫”级大考', s:'派拓网络 CEO 尼凯什 · 阿罗拉呼吁企业协同推进加密体系升级，以符合后量子加密标准。随着 AI 驱动的网络攻击不断增…（来源：IT之家）', u:'https://www.ithome.com/1/039/892.htm'},
     {c:'MODEL', d:'2026-12-10T15:25', t:'谷歌 Gemini Notebook 升级 Gemini 4 模型，幻觉减少 93%', s:'谷歌今日宣布，Gemini Notebook 的 Gemini 4 升级已面向 Google AI 订阅用户开放。Not…（来源：IT之家）', u:'https://www.ithome.com/1/039/890.htm'},
@@ -470,35 +473,32 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-10T14:56', t:'AI越繁荣，国产手机的日子越难过', s:'手机厂商开始为AI产业的繁荣买单了。（来源：钛媒体）', u:'https://www.tmtpost.com/8235183.html'},
     {c:'HOT', d:'2026-12-10T14:47', t:'不造机器人、造大脑的公司，正在被资本追捧', s:'中国忙着造机器人，欧美资本开始抢机器人的大脑。（来源：钛媒体）', u:'https://www.tmtpost.com/8235309.html'},
     {c:'MODEL', d:'2026-12-10T14:34', t:'音乐出版商提交补充诉状，指控 Anthropic CEO 阿莫迪亲自批准下载盗版书籍用于 AI 训练', s:'据 DigitalMusicNews 当地时间 12 月 9 日报道，AI 版权诉讼界爆出了一枚重磅炸弹：多家大型音乐出…（来源：IT之家）', u:'https://www.ithome.com/1/039/781.htm'},
-    {c:'MODEL', d:'2026-12-10T14:32', t:'抖音：全年累计处置 AI 侵权违规短视频、图集超 277 万条', s:'9 日下午，抖音黑板报通过官方公众号发布《抖音关于 AI 仿冒侵权公众人物的治理公告》称，近期，针对利用 AI 技术伪造…（来源：IT之家）', u:'https://www.ithome.com/1/039/776.htm'},
     {c:'MODEL', d:'2026-12-10T14:20', t:'以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」', s:'除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更…（来源：爱范儿）', u:'https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MEDDEVICE', d:'2026-12-10T13:49', t:'149.2亿美元!医疗AI影像市场加速增长，医院迎来智能诊断新变革', s:'149.2亿美元!医疗AI影像市场加速增长，医院迎来智能诊断新变革（来源：头条设备AI）', u:'https://www.toutiao.com/article/7717547240318976554/'},
     {c:'MODEL', d:'2026-12-10T12:25', t:'大模型之后，大厂开始重做自己', s:'当AI成为一家公司的核心生产力，原来的公司组织方式还够用吗？（来源：钛媒体）', u:'https://www.tmtpost.com/8235245.html'},
     {c:'FUNDING', d:'2026-12-10T12:16', t:'地平线世界模型负责人尹炜创业，投身具身智能获得禾赛、余凯投资', s:'地平线 “创业黄埔” 再出案例：世界模型负责人尹炜创业投身具身智能赛道。（来源：钛媒体）', u:'https://www.tmtpost.com/8235286.html'},
     {c:'FUNDING', d:'2026-12-10T12:15', t:'AI投资热潮，究竟能带来多少铜需求？', s:'AI用铜需求仍有增长空间，但铜价此前交易的，可能已经是一个增长得更快的未来。（来源：钛媒体）', u:'https://www.tmtpost.com/8235259.html'},
-    {c:'HOT', d:'2026-12-10T12:11', t:'狂揽超100亿美元，贝索斯太空公司首开大门，英伟达、OpenAI入局', s:'苦熬26年，贝索斯追赶万亿SpaceX。（来源：钛媒体）', u:'https://www.tmtpost.com/8235303.html'},
-    {c:'MODEL', d:'2026-12-10T11:46', t:'Zed 创始人为 GPUI 创建独立仓库，一款支持 GPU 加速的开源 UI 框架', s:'Zed 创始人 Nathan Sobo 这篇文章的开头，比大多数技术博客坦白：他说自己和 Electron 有一段复杂的…（来源：OSCHINA）', u:'https://www.oschina.net/news/504185/gpui-own-repository'},
-    {c:'HOT', d:'2026-12-10T11:25', t:'MyPanel集成面板，支持agent的AI面板！', s:'MyPanel MyPanel 是一款运行在 Windows 上的本地开发环境面板。它把网站运行所需的运行环境、服务和站…（来源：OSCHINA）', u:'https://www.oschina.net/news/504182'},
+    {c:'HOT', d:'2026-12-10T11:50', t:'腾讯音乐副总裁潘才俊发文支持谷建芬维权', s:'12月9日晚，腾讯音乐娱乐集团副总裁潘才俊在其微信朋友圈转发作曲家谷建芬维权的报道，并配文称：“挂着AI羊头，卖着侵权的…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/8PXgWjS3gZOYytYf.html'},
   ];
   const TIMELINE = [
+    ['12-10 16:16','门槛崩塌之后：AI游戏纷纷卡位产业链，产品却还是不好玩'],
+    ['12-10 16:02','保险AI步入“产出期”，阳光保险长期布局价值开始兑现'],
+    ['12-10 15:57','北汽 L3 试点运营订单里程突破 20 万公里，163 天 0 违章、0 事故'],
     ['12-10 15:52','OpenRoute 年度报告发布：Token 使用量暴涨至 3130 万亿、中国大模型领跑开源'],
     ['12-10 15:32','AI 攻击应接不暇，派拓网络 CEO 阿罗拉称企业密码系统将迎“千年虫”级大考'],
     ['12-10 15:25','谷歌 Gemini Notebook 升级 Gemini 4 模型，幻觉减少 93%'],
-    ['12-10 15:22','滴滴自动驾驶启用新品牌“沃芽”，品牌标识将陆续更新'],
-    ['12-10 15:17','谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点：不占用 Antigravity 额度，支持 Gemini 4 四款模型'],
-    ['12-10 15:13','不止 SpaceX 的百万颗卫星，美国 FCC 称将批准更多太空数据中心项目'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:343899, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:335675, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:320453, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239774, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:206506, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:159239, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158734, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147498, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:127740, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125903, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:343929, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:335686, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:320461, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239780, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:206515, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:159252, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158738, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147501, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:127746, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125913, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
