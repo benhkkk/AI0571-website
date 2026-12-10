@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-10T18:01:56",
+  "updated": "2026-12-10T18:31:38",
   "news": [
+    {
+      "c": "FUNDING",
+      "d": "2026-12-10T18:03",
+      "t": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前提交上市申请，2027 年冲刺科创板",
+      "s": "据路透社今日报道，DeepSeek 正寻求约 2,500 亿美元（IT之家注：现汇率约合 1.67 万亿元人民币）的首次…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/040/041.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-10T17:42",
@@ -11,7 +18,7 @@
     {
       "c": "MODEL",
       "d": "2026-12-10T17:35",
-      "t": "钛媒体「最佳具身智能企业”揭榜 | 2026 EDGE AWARDS",
+      "t": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS",
       "s": "评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8235984.html"
     },
@@ -93,13 +100,6 @@
       "u": "https://www.ithome.com/1/039/923.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-10T16:34",
-      "t": "Meta 旗下 AI 智能体 Muse 登陆香港市场，首批合作伙伴包括 Keeta、Klook 等",
-      "s": "Meta 今天宣布，其 AI 智能体应用 Muse 现已登陆香港特别行政区市场。IT之家注意到，Muse 在香港市场的首…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/039/921.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-10T16:32",
       "t": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
@@ -144,12 +144,16 @@
   ],
   "timeline": [
     [
+      "12-10 18:03",
+      "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前提交上市申请，2027 年冲刺科创板"
+    ],
+    [
       "12-10 17:42",
       "Sensor Tower：苹果 App Store 商店 2027 年预计将迎来近 300 万款新应用"
     ],
     [
       "12-10 17:35",
-      "钛媒体「最佳具身智能企业”揭榜 | 2026 EDGE AWARDS"
+      "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS"
     ],
     [
       "12-10 17:34",
@@ -162,10 +166,6 @@
     [
       "12-10 17:23",
       "华为智能门锁 2 Pro 尊享版开售：AI 3D 人脸识别 3.0 + 掌静脉解锁，到手价 2720 元"
-    ],
-    [
-      "12-10 17:13",
-      "向 ChatGPT 提问一次耗费多少水和电？OpenAI 把两笔账算了一遍"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 343983,
+      "s": 343999,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 335729,
+      "s": 335736,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 320504,
+      "s": 320518,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239801,
+      "s": 239802,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 206544,
+      "s": 206551,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 159283,
+      "s": 159291,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158749,
+      "s": 158756,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147508,
+      "s": 147510,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 127778,
+      "s": 127786,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125930,
+      "s": 125937,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
