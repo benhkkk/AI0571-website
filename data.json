@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-11T06:32:17",
+  "updated": "2026-12-11T07:03:40",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-11T06:50",
+      "t": "苹果 HomeView 智能家居显示屏获推 27.3 版本系统更新：新增 Soundscapes 环境音应用、第三方 AI 应用支持等功能",
+      "s": "苹果今天面向旗下智能家居显示屏 HomeView 推出 27.3 版本系统更新，新增 Soundscapes 环境音应用…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/040/205.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-11T06:42",
+      "t": "24 小时为你在线打工：Anthropic 开放主动式 AI 智能体 Claude Duet",
+      "s": "Anthropic 今天（12 月 11 日）在 X 平台发布推文，宣布主动式 AI 工作智能体 Claude Duet…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/040/203.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-10T23:48",
@@ -63,20 +77,6 @@
       "t": "字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争",
       "s": "作者｜Moonshot 编辑｜郑玄 在通用大模型领域，OpenAI、Anthropic 和 Google（OAG）常被称…（来源：极客公园）",
       "u": "http://www.geekpark.net/news/375235"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-10T20:39",
-      "t": "消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理",
-      "s": "据晚点 LatePost 今日报道，根据多个独立信源消息，月之暗面（Kimi）近期将发布首款 Flash 模型，目前已有…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/040/134.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-10T20:37",
-      "t": "华为终端校招视频“曝光”鸿蒙智行尊界 SUV 外观，余承东曾透露该车“非常非常高端”",
-      "s": "“华为终端 BG 招聘”官方账号今日发布视频，意外“曝光”鸿蒙智行尊界 SUV 车型的外观。需要注意的是，视频由 AI …（来源：IT之家）",
-      "u": "https://www.ithome.com/1/040/131.htm"
     },
     {
       "c": "FUNDING",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-11 06:50",
+      "苹果 HomeView 智能家居显示屏获推 27.3 版本系统更新：新增 Soundscapes 环境音应用、第三方 AI 应用支持等功能"
+    ],
+    [
+      "12-11 06:42",
+      "24 小时为你在线打工：Anthropic 开放主动式 AI 智能体 Claude Duet"
+    ],
+    [
       "12-10 23:48",
       "宇树科技王兴兴：个人非常看好太空算力，它能让人类文明真正变成星际文明"
     ],
@@ -158,14 +166,6 @@
     [
       "12-10 23:04",
       "谷歌、三星合作智能眼镜登陆美韩市场：支持 Gemini，售 395 美元起"
-    ],
-    [
-      "12-10 21:51",
-      "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人"
-    ],
-    [
-      "12-10 21:31",
-      "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 344394,
+      "s": 344403,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 335977,
+      "s": 335982,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 320855,
+      "s": 320864,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239930,
+      "s": 239932,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 206733,
+      "s": 206742,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 159513,
+      "s": 159519,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158854,
+      "s": 158859,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 127976,
+      "s": 127981,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126041,
+      "s": 126044,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
