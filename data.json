@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-10T13:09:35",
+  "updated": "2026-12-10T13:32:21",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-10T13:26",
+      "t": "微软 DirectX 12 神经渲染实测：新接口让游戏 AI 推理最高提速 9.6 倍",
+      "s": "基准测试软件 Evolve 的开发商 Traverse Research 于 12 月 7 日发布报告，测试了微软 Di…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/039/750.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-10T12:49",
@@ -42,13 +49,6 @@
       "t": "宇树科技王兴兴：具身智能机器人的“GPT 时刻”基本已接近临界点",
       "s": "据每日经济新闻报道，今日在杭州举办的国际人工智能开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴表示，具身智能机…（来源：IT之家）",
       "u": "https://www.ithome.com/1/039/716.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-10T11:56",
-      "t": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-      "s": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/516244.html"
     },
     {
       "c": "MODEL",
@@ -107,13 +107,6 @@
       "u": "https://www.ithome.com/1/039/665.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-10T10:37",
-      "t": "AI 帮你预约餐厅等：OpenAI 正测试让 ChatGPT dots 替你开口打电话",
-      "s": "彭博社今天（12 月 10 日）发布博文，报道称 OpenAI 正测试一项新功能，计划让 AI 智能体 dots 代表用…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/039/661.htm"
-    },
-    {
       "c": "MEDDEVICE",
       "d": "2026-12-10T10:15",
       "t": "AI赋能听力健康!聆康听力集团亮相深圳医疗器械展，国产听力上新",
@@ -140,9 +133,20 @@
       "t": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
       "s": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/516225.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-09T23:22",
+      "t": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "s": "白菜价满血MiniMax H3（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/516214.html"
     }
   ],
   "timeline": [
+    [
+      "12-10 13:26",
+      "微软 DirectX 12 神经渲染实测：新接口让游戏 AI 推理最高提速 9.6 倍"
+    ],
     [
       "12-10 12:49",
       "消息称小米正研发代号 Leeds 的新机，将首发高通 Firewheel AI 协处理器"
@@ -162,10 +166,6 @@
     [
       "12-10 12:11",
       "狂揽超100亿美元，贝索斯太空公司首开大门，英伟达、OpenAI入局"
-    ],
-    [
-      "12-10 12:04",
-      "宇树科技王兴兴：具身智能机器人的“GPT 时刻”基本已接近临界点"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 343798,
+      "s": 343809,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 335592,
+      "s": 335599,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 320377,
+      "s": 320388,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239746,
+      "s": 239748,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 206453,
+      "s": 206458,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 159178,
+      "s": 159184,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158714,
+      "s": 158718,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 127687,
+      "s": 127689,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125874,
+      "s": 125879,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
