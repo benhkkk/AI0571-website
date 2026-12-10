@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-10T11:46', t:'Zed 创始人为 GPUI 创建独立仓库，一款支持 GPU 加速的开源 UI 框架', s:'Zed 创始人 Nathan Sobo 这篇文章的开头，比大多数技术博客坦白：他说自己和 Electron 有一段复杂的…（来源：OSCHINA）', u:'https://www.oschina.net/news/504185/gpui-own-repository'},
     {c:'HOT', d:'2026-12-10T11:25', t:'MyPanel集成面板，支持agent的AI面板！', s:'MyPanel MyPanel 是一款运行在 Windows 上的本地开发环境面板。它把网站运行所需的运行环境、服务和站…（来源：OSCHINA）', u:'https://www.oschina.net/news/504182'},
     {c:'MODEL', d:'2026-12-10T11:13', t:'“全民巨额收入”：马斯克升级 AI 愿景，未来人人都能过得比现在亿万富翁还好', s:'科技媒体 Business Insider 昨日（12 月 9 日）发布博文，报道称全球首富埃隆 · 马斯克（Elon …（来源：IT之家）', u:'https://www.ithome.com/1/039/671.htm'},
     {c:'HOT', d:'2026-12-10T11:10', t:'彭博社：手机存储芯片合约价近两年首跌，AI 内存“超级周期”裂痕渐显', s:'彭博社 12 月 9 日发表的长篇报道指出，原本被认为能够延续至下一个十年的 AI 存储芯片超级周期，开始显露裂痕。上个…（来源：IT之家）', u:'https://www.ithome.com/1/039/668.htm'},
@@ -471,7 +472,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'INDUSTRY', d:'2026-12-10T10:37', t:'字节拆墙、阿里收拢：AI竞赛下，拆解大厂组织变阵底层逻辑', s:'当AI竞争白热化，分散的各条业务线之间，到底应该以什么关系存在，有如何才能让飞轮转起来？（来源：钛媒体）', u:'https://www.tmtpost.com/8234674.html'},
     {c:'HOT', d:'2026-12-10T10:36', t:'股价连涨三日，千亿国产GPU巨头迈过500亿“解禁坎”？', s:'摩尔线程迎来上市满一年后的最大规模解禁。（来源：钛媒体）', u:'https://www.tmtpost.com/8234632.html'},
     {c:'MODEL', d:'2026-12-10T10:34', t:'大厂集体卷交付，AI视频起风了', s:'模型拼高低，平台争上下。（来源：钛媒体）', u:'https://www.tmtpost.com/8234608.html'},
-    {c:'MODEL', d:'2026-12-10T10:33', t:'中国具身智能需要直面房间里的大象', s:'通用大模型推动具身智能发展，但资本开始关注S1核心技术，引发行业分化。（来源：钛媒体）', u:'https://www.tmtpost.com/8234797.html'},
     {c:'MODEL', d:'2026-12-10T10:27', t:'OpenAI 公开 AI 文本水印 textGrain 研究：改动 20% 单词，识别率降至 47.26%', s:'OpenAI 昨日（12 月 9 日）发布论文，联合宾夕法尼亚大学、耶鲁大学的研究人员，详细介绍文本水印技术 textG…（来源：IT之家）', u:'https://www.ithome.com/1/039/655.htm'},
     {c:'MODEL', d:'2026-12-10T10:21', t:'小米 AI 眼镜 Pro 搭载先进眼动追踪系统：1 米视距识别误差小于 1.5°，今晚发布', s:'小米 AI 眼镜 Pro 将于今晚 7 点发布，官方预告新品搭载先进眼动追踪系统，小巧鼻托内藏有红外灯与微型高速镜头。观…（来源：IT之家）', u:'https://www.ithome.com/1/039/652.htm'},
     {c:'HOT', d:'2026-12-10T10:20', t:'95 岁台积电创始人张忠谋受访：AI 不是泡沫，美国造芯成本是中国台湾的两倍', s:'台积电创始人张忠谋近日接受了《哈佛商业评论》（Harvard Business Review）旗下播客节目“HBR Id…（来源：IT之家）', u:'https://www.ithome.com/1/039/651.htm'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-09T23:22', t:'抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒', s:'白菜价满血MiniMax H3（来源：量子位）', u:'https://www.qbitai.com/2026/12/516214.html'},
   ];
   const TIMELINE = [
+    ['12-10 11:46','Zed 创始人为 GPUI 创建独立仓库，一款支持 GPU 加速的开源 UI 框架'],
     ['12-10 11:25','MyPanel集成面板，支持agent的AI面板！'],
     ['12-10 11:13','“全民巨额收入”：马斯克升级 AI 愿景，未来人人都能过得比现在亿万富翁还好'],
     ['12-10 11:10','彭博社：手机存储芯片合约价近两年首跌，AI 内存“超级周期”裂痕渐显'],
     ['12-10 10:55','豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元'],
     ['12-10 10:55','有人把 BeOS 重新做了一遍，还让 AI 能直接读懂每个窗口'],
-    ['12-10 10:53','Anthropic 联手 OpenAI 编写 WAG 标准，为 AI 智能体配“专属工作证”'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:343734, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:335560, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:320338, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239733, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:206434, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:159156, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158706, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:343759, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:335575, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:320347, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239739, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:206442, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:159165, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158708, u:'https://github.com/anthropics/claude-code', new:false},
     {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147481, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:127659, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125863, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:127672, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:125864, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
