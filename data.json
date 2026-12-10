@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-11T00:03:08",
+  "updated": "2026-12-11T00:32:05",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-10T23:48",
+      "t": "宇树科技王兴兴：个人非常看好太空算力，它能让人类文明真正变成星际文明",
+      "s": "据每日经济新闻报道，12 月 10 日，在杭州举办的国际人工智能开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/040/196.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-10T23:26",
@@ -63,13 +70,6 @@
       "t": "华为终端校招视频“曝光”鸿蒙智行尊界 SUV 外观，余承东曾透露该车“非常非常高端”",
       "s": "“华为终端 BG 招聘”官方账号今日发布视频，意外“曝光”鸿蒙智行尊界 SUV 车型的外观。需要注意的是，视频由 AI …（来源：IT之家）",
       "u": "https://www.ithome.com/1/040/131.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-10T19:52",
-      "t": "2799 元小米 AI 眼镜 Pro 发布：1/2.76″大底传感器、支持 4K 全场景录制",
-      "s": "12 月 10 日现场消息，在今晚的发布会上，全新小米 AI 眼镜 Pro 正式登场，号称“第一人称 Vlog 相机”“…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/040/115.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-10 23:48",
+      "宇树科技王兴兴：个人非常看好太空算力，它能让人类文明真正变成星际文明"
+    ],
+    [
       "12-10 23:26",
       "AI 购物也能货比三家：苹果 Siri 联合创始人拟制定 AI 购物智能体开放协议，希望能帮消费者争取到最优惠的价格"
     ],
@@ -162,10 +166,6 @@
     [
       "12-10 21:31",
       "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物"
-    ],
-    [
-      "12-10 21:30",
-      "国产GPU实现AI制药突破!摩尔线程S5000提速9.8倍"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 344216,
+      "s": 344231,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 335856,
+      "s": 335866,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 320697,
+      "s": 320709,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 239874,
+      "s": 239877,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 206634,
+      "s": 206643,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 159403,
+      "s": 159415,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158807,
+      "s": 158812,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147541,
+      "s": 147544,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 127888,
+      "s": 127898,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 125984,
+      "s": 125990,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
