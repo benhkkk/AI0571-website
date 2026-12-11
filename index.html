@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-11T14:29', t:'模力方舟入选「2026 AI 引擎独角兽 TOP 50」：打通国产算力与开源模型服务', s:'2026 年 11 月 26 日，由杭州市良渚新城管理委员会指导，极新主办，触手 AI、致趣百川、北航杭研院概念验证中心…（来源：OSCHINA）', u:'https://www.oschina.net/news/504219'},
     {c:'MODEL', d:'2026-12-11T13:50', t:'报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金', s:'科技媒体 The Information 昨日（12 月 10 日）发布博文，报道称英伟达计划调整商业模式，不再向“区域…（来源：IT之家）', u:'https://www.ithome.com/1/040/421.htm'},
     {c:'HOT', d:'2026-12-11T13:34', t:'Kimi Work 接入超 30 款办公插件：含飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘等', s:'Kimi 官方今日宣布，Kimi Work 接入了 30+ 款办公插件，飞书、钉钉、企业微信、腾讯会议、WPS 云文档…（来源：IT之家）', u:'https://www.ithome.com/1/040/417.htm'},
     {c:'HOT', d:'2026-12-11T13:23', t:'Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职', s:'当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 …（来源：IT之家）', u:'https://www.ithome.com/1/040/414.htm'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-11T10:35', t:'下载开源模型要实名登记？美国国会这个提案把社区点炸了', s:'美国众议院正在推进一项叫 TRACE Act 的提案。它的核心要求很简单：Hugging Face、GitHub 这类平…（来源：OSCHINA）', u:'https://www.oschina.net/news/504210'},
     {c:'HOT', d:'2026-12-11T10:26', t:'独家丨华工博士团队创业，瞄准仿生机器人「造脸」', s:'实验室多项成果，曾被 ACL、AAAI、NeurIPS、CHI 等国际重要学术会议接收。作者丨黄艳冰编辑丨姚单雷峰网·鲸…（来源：雷锋网）', u:'https://www.leiphone.com/category/robot/TFDNSGnJWR7GfgOj.html'},
     {c:'MODEL', d:'2026-12-11T10:25', t:'AIGCPanel v2.9.0 数字人批量生成上线，直播语音可提前预热', s:'一个形象配十条文案，一条文案换十个形象，填一次就排进队列。 做数字人视频的重复劳动，大多花在重复点按钮上： 选形象、选音…（来源：OSCHINA）', u:'https://www.oschina.net/news/504206'},
-    {c:'FUNDING', d:'2026-12-11T10:02', t:'9299 元起：七彩虹源 Air 14 Ultra 笔记本上市，960g 重、酷睿 Ultra 5 338H / X7 358H', s:'七彩虹今日宣布，源 Air 14 Ultra AI 智能体电脑全新上市。酷睿 Ultra 5 338H、32GB + 1…（来源：IT之家）', u:'https://www.ithome.com/1/040/270.htm'},
   ];
   const TIMELINE = [
+    ['12-11 14:29','模力方舟入选「2026 AI 引擎独角兽 TOP 50」：打通国产算力与开源模型服务'],
     ['12-11 13:50','报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金'],
     ['12-11 13:34','Kimi Work 接入超 30 款办公插件：含飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘等'],
     ['12-11 13:23','Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职'],
     ['12-11 13:17','QuotaPanel v0.5.0 额度快满时自动提醒，详情能看额度历史曲线'],
     ['12-11 13:13','LinkAndroid v2.7.0 投屏不再中断，AI 会话可查过程日志'],
-    ['12-11 13:07','独家｜千台新能源重卡大单开标，陕汽、远程等4家车企中标'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:344577, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:336091, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:320981, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:344594, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:336102, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:320989, u:'https://github.com/affaan-m/ECC', new:false},
     {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:239971, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:206863, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:159602, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158919, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147594, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:128070, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:126083, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:206877, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:159613, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:158923, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147597, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:128077, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:126087, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
