@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-11T21:32:07",
+  "updated": "2026-12-11T22:01:57",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-11T21:27",
+      "t": "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了",
+      "s": "12 月初，苹果在上海办了一场 Apple at Work 活动，这个活动主要就是面向企业客户的商务解决方案与案例展示项…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/040/757.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-11T21:21",
+      "t": "iPhone Air 至今未实现：小米 REDMI K90 刷入 iOS 26 系统，最新支持 120 帧玩《王者荣耀》",
+      "s": "近期 AI 逆向实现了很多有趣的项目，让不少设备有了新玩法。而其中最受大家关注的就包括让小米手机刷入苹果 iOS。此前…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/040/756.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-11T20:48",
@@ -38,17 +52,10 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-11T19:21",
-      "t": "一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills 技能库开源，无需训练模型",
-      "s": "宇树科技今日宣布开源机器人技能框架 Unitree RobotSkills，支持 R1-A7-D 等机器人在开放、复杂的…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/040/732.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-11T19:20",
-      "t": "消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan",
-      "s": "阿里巴巴本周推出 AI 视频生成模型 HappyWan，引发外界关注。据蓝鲸科技今日报道，Seedance 已经在酝酿新…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/040/731.htm"
+      "d": "2026-12-11T19:29",
+      "t": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
+      "s": "12月10日，小米AI眼镜Pro全新发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务。小米与蚂蚁集团围绕虹膜核身场景展开…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html"
     },
     {
       "c": "MEDDEVICE",
@@ -133,16 +140,17 @@
       "t": "【AI 智能运维平台】本周更新：AI 编辑仪表盘支持组合图、筛选分组和数据变量",
       "s": "Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504222"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-11T14:29",
-      "t": "模力方舟入选「2026 AI 引擎独角兽 TOP 50」：打通国产算力与开源模型服务",
-      "s": "2026 年 11 月 26 日，由杭州市良渚新城管理委员会指导，极新主办，触手 AI、致趣百川、北航杭研院概念验证中心…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504219"
     }
   ],
   "timeline": [
+    [
+      "12-11 21:27",
+      "苹果在上海办了场 Apple at Work，用 Mac 和 iPad 跑端侧 AI，这几家企业都干了"
+    ],
+    [
+      "12-11 21:21",
+      "iPhone Air 至今未实现：小米 REDMI K90 刷入 iOS 26 系统，最新支持 120 帧玩《王者荣耀》"
+    ],
     [
       "12-11 20:48",
       "雷鸟 iO+ AI 智能眼镜亮相：首发第四代彩色光学系统，全新空间景深"
@@ -158,14 +166,6 @@
     [
       "12-11 20:39",
       "小米 AI 眼镜 Pro 搭载恒玄科技 BES2800BP 芯片：集成多核 CPU，支持低功耗 Wi-Fi 6"
-    ],
-    [
-      "12-11 19:47",
-      "SpaceXSI 拟建约六层楼高隔音墙，缓解密西西比州数据中心电厂噪音"
-    ],
-    [
-      "12-11 19:21",
-      "一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills 技能库开源，无需训练模型"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 344808,
+      "s": 344824,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 336251,
+      "s": 336261,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 321128,
+      "s": 321147,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 240025,
+      "s": 240027,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 206982,
+      "s": 206996,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 159745,
+      "s": 159755,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 158969,
+      "s": 158970,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147625,
+      "s": 147628,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 128186,
+      "s": 128197,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126150,
+      "s": 126152,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
