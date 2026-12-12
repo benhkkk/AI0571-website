@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-12T13:31:48",
+  "updated": "2026-12-12T14:01:56",
   "news": [
+    {
+      "c": "MEDPHARMA",
+      "d": "2026-12-12T13:44",
+      "t": "AI 制药进入验证之年",
+      "s": "AI 制药进入验证之年（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7718289094131991050/"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-12T13:31",
+      "t": "中国人形机器人，会重演无人机的“大疆时刻”吗？",
+      "s": "下个月，当中国厂商把最新款运到CES，按美国FCC新规，不仅在美商业销售被彻底叫停，连现场开机演示都面临极高合规风险。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8238044.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-12T13:30",
+      "t": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
+      "s": "OpenAI 高管蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 12 日）在 X 平台发布推文…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/040/897.htm"
+    },
     {
       "c": "MEDDEVICE",
       "d": "2026-12-12T12:13",
@@ -100,20 +121,6 @@
       "u": "https://www.tmtpost.com/8237716.html"
     },
     {
-      "c": "MEDPHARMA",
-      "d": "2026-12-12T09:55",
-      "t": "从卖系统到按需付费，AI大厂能跑通医院生意吗？",
-      "s": "医疗场景用户可直接调用云知声模型，按需付费。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8237743.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-12T09:30",
-      "t": "价值约 24 亿美元：Anthropic 联合创始人宣布向近 2000 万美国儿童赠股",
-      "s": "Anthropic 联合创始人、首席算力官汤姆 · 布朗（Tom Brown）昨日（12 月 11 日周五）在 X 平台…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/040/821.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-12T09:00",
       "t": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
@@ -133,16 +140,21 @@
       "t": "江南大学摩尔线程，AI制药新突破!",
       "s": "江南大学摩尔线程，AI制药新突破!（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7718079787922653746/"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-11T22:59",
-      "t": "AI 制药，怎样从模型走到真实研发",
-      "s": "AI 制药，怎样从模型走到真实研发（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7718060835620373046/"
     }
   ],
   "timeline": [
+    [
+      "12-12 13:44",
+      "AI 制药进入验证之年"
+    ],
+    [
+      "12-12 13:31",
+      "中国人形机器人，会重演无人机的“大疆时刻”吗？"
+    ],
+    [
+      "12-12 13:30",
+      "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度"
+    ],
     [
       "12-12 12:13",
       "索尼 PlayStation CTO 维列加斯：AI 有望缓解游戏开发成本危机"
@@ -154,18 +166,6 @@
     [
       "12-12 10:57",
       "OpenAI 计划于 2027 年初进行 IPO"
-    ],
-    [
-      "12-12 10:46",
-      "被唱衰三年 X 逆势成 AI 圈“主场”，马斯克回应流量大涨称“酷”"
-    ],
-    [
-      "12-12 10:46",
-      "AI 时代入门级工作岗位面临短缺，美国经济每年或损失 111 亿美元"
-    ],
-    [
-      "12-12 10:35",
-      "AI to C不赚钱，大厂为什么还是放不下？"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 345137,
+      "s": 345150,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 336525,
+      "s": 336535,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 321432,
+      "s": 321444,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 240182,
+      "s": 240189,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 207160,
+      "s": 207166,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 159976,
+      "s": 159989,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159020,
+      "s": 159021,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147670,
+      "s": 147671,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 128415,
+      "s": 128421,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126252,
+      "s": 126253,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
