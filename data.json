@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-12T23:01:41",
+  "updated": "2026-12-12T23:31:29",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-12T21:49",
+      "t": "AI办公进企业，WPS Comate的To B生意怎么做？",
+      "s": "过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。今年7…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-12T20:51",
@@ -128,13 +135,6 @@
       "u": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html"
     },
     {
-      "c": "MEDPHARMA",
-      "d": "2026-12-12T13:44",
-      "t": "AI 制药进入验证之年",
-      "s": "AI 制药进入验证之年（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7718289094131991050/"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-12T13:31",
       "t": "中国人形机器人，会重演无人机的“大疆时刻”吗？",
@@ -143,6 +143,10 @@
     }
   ],
   "timeline": [
+    [
+      "12-12 21:49",
+      "AI办公进企业，WPS Comate的To B生意怎么做？"
+    ],
     [
       "12-12 20:51",
       "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练"
@@ -162,10 +166,6 @@
     [
       "12-12 20:19",
       "AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办"
-    ],
-    [
-      "12-12 20:15",
-      "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 345436,
+      "s": 345457,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 336721,
+      "s": 336735,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 321622,
+      "s": 321641,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 240443,
+      "s": 240470,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 207299,
+      "s": 207307,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 160130,
+      "s": 160141,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159048,
+      "s": 159053,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147715,
+      "s": 147718,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 128574,
+      "s": 128582,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126319,
+      "s": 126322,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
