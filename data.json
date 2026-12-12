@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-12T14:01:56",
+  "updated": "2026-12-12T14:31:22",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-12T14:07",
+      "t": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
+      "s": "由全球超过 75 名密码学研究人员联署的公开声明于昨日（12 月 11 日）发布，呼吁 Anthropic 与 Open…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/040/900.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-12T14:02",
+      "t": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+      "s": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html"
+    },
     {
       "c": "MEDPHARMA",
       "d": "2026-12-12T13:44",
@@ -108,31 +122,10 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-12T10:06",
-      "t": "OpenAI 奥尔特曼直言“大家对 6.2 系列 AI 有些不满”，时隔 24 天火速迭代补课",
-      "s": "OpenAI 今天（12 月 12 日）发布新旗舰模型 GPT-6.3 Astra 后，举办了一场线下记者会，公司首席执…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/040/828.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-12T10:00",
       "t": "通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？",
       "s": "通用大模型加速向物理世界渗透，具身大脑独角兽的技术溢价开始松动。千亿资本豪赌之下，一场关乎生存的行业洗牌即将上演。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8237716.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-12T09:00",
-      "t": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
-      "s": "· iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 · Google 工程师因 AI 安全担忧离职，称公司违…（来源：爱范儿）",
-      "u": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-12T07:35",
-      "t": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
-      "s": "当智商不再稀缺，审美就是生产力。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉…（来源：爱范儿）",
-      "u": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
       "c": "MEDPHARMA",
@@ -140,9 +133,24 @@
       "t": "江南大学摩尔线程，AI制药新突破!",
       "s": "江南大学摩尔线程，AI制药新突破!（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7718079787922653746/"
+    },
+    {
+      "c": "MEDPHARMA",
+      "d": "2026-12-11T22:59",
+      "t": "AI 制药，怎样从模型走到真实研发",
+      "s": "AI 制药，怎样从模型走到真实研发（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7718060835620373046/"
     }
   ],
   "timeline": [
+    [
+      "12-12 14:07",
+      "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型"
+    ],
+    [
+      "12-12 14:02",
+      "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”"
+    ],
     [
       "12-12 13:44",
       "AI 制药进入验证之年"
@@ -158,14 +166,6 @@
     [
       "12-12 12:13",
       "索尼 PlayStation CTO 维列加斯：AI 有望缓解游戏开发成本危机"
-    ],
-    [
-      "12-12 11:06",
-      "具身机器人的人才战：大脑在升值，算法年薪高达300万元"
-    ],
-    [
-      "12-12 10:57",
-      "OpenAI 计划于 2027 年初进行 IPO"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 345150,
+      "s": 345165,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 336535,
+      "s": 336543,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 321444,
+      "s": 321457,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 240189,
+      "s": 240197,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 207166,
+      "s": 207174,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 159989,
+      "s": 159995,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159021,
+      "s": 159022,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 128421,
+      "s": 128430,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126253,
+      "s": 126255,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
