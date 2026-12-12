@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-12T09:24', t:'Edge AI Daily 早报（12月12日）', s:'Anthropic上调AI灾难风险至不确定、推迟预训练，Model 4曝规避监督，Claude Duet开放公测；谷歌C…（来源：钛媒体）', u:'https://www.tmtpost.com/8237788.html'},
     {c:'MODEL', d:'2026-12-12T09:00', t:'早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司', s:'· iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 · Google 工程师因 AI 安全担忧离职，称公司违…（来源：爱范儿）', u:'https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-12T08:55', t:'OpenAI 首款消费级 AI 硬件跳票，奥尔特曼喊话媒体别跟进爆料内容', s:'《财富》杂志昨日（12 月 11 日）发布博文，报道称 OpenAI 的首款消费级硬件设备（非首款联名硬件）将推迟至 2…（来源：IT之家）', u:'https://www.ithome.com/1/040/814.htm'},
     {c:'INDUSTRY', d:'2026-12-12T08:49', t:'消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42%', s:'《华尔街日报》北京时间今天（12 日）上午报道称，OpenAI 今年第四季度多个核心业务板块的营收表现均未达到预期，其中…（来源：IT之家）', u:'https://www.ithome.com/1/040/813.htm'},
@@ -474,31 +475,30 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-11T22:12', t:'谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的', s:'两款语音模型，一并放送（来源：量子位）', u:'https://www.qbitai.com/2026/12/516661.html'},
     {c:'MODEL', d:'2026-12-11T21:53', t:'刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜', s:'刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜（来源：量子位）', u:'https://www.qbitai.com/2026/12/516571.html'},
     {c:'MEDPHARMA', d:'2026-12-11T20:52', t:'179条AI管线仅9条进Ⅲ期，AI制药护城河生变', s:'179条AI管线仅9条进Ⅲ期，AI制药护城河生变（来源：头条医药AI）', u:'https://www.toutiao.com/article/7718028521007809059/'},
+    {c:'MODEL', d:'2026-12-11T19:29', t:'小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区', s:'12月10日，小米AI眼镜Pro全新发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务。小米与蚂蚁集团围绕虹膜核身场景展开…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html'},
     {c:'MEDDEVICE', d:'2026-12-11T19:07', t:'AI如何跨入物理世界?前海这场论坛，共话人工智能的下半场', s:'AI如何跨入物理世界?前海这场论坛，共话人工智能的下半场（来源：头条设备AI）', u:'https://www.toutiao.com/article/7718001460105069098/'},
     {c:'MEDDEVICE', d:'2026-12-11T19:05', t:'英国拟允许AI医疗器械在预定范围内更新', s:'英国拟允许AI医疗器械在预定范围内更新（来源：头条设备AI）', u:'https://www.toutiao.com/article/7718000715691770406/'},
     {c:'MODEL', d:'2026-12-11T18:59', t:'MiniMax还有高手！内部模型MIM，今起向科研机构分级开放', s:'“部分前沿研究能力超出预期”（来源：量子位）', u:'https://www.qbitai.com/2026/12/516558.html'},
-    {c:'MODEL', d:'2026-12-11T18:17', t:'AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE', s:'从弱化语音、强调主动多模态交互的情绪陪伴机器人bibo，到以塔罗、解梦等场景切入的OraOrb，两支团队选择了不同的产品…（来源：钛媒体）', u:'https://www.tmtpost.com/8237373.html'},
-    {c:'MODEL', d:'2026-12-11T18:03', t:'机器人赛道，突然挤满了大模型公司', s:'DeepSeek、Kimi、阶跃星辰、MiniMax争相入局。（来源：钛媒体）', u:'https://www.tmtpost.com/8237183.html'},
   ];
   const TIMELINE = [
+    ['12-12 09:24','Edge AI Daily 早报（12月12日）'],
     ['12-12 09:00','早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司'],
     ['12-12 08:55','OpenAI 首款消费级 AI 硬件跳票，奥尔特曼喊话媒体别跟进爆料内容'],
     ['12-12 08:49','消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42%'],
     ['12-12 08:25','又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上 IPO 纪录'],
     ['12-12 07:56','联想旗下摩托罗拉新款 AI 耳机曝光：自带摄像头，预计 CES 2027 亮相'],
-    ['12-12 07:53','数学家陶哲轩警示：AI 重塑数学研究生态，必须改变培养学生的方式'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:345068, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:336451, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:321364, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:240121, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:207111, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:159920, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159011, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147658, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:128361, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:126224, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:345072, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:336456, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:321369, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:240126, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:207115, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:159927, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159012, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147659, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:128371, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:126227, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
