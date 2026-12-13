@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-13T11:01:19",
+  "updated": "2026-12-13T11:32:01",
   "news": [
+    {
+      "c": "FUNDING",
+      "d": "2026-12-13T11:15",
+      "t": "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件",
+      "s": "（12月7日-12日）华为今年营收有望首次突破万亿元；阿里发布新一代视频大模型HappyWan；字节跳动组织调整，打造以…（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8238548.html"
+    },
     {
       "c": "HOT",
       "d": "2026-12-13T11:00",
       "t": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
       "s": "GitHub 快成「野生数学顶刊」了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为…（来源：爱范儿）",
       "u": "https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-13T10:53",
+      "t": "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作",
+      "s": "12 月 13 日现场消息，昨日，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，在北京中关村国际创新…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/041/108.htm"
     },
     {
       "c": "HOT",
@@ -86,13 +100,6 @@
       "u": "https://www.ithome.com/1/041/082.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-13T08:22",
-      "t": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务",
-      "s": "OpenAI 解释了 Codex 的“持续模式”（Persistent Mode）是如何设计来处理多步骤任务的，而无需在…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/041/080.htm"
-    },
-    {
       "c": "INDUSTRY",
       "d": "2026-12-12T21:49",
       "t": "AI办公进企业，WPS Comate的To B生意怎么做？",
@@ -133,19 +140,20 @@
       "t": "AI制药，进入巨头主场",
       "s": "AI制药，进入巨头主场（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7718356627686720009/"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-12T17:55",
-      "t": "2026年，打工人给AI烧了多少钱？",
-      "s": "AI付费正在从个人消费变成生产成本。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8238085.html"
     }
   ],
   "timeline": [
     [
+      "12-13 11:15",
+      "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划…"
+    ],
+    [
       "12-13 11:00",
       "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜"
+    ],
+    [
+      "12-13 10:53",
+      "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作"
     ],
     [
       "12-13 10:48",
@@ -158,14 +166,6 @@
     [
       "12-13 10:31",
       "AI没有攻破公钥密码，后量子迁移却提前了"
-    ],
-    [
-      "12-13 10:27",
-      "华为平板官宣已支持近 600 款鸿蒙 PC 应用，覆盖 QQ、微信、WPS 等"
-    ],
-    [
-      "12-13 10:03",
-      "《黑神话：悟空》制作人冯骥直呼 GPT-6.3 Astra“惨绝人寰”：真正的大冲击，还远远没有开始"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 345708,
+      "s": 345725,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 336910,
+      "s": 336922,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 321896,
+      "s": 321906,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 240666,
+      "s": 240680,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 207464,
+      "s": 207474,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 160307,
+      "s": 160311,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159102,
+      "s": 159104,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147838,
+      "s": 147841,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 128731,
+      "s": 128734,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126410,
+      "s": 126415,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
