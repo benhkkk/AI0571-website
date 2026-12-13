@@ -459,7 +459,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
-    {c:'MEDPHARMA', d:'2026-12-13T13:44', t:'AI制药，正在换“定价锚”', s:'AI制药，正在换“定价锚”（来源：头条医药AI）', u:'https://www.toutiao.com/article/7718659967296848425/'},
     {c:'MEDPHARMA', d:'2026-12-13T13:14', t:'前微软研究员预言:AI实验室或成新一代制药巨头', s:'前微软研究员预言:AI实验室或成新一代制药巨头（来源：头条医药AI）', u:'https://www.toutiao.com/article/7718652440760861184/'},
     {c:'MODEL', d:'2026-12-13T12:38', t:'华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果', s:'12 月 12 日，2026 昇腾开源软件大会在北京中关村国际创新中心举办，本次大会以“AI 新时代共建新生态”为主题…（来源：IT之家）', u:'https://www.ithome.com/1/041/126.htm'},
     {c:'MODEL', d:'2026-12-13T11:33', t:'OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI', s:'根据经济合作与发展组织（OECD）当地时间周五发布的迄今为止地域覆盖最广泛的同类调查报告，目前全球仅有极少数人口每天在工…（来源：IT之家）', u:'https://www.ithome.com/1/041/115.htm'},
@@ -479,26 +478,27 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-12T20:19', t:'AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办', s:'[中国，北京，12月12日]以“AI新时代 共建新生态”为主题的2026昇腾开源软件大会，在北京中关村国际创新中心成功举…（来源：OSCHINA）', u:'https://www.oschina.net/news/504237'},
     {c:'HOT', d:'2026-12-12T18:25', t:'清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机', s:'香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html'},
     {c:'FUNDING', d:'2026-12-12T18:07', t:'左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑', s:'谁是具身智能中的“藤真”？（来源：钛媒体）', u:'https://www.tmtpost.com/8238148.html'},
+    {c:'HOT', d:'2026-12-12T18:06', t:'全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁', s:'量子计算机还没来，AI先动手了。（来源：钛媒体）', u:'https://www.tmtpost.com/8238236.html'},
   ];
   const TIMELINE = [
-    ['12-13 13:44','AI制药，正在换“定价锚”'],
     ['12-13 13:14','前微软研究员预言:AI实验室或成新一代制药巨头'],
     ['12-13 12:38','华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果'],
     ['12-13 11:33','OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI'],
     ['12-13 11:15','【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划…'],
     ['12-13 11:00','刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜'],
+    ['12-13 10:53','DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:345813, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:336961, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:321970, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:240718, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:207522, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:160339, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159113, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147868, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:128768, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:126439, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:345834, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:336973, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:321987, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:240729, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:207530, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:160347, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159115, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:147874, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:128773, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:126444, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
