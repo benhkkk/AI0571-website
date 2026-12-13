@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-13T10:01:38",
+  "updated": "2026-12-13T10:32:11",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-13T10:03",
+      "t": "《黑神话：悟空》制作人冯骥直呼 GPT-6.3 Astra“惨绝人寰”：真正的大冲击，还远远没有开始",
+      "s": "昨日，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，官方称其更聪明、更快速，也更善于协作，在编程…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/041/099.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-13T09:15",
@@ -56,13 +63,6 @@
       "t": "OpenAI、Anthropic 前安全团队成员呼吁立法，以约束前沿 AI 研发",
       "s": "据 TechCrunch 报道，上周，两名前安全员工（分别来自 Anthropic 和 OpenAI）宣布，计划将他们为…（来源：IT之家）",
       "u": "https://www.ithome.com/1/041/079.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-13T08:01",
-      "t": "Anthropic 限制 AI 密码学研究，200 余名专家公开反对",
-      "s": "一群密码学专家和学者正强烈抨击 Anthropic 限制其 AI 平台密码学研究的决定。在一封公开信中，该团体表示，这些…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/041/077.htm"
     },
     {
       "c": "INDUSTRY",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-13 10:03",
+      "《黑神话：悟空》制作人冯骥直呼 GPT-6.3 Astra“惨绝人寰”：真正的大冲击，还远远没有开始"
+    ],
+    [
       "12-13 09:15",
       "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元"
     ],
@@ -162,10 +166,6 @@
     [
       "12-13 08:37",
       "小米 AI 音箱、智能家庭面板、Xiaomi Sound Move 等停止更新维护"
-    ],
-    [
-      "12-13 08:35",
-      "极星汽车与 Meta 达成合作，用户可在部分地区利用 Muse AI 智能体安排购车试驾"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 345675,
+      "s": 345688,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 336899,
+      "s": 336902,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 321875,
+      "s": 321887,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 240652,
+      "s": 240660,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 207450,
+      "s": 207454,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 160302,
+      "s": 160304,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159098,
+      "s": 159099,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147833,
+      "s": 147835,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 128716,
+      "s": 128722,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126406,
+      "s": 126408,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
