@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-13T15:01:34",
+  "updated": "2026-12-13T15:31:27",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-13T15:17",
+      "t": "华为昇腾：“国芯训国模”是必经之路，头部大模型全链路适配提速",
+      "s": "12 月 12 日，2026 昇腾开源软件大会在北京中关村国际创新中心举办。本届大会以“AI 新时代共建新生态”为主题…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/041/169.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-13T15:06",
+      "t": "五分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用",
+      "s": "昨日，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，官方称其更聪明、更快速，也更善于协作，在编程…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/041/165.htm"
+    },
     {
       "c": "MEDPHARMA",
       "d": "2026-12-13T13:14",
@@ -93,20 +107,6 @@
       "u": "https://www.tmtpost.com/8238468.html"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-13T08:44",
-      "t": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代",
-      "s": "华为“心声社区”日前发布华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/041/086.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-13T08:42",
-      "t": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见",
-      "s": "据外媒 The Decoder 报道，英国人工智能安全研究所（AISI）近日发布首批《前沿 AI 模型安全开发技术指南》…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/041/085.htm"
-    },
-    {
       "c": "INDUSTRY",
       "d": "2026-12-12T21:49",
       "t": "AI办公进企业，WPS Comate的To B生意怎么做？",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-13 15:17",
+      "华为昇腾：“国芯训国模”是必经之路，头部大模型全链路适配提速"
+    ],
+    [
+      "12-13 15:06",
+      "五分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用"
+    ],
+    [
       "12-13 13:14",
       "前微软研究员预言:AI实验室或成新一代制药巨头"
     ],
@@ -158,14 +166,6 @@
     [
       "12-13 11:15",
       "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划…"
-    ],
-    [
-      "12-13 11:00",
-      "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜"
-    ],
-    [
-      "12-13 10:53",
-      "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 345834,
+      "s": 345855,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 336973,
+      "s": 336983,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 321987,
+      "s": 322006,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 240729,
+      "s": 240736,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 207530,
+      "s": 207535,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 160347,
+      "s": 160354,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 147874,
+      "s": 147878,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 128773,
+      "s": 128776,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126444,
+      "s": 126445,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
