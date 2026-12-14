@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-14T17:02:07",
+  "updated": "2026-12-14T17:32:00",
   "news": [
     {
       "c": "MODEL",
+      "d": "2026-12-14T17:30",
+      "t": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
+      "s": "当每一个看似离谱的小念头都能在社区里立刻收到真人的回响，创造回到了年轻人手里。#欢迎关注爱范儿官方微信公众号：爱范儿（微…（来源：爱范儿）",
+      "u": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-14T16:51",
+      "t": "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封",
+      "s": "据游戏媒体 IGN 今天报道，微软现已承认，XBOX 平台的 AI 审核工具导致部分《GTA6》玩家账号被误封。据IT之…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/041/634.htm"
+    },
+    {
+      "c": "MODEL",
       "d": "2026-12-14T16:46",
-      "t": "StartLux陈大年：AI如此强大，但大众并没有真正拥有它",
+      "t": "AI如此强大，但大众并没有真正拥有它",
       "s": "陈大年认为，云端大模型实现不了AI普惠，本地模型才是AI真正普惠人类的唯一出路。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8239426.html"
     },
@@ -115,13 +129,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-14T14:46",
-      "t": "韩国推出“全民 AI”免费服务：基于本土大模型，不装 App 也能用",
-      "s": "SK 电讯、KT 和 Kakao 于当地时间周一发布了由韩国政府支持的 AI 服务，旨在让韩国全国民众免费使用本土研发的…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/041/514.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-14T14:41",
       "t": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
       "s": "随着多模态大模型与视觉—语言—动作（VLA）模型持续演进，具身智能的落地瓶颈正从决策端转向数据源头。行业急需来自真实环境…（来源：雷锋网）",
@@ -133,19 +140,20 @@
       "t": "下一个十年，AI将把生物医药带向何方?【启思会】对AI制药的共识",
       "s": "下一个十年，AI将把生物医药带向何方?【启思会】对AI制药的共识（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7719044961978630710/"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-14T14:37",
-      "t": "Kimi 将推出首款“Flash”级别模型，支持使用国产芯片进行推理",
-      "s": "月之暗面 Kimi 最近要发布一款 Flash 模型，已有体验版。多个独立信源的说法是：这款模型能用国产芯片推理。 这条…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504285"
     }
   ],
   "timeline": [
     [
+      "12-14 17:30",
+      "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物"
+    ],
+    [
+      "12-14 16:51",
+      "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封"
+    ],
+    [
       "12-14 16:46",
-      "StartLux陈大年：AI如此强大，但大众并没有真正拥有它"
+      "AI如此强大，但大众并没有真正拥有它"
     ],
     [
       "12-14 16:44",
@@ -158,14 +166,6 @@
     [
       "12-14 16:10",
       "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人"
-    ],
-    [
-      "12-14 16:05",
-      "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外"
-    ],
-    [
-      "12-14 16:03",
-      "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 346681,
+      "s": 346700,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 337523,
+      "s": 337538,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 322596,
+      "s": 322611,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241040,
+      "s": 241044,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 207882,
+      "s": 207889,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 160735,
+      "s": 160742,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159222,
+      "s": 159225,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148038,
+      "s": 148040,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 129084,
+      "s": 129095,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126643,
+      "s": 126650,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
