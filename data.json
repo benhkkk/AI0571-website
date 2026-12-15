@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-15T07:31:55",
+  "updated": "2026-12-15T08:02:20",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-15T07:28",
+      "t": "或导致珍稀书籍被毁，曝 Meta 试图购入、扫描 2000 万册图书训练 AI",
+      "s": "Meta 曾试图通过购买数百万册实体书，再利用工业级扫描仪进行扫描，避免 AI 模型训练涉及图书盗版争议，然而，这样的流…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/041/830.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-15T07:20",
@@ -66,13 +73,6 @@
     },
     {
       "c": "HOT",
-      "d": "2026-12-14T23:43",
-      "t": "程序员问答平台 Stack Overflow CEO 否认自家平台正在消亡，称已为 AI 打造专属编程社区",
-      "s": "程序员问答平台 Stack Overflow CEO Prashanth Chandrasekar 今日接受 The V…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/041/811.htm"
-    },
-    {
-      "c": "HOT",
       "d": "2026-12-14T22:11",
       "t": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
       "s": "百万输入 Token 只要 1 元#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您…（来源：爱范儿）",
@@ -107,6 +107,13 @@
       "u": "https://www.tmtpost.com/8237394.html"
     },
     {
+      "c": "MEDPHARMA",
+      "d": "2026-12-14T18:09",
+      "t": "亚欧365家生命科学新势力出炉:中国占七成，AI制药受关注",
+      "s": "亚欧365家生命科学新势力出炉:中国占七成，AI制药受关注（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7719099573226045993/"
+    },
+    {
       "c": "HOT",
       "d": "2026-12-14T17:57",
       "t": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
@@ -128,21 +135,18 @@
       "u": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-14T16:46",
-      "t": "AI如此强大，但大众并没有真正拥有它",
-      "s": "陈大年认为，云端大模型实现不了AI普惠，本地模型才是AI真正普惠人类的唯一出路。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8239426.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-14T16:44",
-      "t": "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万",
-      "s": "AI时代，普通人做游戏究竟需要什么？（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8239630.html"
+      "c": "MEDDEVICE",
+      "d": "2026-12-14T16:56",
+      "t": "省医疗器械创新联盟组织召开“AI+医学影像”座谈会",
+      "s": "省医疗器械创新联盟组织召开“AI+医学影像”座谈会（来源：头条设备AI）",
+      "u": "https://www.toutiao.com/article/7719080684832162339/"
     }
   ],
   "timeline": [
+    [
+      "12-15 07:28",
+      "或导致珍稀书籍被毁，曝 Meta 试图购入、扫描 2000 万册图书训练 AI"
+    ],
     [
       "12-15 07:20",
       "【钛晨报】证监会最新发声：进一步健全用好稳市机制；豆包手机助手12月14日22时下线系统级智能体服务，涉及努比亚两款机型；Anthropic CEO称公司尚无危…"
@@ -162,10 +166,6 @@
     [
       "12-15 07:05",
       "需继续打磨，苹果推迟上线 Apple Watch 的 Siri Recap 和 Live Rewind 功能"
-    ],
-    [
-      "12-15 06:56",
-      "OpenAI 推出 Skydive：语音操控电脑，速度比现有语音功能快 17 倍"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 347164,
+      "s": 347178,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 337871,
+      "s": 337874,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 322923,
+      "s": 322928,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241207,
+      "s": 241213,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 208083,
+      "s": 208091,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 160960,
+      "s": 160970,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148095,
+      "s": 148097,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 129307,
+      "s": 129313,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
