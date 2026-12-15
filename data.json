@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-15T12:02:05",
+  "updated": "2026-12-15T12:31:56",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-15T12:01",
+      "t": "联想 AI 主机 P7 明日正式首发：此芯 P1 SoC + 后摩 M50 dNPU",
+      "s": "联想 (Lenovo) 现已宣布，联想 AI 主机 P7 将于 12 月 16 日在联想官网首发上市。该迷你主机产品的技…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/041/973.htm"
+    },
     {
       "c": "INDUSTRY",
       "d": "2026-12-15T11:52",
@@ -122,13 +129,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-15T10:28",
-      "t": "美团 AI 浏览器 Tabbit 2.0 上线，中文名“页问”同步启用",
-      "s": "美团 14 日宣布，旗下 AI 浏览器 Tabbit 2.0 版本正式上线，中文名“页问”同时启用。根据介绍，“页问”是…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/041/919.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-15T10:27",
       "t": "AI办公的全面竞争已经开启",
       "s": "AI办公竞争加剧，企业转向B端付费，争夺真实工作流，多家公司布局Agent，推动行业进入群雄逐鹿阶段。（来源：钛媒体）",
@@ -143,6 +143,10 @@
     }
   ],
   "timeline": [
+    [
+      "12-15 12:01",
+      "联想 AI 主机 P7 明日正式首发：此芯 P1 SoC + 后摩 M50 dNPU"
+    ],
     [
       "12-15 11:52",
       "台积电放豪言：目标 2029 年实现最高 830 倍 AI 内存带宽跃升，采用 3D 堆叠 SRAM"
@@ -162,10 +166,6 @@
     [
       "12-15 11:30",
       "「豆包手机」系统级智能体服务已下线"
-    ],
-    [
-      "12-15 11:21",
-      "AI制药算力底座夯实叠加医保商保双目录衔接，创新药ETF易方..."
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 347340,
+      "s": 347363,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 337942,
+      "s": 337950,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 322995,
+      "s": 322997,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241258,
+      "s": 241264,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 208153,
+      "s": 208158,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 161023,
+      "s": 161030,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159302,
+      "s": 159303,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148112,
+      "s": 148113,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 129358,
+      "s": 129368,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126798,
+      "s": 126802,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
