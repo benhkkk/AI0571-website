@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-15T08:32:51",
+  "updated": "2026-12-15T09:02:49",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-15T08:49",
+      "t": "Cloudflare 宣布与美国头部 AI 企业达成超 86 亿美元 7 年期 CPU 算力交易",
+      "s": "Cloudflare 当地时间 14 日宣布与一家未具名的美国头部 AI 企业达成一项超 86 亿美元（IT之家注：现汇…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/041/852.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-15T08:21",
@@ -72,13 +79,6 @@
       "u": "https://www.tmtpost.com/8240125.html"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-15T07:16",
-      "t": "微软软件曝出安全漏洞后，美国约 80 个各级政府机构遭新一轮 AI 黑客攻击",
-      "s": "路透社今天（15 日）凌晨的报道公布数据称，微软软件曝出安全漏洞后，美国国家航空航天局（NASA）、能源部、专利商标局以…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/041/828.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-15T06:52",
       "t": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-15 08:49",
+      "Cloudflare 宣布与美国头部 AI 企业达成超 86 亿美元 7 年期 CPU 算力交易"
+    ],
+    [
       "12-15 08:21",
       "Edge AI Daily 早报（12月15日）"
     ],
@@ -162,10 +166,6 @@
     [
       "12-15 08:04",
       "微软医疗 AI 语音模型交出惊艳成绩单：成本暴降 83%、术语准度飙升 20%"
-    ],
-    [
-      "12-15 08:04",
-      "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 347190,
+      "s": 347203,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 337878,
+      "s": 337884,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 322938,
+      "s": 322942,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241220,
+      "s": 241222,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 208097,
+      "s": 208098,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 160974,
+      "s": 160983,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159291,
+      "s": 159292,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148098,
+      "s": 148100,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 129320,
+      "s": 129323,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126778,
+      "s": 126781,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
