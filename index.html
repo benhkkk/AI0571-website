@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'INDUSTRY', d:'2026-12-15T11:14', t:'甲骨文：微软退租的 GPU 集群快速售出，还多赚了 12%', s:'甲骨文（Oracle）在当地时间周一的季度财报电话会议上证实，微软已终止了一份使用甲骨文云服务的大型合同。不过，这家数据…（来源：IT之家）', u:'https://www.ithome.com/1/041/942.htm'},
     {c:'MODEL', d:'2026-12-15T11:01', t:'国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍', s:'在昨日（12 月 14 日）发布的公告中，深度求索（DeepSeek）公司首次明确在英伟达和华为加速卡上联合训练 Dee…（来源：IT之家）', u:'https://www.ithome.com/1/041/933.htm'},
     {c:'MODEL', d:'2026-12-15T10:56', t:'GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？', s:'LLM is all you need.#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时…（来源：爱范儿）', u:'https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'HOT', d:'2026-12-15T10:54', t:'“新”瓶装旧酒：曝部分复产英伟达 GeForce RTX 3070 Ti 显卡采用 2022 年产 GPU 核心', s:'台媒 BenchLife.info 今日表示，少数 AIC 复产的 NVIDIA（英伟达）GeForce RTX 307…（来源：IT之家）', u:'https://www.ithome.com/1/041/929.htm'},
@@ -474,31 +475,30 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-15T10:21', t:'11 月我国工业机器人产量同比增长 17.2%，3D 打印设备产量大增 75.3%', s:'据央视新闻报道，国家统计局新闻发言人付凌晖在 15 日举行的国新办新闻发布会上说，今年 11 月份，我国装备制造业和高技…（来源：IT之家）', u:'https://www.ithome.com/1/041/916.htm'},
     {c:'MODEL', d:'2026-12-15T10:19', t:'富士胶片提醒：别用 AI 魔改固件，会让相机变砖', s:'日本制造商富士胶片（Fujifilm）正在警告消费者，网上出现的由 AI 辅助编程（vibe-coded）生成的固件版本…（来源：IT之家）', u:'https://www.ithome.com/1/041/910.htm'},
     {c:'MODEL', d:'2026-12-15T10:07', t:'Claude 新增个性化小组件生成功能：安卓苹果设备均可用，Pro 订阅起步', s:'当地时间 14 日，Anthropic 旗下聊天机器人 Claude 宣布新增个性化小组件生成功能，可以根据用户的自然语…（来源：IT之家）', u:'https://www.ithome.com/1/041/875.htm'},
-    {c:'HOT', d:'2026-12-15T09:56', t:'英伟达芯片，以后只租不卖了', s:'当芯片从硬件商品变成可追踪的数字资产，英伟达开始重新定义AI算力生意。（来源：钛媒体）', u:'https://www.tmtpost.com/8240206.html'},
-    {c:'HOT', d:'2026-12-15T09:49', t:'我建议，普通人不要跟着AI博主学AI', s:'当一种生产能力变得越来越廉价，与之配套的稀缺资源反而可能变得越来越值钱。（来源：钛媒体）', u:'https://www.tmtpost.com/8240099.html'},
     {c:'MODEL', d:'2026-12-15T09:48', t:'不说话也消耗额度，OpenAI 语音操控电脑新功能 Skydive 后台监听也要花钱', s:'OpenAI 于当地时间周一正式推出了 Skydive，这是桌面版 ChatGPT 应用的一项新功能，允许用户通过语音向…（来源：IT之家）', u:'https://www.ithome.com/1/041/871.htm'},
-    {c:'MODEL', d:'2026-12-15T09:42', t:'OpenAI 整合 Chat 与 Work 功能，简化 ChatGPT 使用体验', s:'OpenAI 已将此前独立的 Work（工作）智能体功能整合到常规的 ChatGPT 界面中，取消了单独的“Chat（聊…（来源：IT之家）', u:'https://www.ithome.com/1/041/870.htm'},
-    {c:'INDUSTRY', d:'2026-12-15T09:33', t:'影视行业的AI新战事：谁在重仓，谁在借力，谁在观望？', s:'影视公司的AI路线分化。（来源：钛媒体）', u:'https://www.tmtpost.com/8240014.html'},
+    {c:'MODEL', d:'2026-12-15T09:08', t:'Kling 4.5 Preview来了！打造视频模型理解与叙事能力新标杆', s:'12月14日，可灵AI正式发布全新视频生成模型 Kling 4.5 Preview。模型支持单次最长 45 秒视频直出…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/tAIDTrGr4aJLafmq.html'},
+    {c:'MODEL', d:'2026-12-15T09:04', t:'生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」', s:'当 45 秒变成及格线之后，AI 视频迈入「成片时代」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多…（来源：爱范儿）', u:'https://www.ifanr.com/1701381?utm_source=rss&utm_medium=rss&utm_campaign'},
+    {c:'MODEL', d:'2026-12-15T08:54', t:'DeepSeek V4.1 Flash 新版本发布，跑分不输 M4、K3.1 Pro；贾跃亭宣布放弃造车；Apple 智能正式登陆中国', s:'DeepSeek 发布 V4.1 Flash 新版本，可自主操作电脑完成复杂任务，API 价格不变 12 月 14 日晚…（来源：极客公园）', u:'http://www.geekpark.net/news/375375'},
   ];
   const TIMELINE = [
+    ['12-15 11:14','甲骨文：微软退租的 GPU 集群快速售出，还多赚了 12%'],
     ['12-15 11:01','国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍'],
     ['12-15 10:56','GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？'],
     ['12-15 10:54','“新”瓶装旧酒：曝部分复产英伟达 GeForce RTX 3070 Ti 显卡采用 2022 年产 GPU 核心'],
     ['12-15 10:48','小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？'],
     ['12-15 10:39','当 GPT-6.3 开始做视频，Seedance怎么办？'],
-    ['12-15 10:36','一瓶水能聊 23 年，为啥他们都说 AI 费水？'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:347296, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:337921, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:322979, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241246, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:208140, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:161010, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159296, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:347324, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:337931, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:322988, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241255, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:208148, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:161019, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159297, u:'https://github.com/anthropics/claude-code', new:false},
     {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148111, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:129348, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:126792, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:129353, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:126795, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
