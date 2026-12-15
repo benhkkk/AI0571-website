@@ -459,6 +459,10 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-15T13:18', t:'豆包手机败了，中兴的豪赌空了', s:'当AI试图接管手机，真正挡在它面前的，不是算力与模型，而是整个移动互联网已经固化的利益边界。（来源：钛媒体）', u:'https://www.tmtpost.com/8240789.html'},
+    {c:'HOT', d:'2026-12-15T13:12', t:'AI眼镜卖爆了，为什么厂商不敢谈日活？', s:'究竟有多少人在天天戴？（来源：钛媒体）', u:'https://www.tmtpost.com/8240873.html'},
+    {c:'HOT', d:'2026-12-15T12:59', t:'腾讯 WorkBuddy 接入近 50 款 AI 创作工具，号称一个工作台走完创作全链路', s:'今天（15 日）午间，腾讯 WorkBuddy 官方宣布：截至目前，近 50 家头部 AI 创作工具已通过「Buddy …（来源：IT之家）', u:'https://www.ithome.com/1/041/982.htm'},
+    {c:'MODEL', d:'2026-12-15T12:53', t:'Cloudflare 发布 Clef 2 决策模型：基于 Qwen4，典型请求响应时间 100ms', s:'Cloudflare 当地时间本月 11 日发布了决策模型 Clef 2。这一模型基于 Qwen4 构建，分类、推理、工…（来源：IT之家）', u:'https://www.ithome.com/1/041/981.htm'},
     {c:'MODEL', d:'2026-12-15T12:36', t:'加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能', s:'加拿大政府当地时间 14 日宣布推出共计 6 章的英法双语免费国民 AI“通识课”，旨在帮助民众理解和使用人工智能。IT…（来源：IT之家）', u:'https://www.ithome.com/1/041/978.htm'},
     {c:'FUNDING', d:'2026-12-15T12:30', t:'探索用钻石攻克 AI 芯片散热难题，初创公司 Kara 完成 820 万美元种子轮融资', s:'钻石的导热能力约为铜的五倍，是地球上导热性能最出色的材料之一。但高昂的成本和苛刻的制造工艺，使钻石始终难以稳定生产出符合…（来源：IT之家）', u:'https://www.ithome.com/1/041/977.htm'},
     {c:'MODEL', d:'2026-12-15T12:23', t:'DeepSeek的“一小步”，梁文锋的“一大步”', s:'DeepSeek首次确认已用华为芯片训练模型。（来源：钛媒体）', u:'https://www.tmtpost.com/8240814.html'},
@@ -466,39 +470,35 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'INDUSTRY', d:'2026-12-15T11:52', t:'台积电放豪言：目标 2029 年实现最高 830 倍 AI 内存带宽跃升，采用 3D 堆叠 SRAM', s:'据 Tom\'s Hardware 昨日（12 月 14 日）报道，在近期举行的欧洲 OIP 生态系统研讨会上，台积电透露…（来源：IT之家）', u:'https://www.ithome.com/1/041/970.htm'},
     {c:'MODEL', d:'2026-12-15T11:40', t:'Perplexity 企业估值达 350 亿美元，2026 年营收大增 4.5 倍', s:'Perplexity AI 联合创始人、首席执行官 Aravind Srinivas 当地时间昨日对企业近况进行了更新…（来源：IT之家）', u:'https://www.ithome.com/1/041/957.htm'},
     {c:'HOT', d:'2026-12-15T11:36', t:'欧盟拟立法禁止 AI 解雇员工，要求重大雇佣决策必须由人类做出', s:'随着企业越来越多地采用人工智能（AI）工具来辅助做出雇佣决策，欧洲正考虑出台禁令，禁止算法在没有负责任的人工监督的情况下…（来源：IT之家）', u:'https://www.ithome.com/1/041/956.htm'},
-    {c:'HOT', d:'2026-12-15T11:34', t:'Anthropic CEO 阿莫迪：AI 发展必须建立“熔断机制”', s:'Anthropic CEO 达里奥 · 阿莫迪相信，自己正在开发的 AI 有望改变世界。对于这场技术变革可能带来的机遇与…（来源：IT之家）', u:'https://www.ithome.com/1/041/951.htm'},
     {c:'MODEL', d:'2026-12-15T11:30', t:'「豆包手机」系统级智能体服务已下线', s:'12 月 14 日晚 22 点，豆包手机助手下线了系统级智能体服务。涉及努比亚 M153 和 NaviX Ultra 两…（来源：OSCHINA）', u:'https://www.oschina.net/news/504303'},
+    {c:'MODEL', d:'2026-12-15T11:24', t:'爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜', s:'顶尖性能，精准控制，极速生成，推动高质量AI视频迈向规模化生产12月15日，全球领先的AI视频大模型公司爱诗科技（AIs…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/goQtpZFHRVAwdb7j.html'},
     {c:'MEDPHARMA', d:'2026-12-15T11:21', t:'AI制药算力底座夯实叠加医保商保双目录衔接，创新药ETF易方...', s:'AI制药算力底座夯实叠加医保商保双目录衔接，创新药ETF易方...（来源：头条医药AI）', u:'https://www.toutiao.com/article/7719365670038733355/'},
-    {c:'INDUSTRY', d:'2026-12-15T11:14', t:'甲骨文：微软退租的 GPU 集群快速售出，还多赚了 12%', s:'甲骨文（Oracle）在当地时间周一的季度财报电话会议上证实，微软已终止了一份使用甲骨文云服务的大型合同。不过，这家数据…（来源：IT之家）', u:'https://www.ithome.com/1/041/942.htm'},
     {c:'MODEL', d:'2026-12-15T10:56', t:'GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？', s:'LLM is all you need.#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时…（来源：爱范儿）', u:'https://www.ifanr.com/1701500?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-15T10:48', t:'可灵AI发布Kling 4.5 Preview，登顶LibTV、Higgsfield Arena双榜', s:'12月14日夜间，可灵AI正式发布全新一代视频生成模型 Kling 4.5 Preview，对会员优先开放体验，并在专业…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/WoopzzOnGQLD2eMy.html'},
     {c:'HOT', d:'2026-12-15T10:48', t:'小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？', s:'饭入愁肠愁更愁#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1701474?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-15T10:39', t:'当 GPT-6.3 开始做视频，Seedance怎么办？', s:'GPT-6.3 开始做视频（来源：钛媒体）', u:'https://www.tmtpost.com/8240395.html'},
     {c:'HOT', d:'2026-12-15T10:36', t:'一瓶水能聊 23 年，为啥他们都说 AI 费水？', s:'少洗一次澡，多聊三千年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'HOT', d:'2026-12-15T10:35', t:'为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切', s:'坚持理念，也要提速#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1701040?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'MODEL', d:'2026-12-15T10:34', t:'DeepSeek V4.1-Flash-1214 发布，强化模型执行长程复杂任务的 CUA 能力', s:'DeepSeek V4.1 Flash 昨晚更新到了 1214 版本（版本号里的 1214 是日期，上一次更新是 101…（来源：OSCHINA）', u:'https://www.oschina.net/news/504301/deepseek-v4-1-flash-1214'},
-    {c:'FUNDING', d:'2026-12-15T10:32', t:'A股最会玩资本的猎手，港股IPO终止', s:'大陆市场愿意为AI和液冷的想象空间付钱，港股只认主业和估值，还要“有眼光”的大机构支持。（来源：钛媒体）', u:'https://www.tmtpost.com/8240404.html'},
-    {c:'HOT', d:'2026-12-15T10:32', t:'阿里AI to B的三场硬仗', s:'阿里AI还要多久发力？（来源：钛媒体）', u:'https://www.tmtpost.com/8240451.html'},
   ];
   const TIMELINE = [
+    ['12-15 13:18','豆包手机败了，中兴的豪赌空了'],
+    ['12-15 13:12','AI眼镜卖爆了，为什么厂商不敢谈日活？'],
+    ['12-15 12:59','腾讯 WorkBuddy 接入近 50 款 AI 创作工具，号称一个工作台走完创作全链路'],
+    ['12-15 12:53','Cloudflare 发布 Clef 2 决策模型：基于 Qwen4，典型请求响应时间 100ms'],
     ['12-15 12:36','加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能'],
     ['12-15 12:30','探索用钻石攻克 AI 芯片散热难题，初创公司 Kara 完成 820 万美元种子轮融资'],
-    ['12-15 12:23','DeepSeek的“一小步”，梁文锋的“一大步”'],
-    ['12-15 12:01','联想 AI 主机 P7 明日正式首发：此芯 P1 SoC + 后摩 M50 dNPU'],
-    ['12-15 11:52','台积电放豪言：目标 2029 年实现最高 830 倍 AI 内存带宽跃升，采用 3D 堆叠 SRAM'],
-    ['12-15 11:40','Perplexity 企业估值达 350 亿美元，2026 年营收大增 4.5 倍'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:347381, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:337958, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:323008, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:347399, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:337967, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:323013, u:'https://github.com/affaan-m/ECC', new:false},
     {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241269, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:208162, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:161045, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:208171, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:161056, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159304, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148114, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:129377, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:126802, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148115, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:129380, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:126806, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
