@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T21:02:08",
+  "updated": "2026-12-15T21:31:34",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-15T21:13",
+      "t": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+      "s": "AI 可以越来越复杂，但使用 AI 应该越来越简单。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精…（来源：爱范儿）",
+      "u": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-15T21:11",
+      "t": "豆包 App 图标更新：头像 3D 质感增强，网友戏称“豆姐已整容”",
+      "s": "字节跳动于 12 月 14 日发布了豆包 iOS 端的 16.2.0 版本更新，应用封面 Logo 同步更换为新版头像…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/042/460.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-15T20:41",
@@ -86,13 +100,6 @@
       "u": "https://www.ithome.com/1/042/375.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-15T18:10",
-      "t": "商汤发布 SenseNova 6.9 Flash：主打三维空间构建与代码生成视频，目标 2027 年国产芯片承载八成推理",
-      "s": "商汤科技昨日发布了商汤日日新 SenseNova 6.9 Flash。官方将其定位为以理解与生成统一架构重塑三维与动态视…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/042/374.htm"
-    },
-    {
       "c": "INDUSTRY",
       "d": "2026-12-15T18:06",
       "t": "最热门的AI超创赛道，劝你先别碰",
@@ -133,16 +140,17 @@
       "t": "密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
       "s": "当AI学会伪装，安全防线该建在哪里?（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8241411.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-15T17:46",
-      "t": "GPT6.3之后，机器人大脑公司还值那么多钱吗？",
-      "s": "1. GPT-6.3开始操控真实机器人，机器人大脑公司的平台溢价正在松动。未来真正值钱的，将是数据、场景、工程能力和复制…（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8241462.html"
     }
   ],
   "timeline": [
+    [
+      "12-15 21:13",
+      "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了"
+    ],
+    [
+      "12-15 21:11",
+      "豆包 App 图标更新：头像 3D 质感增强，网友戏称“豆姐已整容”"
+    ],
     [
       "12-15 20:41",
       "国家超算互联网发布国内首个面向第五代科研范式的人机共研平台 SCNet 科学智能体"
@@ -158,14 +166,6 @@
     [
       "12-15 18:54",
       "郭明錤预测 OpenAI 首款消费级 AI 硬件 2027 年 Q2 量产，全年出货 600~700 万台"
-    ],
-    [
-      "12-15 18:54",
-      "Gartner 预测：2027 年全球智能机器人收入将达 540 亿美元"
-    ],
-    [
-      "12-15 18:53",
-      "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 347748,
+      "s": 347780,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 338173,
+      "s": 338188,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 323175,
+      "s": 323192,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 208280,
+      "s": 208290,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 161195,
+      "s": 161200,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159330,
+      "s": 159333,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148149,
+      "s": 148151,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 129497,
+      "s": 129507,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126846,
+      "s": 126855,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
