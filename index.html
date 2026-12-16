@@ -459,17 +459,18 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-16T21:25', t:'山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30 人', s:'山东大学齐鲁交通学院今日宣布，山东大学工程机器人系 12 月 6 日在济南正式揭牌成立。这是全国首个以“工程机器人”命名…（来源：IT之家）', u:'https://www.ithome.com/1/043/145.htm'},
+    {c:'MODEL', d:'2026-12-16T21:24', t:'消息称三星暂缓推出 Galaxy AI Premium 订阅服务，原计划收费 4.99 美元 / 月', s:'据消息人士 Cipher Project 昨日透露，三星已在最新的 One UI 9.5 系统中删除了 Galaxy A…（来源：IT之家）', u:'https://www.ithome.com/1/043/144.htm'},
+    {c:'MODEL', d:'2026-12-16T21:17', t:'光听也能识字：李楠曝 GPT-6.3 Astra 可通过键盘打字音来猜测输入内容，直呼“太可怕了”', s:'OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力，比如快速搭建 3D 游戏…（来源：IT之家）', u:'https://www.ithome.com/1/043/143.htm'},
     {c:'HOT', d:'2026-12-16T20:49', t:'六联智能介绍 Halo Edge 10L 混合 AI 工作站：PRO 495 搭配 R9700', s:'六联智能 (SIXUNITED) 今日介绍了其高性能混合 AI 工作站方案 Halo Edge 10L。该系统采用异构设…（来源：IT之家）', u:'https://www.ithome.com/1/043/138.htm'},
     {c:'MODEL', d:'2026-12-16T20:45', t:'Voyage AI 推出语言无损压缩模型 ilogs，速度较最好方案提升 26 倍', s:'人工智能公司 Voyage AI 于 12 月 15 日在官方博客发文，发布了一套名为 ilogs 的无损文本压缩方案…（来源：IT之家）', u:'https://www.ithome.com/1/043/137.htm'},
     {c:'MODEL', d:'2026-12-16T20:27', t:'JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划', s:'JetBrains 于当地时间 12 月 15 日发布博客，宣布将重新定义传统集成开发环境（IDE），逐步转向以 AI …（来源：IT之家）', u:'https://www.ithome.com/1/043/131.htm'},
     {c:'MODEL', d:'2026-12-16T20:25', t:'四个月干到行业第一，豆包工作没有什么魔法', s:'没有什么一夜改写行业的奇迹，不过是别人还在PPT里画Agent的终局，豆包工作先弯下腰，替打工人和老板把眼前最烦人的活干…（来源：钛媒体）', u:'https://www.tmtpost.com/8243539.html'},
     {c:'MODEL', d:'2026-12-16T20:22', t:'单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案', s:'华为昇腾官方今日宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案。该方案在一台搭载 …（来源：IT之家）', u:'https://www.ithome.com/1/043/130.htm'},
     {c:'MODEL', d:'2026-12-16T20:10', t:'美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发', s:'据 Axios 今日报道，美国四名州检察长联合提起联邦诉讼，指控多家 AI 企业明知其正在开发的产品存在安全隐患，仍持续…（来源：IT之家）', u:'https://www.ithome.com/1/043/119.htm'},
-    {c:'HOT', d:'2026-12-16T19:37', t:'英特尔酷睿 Ultra 9 4970K BFC 搭载 Xe3 核显，频率相比 Arrow Lake 提升 55%', s:'英特尔下一代桌面处理器 Nova Lake-S 的集成显卡性能首次出现在 Geekbench 6 的 AI 基准测试数据…（来源：IT之家）', u:'https://www.ithome.com/1/043/086.htm'},
+    {c:'MODEL', d:'2026-12-16T19:39', t:'碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？', s:'原生多模态的强大，从 “看到什么”，进化到 “还原发生了什么”。 作者丨高允毅 编辑丨岑 峰 这两天，GPT-6.3 A…（来源：雷锋网）', u:'https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html'},
     {c:'MODEL', d:'2026-12-16T19:02', t:'大模型ARR破500亿，字节AI摊牌了', s:'字节跳动大模型业务的总体ARR突破500亿元人民币，豆包工作日活用户突破1200万，与飞书合计的企业客户ARR超过65亿…（来源：钛媒体）', u:'https://www.tmtpost.com/8243543.html'},
-    {c:'HOT', d:'2026-12-16T19:00', t:'GEEKOM 预览首款已知 AMD "Medusa Point" 迷你主机，采用 LPCAMM2 内存模组', s:'迷你主机制造商 GEEKOM（积核）预览了首款已知的搭载 AMD 下一代移动端处理器锐龙 (AI) 500 "Medus…（来源：IT之家）', u:'https://www.ithome.com/1/043/079.htm'},
     {c:'MODEL', d:'2026-12-16T18:58', t:'AI正在重塑软件行业，深圳这场论坛讨论了什么？', s:'12月15日，深圳福田香格里拉大酒店，“人工智能+软件”融合创新论坛召开。近年来，Agent逐渐成为AI产业的重要发展方…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html'},
-    {c:'MODEL', d:'2026-12-16T18:58', t:'全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50', s:'云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。据介绍，山猫 P50 全地形负载可达 70kg…（来源：IT之家）', u:'https://www.ithome.com/1/043/078.htm'},
     {c:'MODEL', d:'2026-12-16T17:56', t:'递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险', s:'Anthropic最新研究发现，在文本安全测试中表现近乎完美的大模型，接管模拟机器人后，却频频出现危险决策和隐瞒错误的行…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html'},
     {c:'MODEL', d:'2026-12-16T17:55', t:'梁文锋憋了两个月，用1214重新划定DeepSeek关键点', s:'DeepSeek V5可能马上就来了。（来源：钛媒体）', u:'https://www.tmtpost.com/8241887.html'},
     {c:'HOT', d:'2026-12-16T17:54', t:'交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？', s:'开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】 作者丨冯典俊 编辑丨岑 峰 一年前，挪威人形机器…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-16T17:52', t:'具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能', s:'周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】 作者丨冯典俊 编辑丨岑 峰 01上周最…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html'},
     {c:'MODEL', d:'2026-12-16T17:49', t:'「彻底解决JEPA」刷屏 24 小时后：流量引爆还是中国 AI 的 GPT 时刻？', s:'LeCun力推的下一代AI架构，迎来了新的突破？ 作者丨冯典俊 编辑丨岑 峰 一位来自浙江大学的博士生，在海外AI圈引发…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html'},
     {c:'HOT', d:'2026-12-16T17:48', t:'24小时抢建东南亚智算中心的人，开始盘算如何停工止损', s:'“时间就是金钱，效率就是生命。”四十多年前的时代标语，曾经是东南亚智算中心建设潮中不少中国人的写照——为了尽早交付算力…（来源：雷锋网）', u:'https://www.leiphone.com/category/chips/KsCaJ628OW9SqV26.html'},
-    {c:'FUNDING', d:'2026-12-16T17:47', t:'量化投资之王创立的基金会，给 AI 出了一道「宇宙级」难题！AI 能当科学家吗 ？', s:'比起解答一道物理题，从未知现象中发现物理定律，对大模型而言是一个更大的挑战。 作者丨冯典俊 编辑丨岑 峰 如果给AI一个…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/XcwVD4Vee2P2OPYh.html'},
   ];
   const TIMELINE = [
+    ['12-16 21:25','山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30 人'],
+    ['12-16 21:24','消息称三星暂缓推出 Galaxy AI Premium 订阅服务，原计划收费 4.99 美元 / 月'],
+    ['12-16 21:17','光听也能识字：李楠曝 GPT-6.3 Astra 可通过键盘打字音来猜测输入内容，直呼“太可怕了”'],
     ['12-16 20:49','六联智能介绍 Halo Edge 10L 混合 AI 工作站：PRO 495 搭配 R9700'],
     ['12-16 20:45','Voyage AI 推出语言无损压缩模型 ilogs，速度较最好方案提升 26 倍'],
     ['12-16 20:27','JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划'],
-    ['12-16 20:25','四个月干到行业第一，豆包工作没有什么魔法'],
-    ['12-16 20:22','单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案'],
-    ['12-16 20:10','美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:349082, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:338969, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:323757, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241496, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:208603, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:161601, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159457, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148242, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:129855, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127010, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:349121, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:338985, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:323759, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241500, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:208614, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:161612, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159459, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148247, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:129862, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127018, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
