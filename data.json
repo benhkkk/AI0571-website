@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:01:59",
+  "updated": "2026-12-16T15:31:22",
   "news": [
     {
       "c": "HOT",
@@ -7,6 +7,13 @@
       "t": "英国首相伯纳姆警告：AI 网络攻击恐将导致银行瘫痪",
       "s": "据彭博社报道，英国首相安迪 · 伯纳姆警告，银行可能遭到利用 AI 发起的网络攻击，届时民众或将无法从银行账户中取出自己…（来源：IT之家）",
       "u": "https://www.ithome.com/1/042/766.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-16T14:51",
+      "t": "估值暴涨7900%，23岁亿万富豪摊上事了",
+      "s": "一个“批量制造”年轻亿万富豪的AI赛道。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8242776.html"
     },
     {
       "c": "MODEL",
@@ -133,19 +140,16 @@
       "t": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
       "s": "大厂抢订的数百万张合规卡，暂停出货据业内人士透露，国内互联网大厂原计划采购英伟达某款合规卡，数量在300万至800万张之…（来源：雷锋网）",
       "u": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-16T11:41",
-      "t": "Workbuddy、千问办公爆火后争议不止，AI办公是大厂模型瓶颈期的中间态产品吗？",
-      "s": "AI办公更像是一次“庞巴维克式迂回”。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8242134.html"
     }
   ],
   "timeline": [
     [
       "12-16 14:56",
       "英国首相伯纳姆警告：AI 网络攻击恐将导致银行瘫痪"
+    ],
+    [
+      "12-16 14:51",
+      "估值暴涨7900%，23岁亿万富豪摊上事了"
     ],
     [
       "12-16 14:45",
@@ -162,10 +166,6 @@
     [
       "12-16 14:43",
       "米哈游联创蔡浩宇主导 AI 游戏《星之低语》官宣 12 月 24 日停服，上线约 16 个月"
-    ],
-    [
-      "12-16 14:33",
-      "Anthropic 创始人深度访谈：AI 命运看人类选择"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 348654,
+      "s": 348697,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 338743,
+      "s": 338766,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 323633,
+      "s": 323650,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241452,
+      "s": 241456,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 208517,
+      "s": 208530,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 161484,
+      "s": 161491,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159426,
+      "s": 159431,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148216,
+      "s": 148220,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 129760,
+      "s": 129764,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126953,
+      "s": 126958,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
