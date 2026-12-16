@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T21:02:01",
+  "updated": "2026-12-16T21:31:29",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-16T20:49",
+      "t": "六联智能介绍 Halo Edge 10L 混合 AI 工作站：PRO 495 搭配 R9700",
+      "s": "六联智能 (SIXUNITED) 今日介绍了其高性能混合 AI 工作站方案 Halo Edge 10L。该系统采用异构设…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/043/138.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-16T20:45",
+      "t": "Voyage AI 推出语言无损压缩模型 ilogs，速度较最好方案提升 26 倍",
+      "s": "人工智能公司 Voyage AI 于 12 月 15 日在官方博客发文，发布了一套名为 ilogs 的无损文本压缩方案…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/043/137.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-16T20:27",
@@ -63,20 +77,6 @@
       "t": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
       "s": "云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。据介绍，山猫 P50 全地形负载可达 70kg…（来源：IT之家）",
       "u": "https://www.ithome.com/1/043/078.htm"
-    },
-    {
-      "c": "FUNDING",
-      "d": "2026-12-16T18:38",
-      "t": "寒武纪回应“网传大客户取消订单、芯片产能被减少”：目前公司经营、研发工作有序推进",
-      "s": "有投资者今日在互动平台向寒武纪提问，今日有各种小作文写公司，例如“专家调研称寒武纪等国产芯片多次测试预训练全部失败”“公…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/043/068.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-16T18:17",
-      "t": "脉脉：74.1% 职场人曾自费使用 AI，AI 科学家平均月薪 13.5 万元居首",
-      "s": "脉脉 12 月 11 日发布的《2026 年度新经济人才趋势报告》显示，2026 年前十个月新经济行业新发岗位量同比增长…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/043/035.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-16 20:49",
+      "六联智能介绍 Halo Edge 10L 混合 AI 工作站：PRO 495 搭配 R9700"
+    ],
+    [
+      "12-16 20:45",
+      "Voyage AI 推出语言无损压缩模型 ilogs，速度较最好方案提升 26 倍"
+    ],
+    [
       "12-16 20:27",
       "JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划"
     ],
@@ -158,14 +166,6 @@
     [
       "12-16 20:10",
       "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发"
-    ],
-    [
-      "12-16 19:37",
-      "英特尔酷睿 Ultra 9 4970K BFC 搭载 Xe3 核显，频率相比 Arrow Lake 提升 55%"
-    ],
-    [
-      "12-16 19:02",
-      "大模型ARR破500亿，字节AI摊牌了"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 349039,
+      "s": 349082,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 338956,
+      "s": 338969,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 323750,
+      "s": 323757,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241495,
+      "s": 241496,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 208597,
+      "s": 208603,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 161589,
+      "s": 161601,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159451,
+      "s": 159457,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148238,
+      "s": 148242,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 129844,
+      "s": 129855,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127005,
+      "s": 127010,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }

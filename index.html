@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-16T20:49', t:'六联智能介绍 Halo Edge 10L 混合 AI 工作站：PRO 495 搭配 R9700', s:'六联智能 (SIXUNITED) 今日介绍了其高性能混合 AI 工作站方案 Halo Edge 10L。该系统采用异构设…（来源：IT之家）', u:'https://www.ithome.com/1/043/138.htm'},
+    {c:'MODEL', d:'2026-12-16T20:45', t:'Voyage AI 推出语言无损压缩模型 ilogs，速度较最好方案提升 26 倍', s:'人工智能公司 Voyage AI 于 12 月 15 日在官方博客发文，发布了一套名为 ilogs 的无损文本压缩方案…（来源：IT之家）', u:'https://www.ithome.com/1/043/137.htm'},
     {c:'MODEL', d:'2026-12-16T20:27', t:'JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划', s:'JetBrains 于当地时间 12 月 15 日发布博客，宣布将重新定义传统集成开发环境（IDE），逐步转向以 AI …（来源：IT之家）', u:'https://www.ithome.com/1/043/131.htm'},
     {c:'MODEL', d:'2026-12-16T20:25', t:'四个月干到行业第一，豆包工作没有什么魔法', s:'没有什么一夜改写行业的奇迹，不过是别人还在PPT里画Agent的终局，豆包工作先弯下腰，替打工人和老板把眼前最烦人的活干…（来源：钛媒体）', u:'https://www.tmtpost.com/8243539.html'},
     {c:'MODEL', d:'2026-12-16T20:22', t:'单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案', s:'华为昇腾官方今日宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案。该方案在一台搭载 …（来源：IT之家）', u:'https://www.ithome.com/1/043/130.htm'},
@@ -468,8 +470,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-16T19:00', t:'GEEKOM 预览首款已知 AMD "Medusa Point" 迷你主机，采用 LPCAMM2 内存模组', s:'迷你主机制造商 GEEKOM（积核）预览了首款已知的搭载 AMD 下一代移动端处理器锐龙 (AI) 500 "Medus…（来源：IT之家）', u:'https://www.ithome.com/1/043/079.htm'},
     {c:'MODEL', d:'2026-12-16T18:58', t:'AI正在重塑软件行业，深圳这场论坛讨论了什么？', s:'12月15日，深圳福田香格里拉大酒店，“人工智能+软件”融合创新论坛召开。近年来，Agent逐渐成为AI产业的重要发展方…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html'},
     {c:'MODEL', d:'2026-12-16T18:58', t:'全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50', s:'云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。据介绍，山猫 P50 全地形负载可达 70kg…（来源：IT之家）', u:'https://www.ithome.com/1/043/078.htm'},
-    {c:'FUNDING', d:'2026-12-16T18:38', t:'寒武纪回应“网传大客户取消订单、芯片产能被减少”：目前公司经营、研发工作有序推进', s:'有投资者今日在互动平台向寒武纪提问，今日有各种小作文写公司，例如“专家调研称寒武纪等国产芯片多次测试预训练全部失败”“公…（来源：IT之家）', u:'https://www.ithome.com/1/043/068.htm'},
-    {c:'MODEL', d:'2026-12-16T18:17', t:'脉脉：74.1% 职场人曾自费使用 AI，AI 科学家平均月薪 13.5 万元居首', s:'脉脉 12 月 11 日发布的《2026 年度新经济人才趋势报告》显示，2026 年前十个月新经济行业新发岗位量同比增长…（来源：IT之家）', u:'https://www.ithome.com/1/043/035.htm'},
     {c:'MODEL', d:'2026-12-16T17:56', t:'递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险', s:'Anthropic最新研究发现，在文本安全测试中表现近乎完美的大模型，接管模拟机器人后，却频频出现危险决策和隐瞒错误的行…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html'},
     {c:'MODEL', d:'2026-12-16T17:55', t:'梁文锋憋了两个月，用1214重新划定DeepSeek关键点', s:'DeepSeek V5可能马上就来了。（来源：钛媒体）', u:'https://www.tmtpost.com/8241887.html'},
     {c:'HOT', d:'2026-12-16T17:54', t:'交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？', s:'开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】 作者丨冯典俊 编辑丨岑 峰 一年前，挪威人形机器…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'FUNDING', d:'2026-12-16T17:47', t:'量化投资之王创立的基金会，给 AI 出了一道「宇宙级」难题！AI 能当科学家吗 ？', s:'比起解答一道物理题，从未知现象中发现物理定律，对大模型而言是一个更大的挑战。 作者丨冯典俊 编辑丨岑 峰 如果给AI一个…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/XcwVD4Vee2P2OPYh.html'},
   ];
   const TIMELINE = [
+    ['12-16 20:49','六联智能介绍 Halo Edge 10L 混合 AI 工作站：PRO 495 搭配 R9700'],
+    ['12-16 20:45','Voyage AI 推出语言无损压缩模型 ilogs，速度较最好方案提升 26 倍'],
     ['12-16 20:27','JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划'],
     ['12-16 20:25','四个月干到行业第一，豆包工作没有什么魔法'],
     ['12-16 20:22','单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案'],
     ['12-16 20:10','美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发'],
-    ['12-16 19:37','英特尔酷睿 Ultra 9 4970K BFC 搭载 Xe3 核显，频率相比 Arrow Lake 提升 55%'],
-    ['12-16 19:02','大模型ARR破500亿，字节AI摊牌了'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:349039, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:338956, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:323750, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241495, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:208597, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:161589, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159451, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148238, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:129844, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127005, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:349082, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:338969, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:323757, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241496, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:208603, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:161601, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159457, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148242, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:129855, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127010, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
