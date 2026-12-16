@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:31:24",
+  "updated": "2026-12-16T12:50:17",
   "news": [
     {
       "c": "MODEL",
@@ -14,6 +14,13 @@
       "t": "7款AI管家，谁能推倒互联网的围墙？",
       "s": "34亿美元涌入，AI管家却买不好一个沙发罩。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8242722.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-16T11:59",
+      "t": "MyPanel集成面板，Windows最新AI面板更新至2.0.0",
+      "s": "MyPanel 是一款运行在 Windows 上的本地开发环境管理面板，集成网站管理、运行环境配置、服务启停等功能，支持…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504320"
     },
     {
       "c": "MODEL",
@@ -65,18 +72,18 @@
       "u": "https://www.tmtpost.com/8240751.html"
     },
     {
-      "c": "MEDPHARMA",
-      "d": "2026-12-16T10:59",
-      "t": "2000亿AI制药实验室红利，注定只属于少数玩家",
-      "s": "2000亿AI制药实验室红利，注定只属于少数玩家（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7719731047247643151/"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-16T10:54",
       "t": "百度文心智能体平台宣布 12 月 31 日停运，插件、工作流等将无法使用",
       "s": "百度文心智能体平台日前发布停服公告：平台将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件…（来源：IT之家）",
       "u": "https://www.ithome.com/1/042/616.htm"
+    },
+    {
+      "c": "MEDPHARMA",
+      "d": "2026-12-16T10:52",
+      "t": "2000亿AI制药实验室红利，注定只属于少数玩家",
+      "s": "拥挤的是“房间”，稀缺的是“自主”。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8242143.html"
     },
     {
       "c": "HOT",
@@ -129,17 +136,10 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-16T08:18",
-      "t": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
-      "s": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常 · 国行 Switch 将于 12 月 31 日…（来源：爱范儿）",
-      "u": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-15T21:13",
-      "t": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
-      "s": "AI 可以越来越复杂，但使用 AI 应该越来越简单。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精…（来源：爱范儿）",
-      "u": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign"
+      "d": "2026-12-15T20:56",
+      "t": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
+      "s": "近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html"
     }
   ],
   "timeline": [
@@ -152,6 +152,10 @@
       "7款AI管家，谁能推倒互联网的围墙？"
     ],
     [
+      "12-16 11:59",
+      "MyPanel集成面板，Windows最新AI面板更新至2.0.0"
+    ],
+    [
       "12-16 11:41",
       "Workbuddy、千问办公爆火后争议不止，AI办公是大厂模型瓶颈期的中间态产品吗？"
     ],
@@ -162,10 +166,6 @@
     [
       "12-16 11:32",
       "广州AI医疗|医疗器械企业招聘找慧猎猎头公司"
-    ],
-    [
-      "12-16 11:31",
-      "AI时代，“手搓”变得尤为珍贵"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 348505,
+      "s": 348521,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 338650,
+      "s": 338661,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 323575,
+      "s": 323579,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 161447,
+      "s": 161448,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148200,
+      "s": 148202,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 126938,
+      "s": 126939,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
