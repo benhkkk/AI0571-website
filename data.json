@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T19:02:16",
+  "updated": "2026-12-17T19:31:40",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-17T19:17",
+      "t": "阿里 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标",
+      "s": "据央广网今天报道，阿里巴巴宣布，在新模型 HappyWan 的推动下，阿里巴巴 MaaS ARR（AI 模型与应用服务年…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/043/708.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-17T19:01",
+      "t": "威刚 CES 2027 将展示 KV Cache 卸载方案：让 GPU 显存、DRAM 与 SSD 协同调度，AI 部署成本砍半",
+      "s": "威刚科技宣布将参加 CES 2027 国际消费电子展，并公布多项 AI 及存储领域的展示计划。首先，威刚旗下 TRUST…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/043/676.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-17T18:29",
@@ -63,20 +77,6 @@
       "t": "三星 Galaxy S26 系列国行版推送 One UI 9.0 大版本：盖乐世 AI、三星健康、Bixby 等多项功能升级",
       "s": "据IT之家网友反馈，三星 Galaxy S26 系列国行版今日正式推送 One UI 9.0 大版本。IT 之家附升级内…（来源：IT之家）",
       "u": "https://www.ithome.com/1/043/573.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-17T17:08",
-      "t": "荣耀公布 12 月 PC 体验升级内容：YOYO Claw 新增智慧文管 Bot，支持个性化屏保、桌面图标 DIY",
-      "s": "荣耀产品维护与升级 @荣耀小芳哥 今日 12 月 PC 体验升级内容，涉及 YOYO Claw、Magic 视界等，自 …（来源：IT之家）",
-      "u": "https://www.ithome.com/1/043/569.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-17T17:06",
-      "t": "七彩虹推出法务版 COLORFIRE 灵创 K16 移动工作站，预装案件自动化管理智能体",
-      "s": "七彩虹 (Colorful) 旗下 COLORFIRE 今日宣布为基于 AMD 锐龙 AI Max+ 395 处理器的灵…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/043/568.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-17 19:17",
+      "阿里 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标"
+    ],
+    [
+      "12-17 19:01",
+      "威刚 CES 2027 将展示 KV Cache 卸载方案：让 GPU 显存、DRAM 与 SSD 协同调度，AI 部署成本砍半"
+    ],
+    [
       "12-17 18:29",
       "当一首 AI 神曲有了「真人版」…"
     ],
@@ -158,14 +166,6 @@
     [
       "12-17 17:52",
       "韩国开发本土 L4 技术，明年将在 5 至 6 座城市投入 3000 辆汽车开展自动驾驶测试"
-    ],
-    [
-      "12-17 17:43",
-      "荣耀 Magic 8 Pro Air 手机 5599 → 3048 元：京东超级 18 今晚 20:00 点开启"
-    ],
-    [
-      "12-17 17:42",
-      "独家｜顺丰在具身智能圈当“捕手” 正让墨奇的机器人在华南仓测试"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 350213,
+      "s": 350241,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 339430,
+      "s": 339443,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324114,
+      "s": 324120,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241646,
+      "s": 241648,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 208893,
+      "s": 208903,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 161931,
+      "s": 161942,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159500,
+      "s": 159501,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148323,
+      "s": 148326,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130161,
+      "s": 130170,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
