@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T11:02:04",
+  "updated": "2026-12-17T11:31:44",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-17T11:06",
+      "t": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型",
+      "s": "腾讯混元今天（17 日）上午宣布推出支持 Agentic 创作的专业图像生成模型 ——Hy Image 3.5（混元图像…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/043/296.htm"
+    },
+    {
+      "c": "FUNDING",
+      "d": "2026-12-17T11:02",
+      "t": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
+      "s": "据投资界今日报道，理格万物（北京）科技有限公司发生工商变更，新增 Monolith 砺思资本、DeepSeek、红杉中国…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/043/295.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-17T11:00",
@@ -86,13 +100,6 @@
       "u": "https://www.ithome.com/1/043/230.htm"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-17T09:53",
-      "t": "员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量",
-      "s": "根据 The Information 报道，Meta 发出的一份内部备忘录显示，为控制内部开支，公司计划从明年 1 月起…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/043/228.htm"
-    },
-    {
       "c": "MEDPHARMA",
       "d": "2026-12-17T09:49",
       "t": "AI席卷制药业，德睿智药的四年半与下一款药",
@@ -105,13 +112,6 @@
       "t": "临床成功率将成为AI制药赛道估值重估的核心变量，淳中科技涨停",
       "s": "临床成功率将成为AI制药赛道估值重估的核心变量，淳中科技涨停（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7720083984402694656/"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-17T09:28",
-      "t": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
-      "s": "Skydive：计算机操控被我解决了！一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/043/225.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-17 11:06",
+      "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型"
+    ],
+    [
+      "12-17 11:02",
+      "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后"
+    ],
+    [
       "12-17 11:00",
       "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」"
     ],
@@ -158,14 +166,6 @@
     [
       "12-17 10:48",
       "消息称 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认"
-    ],
-    [
-      "12-17 10:44",
-      "谷歌为 Gemini Notebook 推出沉浸式音频概览功能：可添加音乐音效，还能自定义讲述者"
-    ],
-    [
-      "12-17 10:37",
-      "设计分子之后 AI制药拼什么"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 349748,
+      "s": 349790,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 339243,
+      "s": 339257,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 323986,
+      "s": 323992,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241599,
+      "s": 241603,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 208766,
+      "s": 208776,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 161821,
+      "s": 161828,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159470,
+      "s": 159473,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148286,
+      "s": 148289,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130033,
+      "s": 130040,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127102,
+      "s": 127109,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }

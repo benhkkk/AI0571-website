@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-17T11:06', t:'腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型', s:'腾讯混元今天（17 日）上午宣布推出支持 Agentic 创作的专业图像生成模型 ——Hy Image 3.5（混元图像…（来源：IT之家）', u:'https://www.ithome.com/1/043/296.htm'},
+    {c:'FUNDING', d:'2026-12-17T11:02', t:'具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后', s:'据投资界今日报道，理格万物（北京）科技有限公司发生工商变更，新增 Monolith 砺思资本、DeepSeek、红杉中国…（来源：IT之家）', u:'https://www.ithome.com/1/043/295.htm'},
     {c:'HOT', d:'2026-12-17T11:00', t:'机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」', s:'拆掉「数据围墙」，具身智能才算走出手工作坊#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一…（来源：爱范儿）', u:'https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'HOT', d:'2026-12-17T10:59', t:'95 后男子搭建“AI 一键脱衣”网站非法获利被判刑', s:'一份 12 月 9 日披露的刑事判决书，把一个已经运转近两年的黑色产业链摆了出来。湖北省武汉市青山区人民法院判决书显示…（来源：OSCHINA）', u:'https://www.oschina.net/news/504360'},
     {c:'HOT', d:'2026-12-17T10:58', t:'圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同', s:'全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 16 日）在 X 平台转发推文，赞同 Anthropic …（来源：IT之家）', u:'https://www.ithome.com/1/043/294.htm'},
@@ -471,34 +473,32 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'INDUSTRY', d:'2026-12-17T10:16', t:'三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE', s:'当世界走向物理AI，评判标准也开始转向场景实证。（来源：钛媒体）', u:'https://www.tmtpost.com/8235977.html'},
     {c:'MODEL', d:'2026-12-17T10:12', t:'百度将于年底关停文心智能体平台，并入“百度一镜”', s:'原平台将于2026年12月31日0时起停止提供相关服务和功能。（来源：钛媒体）', u:'https://www.tmtpost.com/8243750.html'},
     {c:'MODEL', d:'2026-12-17T09:54', t:'键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低', s:'科技媒体 TechCrunch 昨日（12 月 16 日）发布博文，指出 OpenAI 发布全新电脑交互功能 Skydi…（来源：IT之家）', u:'https://www.ithome.com/1/043/230.htm'},
-    {c:'HOT', d:'2026-12-17T09:53', t:'员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量', s:'根据 The Information 报道，Meta 发出的一份内部备忘录显示，为控制内部开支，公司计划从明年 1 月起…（来源：IT之家）', u:'https://www.ithome.com/1/043/228.htm'},
     {c:'MEDPHARMA', d:'2026-12-17T09:49', t:'AI席卷制药业，德睿智药的四年半与下一款药', s:'AI席卷制药业，德睿智药的四年半与下一款药（来源：头条医药AI）', u:'https://www.toutiao.com/article/7720084100749312521/'},
     {c:'MEDPHARMA', d:'2026-12-17T09:48', t:'临床成功率将成为AI制药赛道估值重估的核心变量，淳中科技涨停', s:'临床成功率将成为AI制药赛道估值重估的核心变量，淳中科技涨停（来源：头条医药AI）', u:'https://www.toutiao.com/article/7720083984402694656/'},
-    {c:'MODEL', d:'2026-12-17T09:28', t:'OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”', s:'Skydive：计算机操控被我解决了！一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢…（来源：IT之家）', u:'https://www.ithome.com/1/043/225.htm'},
     {c:'MODEL', d:'2026-12-17T08:12', t:'Edge AI Daily 早报（12月17日）', s:'谷歌发布Gemini Titanium网络安全模型，收紧Workspace代理接入并允许K-12关闭AI；四州检察长起诉…（来源：钛媒体）', u:'https://www.tmtpost.com/8243938.html'},
     {c:'HOT', d:'2026-12-17T08:00', t:'早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键', s:'· 新国标充电宝卖到四五百元、民航局回应将预留过渡期 · 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全…（来源：爱范儿）', u:'https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-17T07:20', t:'【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进', s:'百度回应文心智能体平台将停运；爱奇艺拟实施1拆20 ADS反向拆分；中兴通讯拟向长鑫香港发行1.48亿股新H股用于算力研…（来源：钛媒体）', u:'https://www.tmtpost.com/8243787.html'},
     {c:'MODEL', d:'2026-12-17T06:55', t:'刚刚，Gemini 又发新模型，但这次不敢给你用', s:'当「强到不能公开」成为 AI 厂商的新营销话术#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容…（来源：爱范儿）', u:'https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign'},
   ];
   const TIMELINE = [
+    ['12-17 11:06','腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型'],
+    ['12-17 11:02','具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后'],
     ['12-17 11:00','机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」'],
     ['12-17 10:59','95 后男子搭建“AI 一键脱衣”网站非法获利被判刑'],
     ['12-17 10:58','圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同'],
     ['12-17 10:48','消息称 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认'],
-    ['12-17 10:44','谷歌为 Gemini Notebook 推出沉浸式音频概览功能：可添加音乐音效，还能自定义讲述者'],
-    ['12-17 10:37','设计分子之后 AI制药拼什么'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:349748, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:339243, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:323986, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241599, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:208766, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:161821, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159470, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148286, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:130033, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127102, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:349790, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:339257, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:323992, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241603, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:208776, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:161828, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159473, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148289, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:130040, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127109, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
