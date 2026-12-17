@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-18T05:31:19",
+  "updated": "2026-12-18T06:01:46",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-18T06:01",
+      "t": "如果AI能看懂你的身体，会发生什么？",
+      "s": "如果AI能看懂你的身体，会发生什么？（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/87EDYCPksxaUfpnm.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-17T23:57",
@@ -121,28 +128,25 @@
       "u": "https://www.qbitai.com/2026/12/517805.html"
     },
     {
+      "c": "INDUSTRY",
+      "d": "2026-12-17T18:30",
+      "t": "矽佳科技两个月冲北交所：利润增6.7倍，六成负债率的扩产还没停",
+      "s": "这轮增长主要来自算力芯片。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8244882.html"
+    },
+    {
       "c": "HOT",
       "d": "2026-12-17T18:29",
       "t": "当一首 AI 神曲有了「真人版」…",
       "s": "AI 音乐在重新发明「歌手」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）",
       "u": "https://www.ifanr.com/1702267?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "c": "INDUSTRY",
-      "d": "2026-12-17T18:00",
-      "t": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "s": "威云创达以空间智能与异构算力底座支撑物理AI落地（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/517786.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-17T17:49",
-      "t": "AIROB消费级四足机器人Brio首次公开亮相",
-      "s": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/517780.html"
     }
   ],
   "timeline": [
+    [
+      "12-18 06:01",
+      "如果AI能看懂你的身体，会发生什么？"
+    ],
     [
       "12-17 23:57",
       "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明"
@@ -162,10 +166,6 @@
     [
       "12-17 23:08",
       "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月"
-    ],
-    [
-      "12-17 22:50",
-      "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 350743,
+      "s": 350759,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 339733,
+      "s": 339742,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324323,
+      "s": 324334,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241735,
+      "s": 241736,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209047,
+      "s": 209052,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162116,
+      "s": 162131,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159522,
+      "s": 159523,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148357,
+      "s": 148358,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130331,
+      "s": 130338,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127277,
+      "s": 127279,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
