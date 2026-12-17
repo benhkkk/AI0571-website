@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-17T12:01:40",
+  "updated": "2026-12-17T12:31:57",
   "news": [
     {
+      "c": "MODEL",
+      "d": "2026-12-17T12:21",
+      "t": "三星公布 AI 与通用内存路线图：2030 年前过渡到 DDR6/LPDDR7，警告 KV Cache 或耗尽全球 DRAM 和 NAND 供应",
+      "s": "三星公布了其在 AI 与通用内存领域的规划，确认将在 2030 年前推出 DDR6 与 LPDDR7，并介绍了 HBM5…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/043/332.htm"
+    },
+    {
       "c": "HOT",
-      "d": "2026-12-17T12:01",
-      "t": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？",
-      "s": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html"
+      "d": "2026-12-17T12:12",
+      "t": "我们教会了AI说话，但AI正在抛弃人类语言",
+      "s": "未来，人类与机器之间，或许又将形成一道新的语言壁垒。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8244291.html"
     },
     {
       "c": "MODEL",
@@ -19,7 +26,7 @@
       "c": "HOT",
       "d": "2026-12-17T11:52",
       "t": "从赛马到攥拳：大厂AI组织一年大换位",
-      "s": "权限的重新划分，责任主体集中。（来源：钛媒体）",
+      "s": "权限重新划分，责任主体更集中。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8239706.html"
     },
     {
@@ -56,6 +63,13 @@
       "t": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
       "s": "据央视新闻今日报道，市场监管总局批准发布《机器人产品标识码》国家标准，于 2027 年 2 月 1 日起实施。随着产业快…（来源：IT之家）",
       "u": "https://www.ithome.com/1/043/322.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-17T11:24",
+      "t": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "s": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/517675.html"
     },
     {
       "c": "MODEL",
@@ -107,13 +121,6 @@
       "u": "https://www.ithome.com/1/043/294.htm"
     },
     {
-      "c": "INDUSTRY",
-      "d": "2026-12-17T10:48",
-      "t": "消息称 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认",
-      "s": "据路透社当地时间 12 月 16 日报道，两名知情人士透露，埃隆 · 马斯克旗下的 SpaceX 正在与博通（Broad…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/043/290.htm"
-    },
-    {
       "c": "MEDPHARMA",
       "d": "2026-12-17T10:37",
       "t": "设计分子之后 AI制药拼什么",
@@ -133,19 +140,16 @@
       "t": "三大技术判断理解AI的能力、成本与安全 | 2026 T-EDGE",
       "s": "当世界走向物理AI，评判标准也开始转向场景实证。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8235977.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-17T10:12",
-      "t": "百度将于年底关停文心智能体平台，并入“百度一镜”",
-      "s": "原平台将于2026年12月31日0时起停止提供相关服务和功能。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8243750.html"
     }
   ],
   "timeline": [
     [
-      "12-17 12:01",
-      "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？"
+      "12-17 12:21",
+      "三星公布 AI 与通用内存路线图：2030 年前过渡到 DDR6/LPDDR7，警告 KV Cache 或耗尽全球 DRAM 和 NAND 供应"
+    ],
+    [
+      "12-17 12:12",
+      "我们教会了AI说话，但AI正在抛弃人类语言"
     ],
     [
       "12-17 11:56",
@@ -162,10 +166,6 @@
     [
       "12-17 11:39",
       "阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式，号称实现银幕级质感成片交付"
-    ],
-    [
-      "12-17 11:35",
-      "微信拒绝与 OpenAI Skydive 共存，若观测到就强制退出登录"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 349826,
+      "s": 349852,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 339263,
+      "s": 339271,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324001,
+      "s": 324007,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241606,
+      "s": 241609,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 208788,
+      "s": 208796,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 161830,
+      "s": 161836,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148291,
+      "s": 148293,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130045,
+      "s": 130049,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127111,
+      "s": 127117,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
