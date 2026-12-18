@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T19:32:17",
+  "updated": "2026-12-18T20:02:27",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-18T19:48",
+      "t": "MDSS v0.5.0 发布：让 AI 照着内部后台，直接写出 Vue 与 AntD",
+      "s": "由 OSCHINA 团队开源，面向 AI 工具的开源设计引擎 MDSS 现已发布 v0.5.0，支持带登录态抓取内部后台…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504396"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-18T19:31",
+      "t": "视频大模型，一年跑进决赛圈",
+      "s": "最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8245860.html"
+    },
     {
       "c": "HOT",
       "d": "2026-12-18T19:14",
@@ -21,13 +35,6 @@
       "t": "大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑",
       "s": "过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度…（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8245726.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-18T18:48",
-      "t": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
-      "s": "要闻提示1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片2.欧盟对字节TikTok罚款137亿元，Tik…（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html"
     },
     {
       "c": "HOT",
@@ -133,16 +140,17 @@
       "t": "可在几乎任何应用中使用语音输入，Anthropic Claude 桌面端上线 Quick Write 功能",
       "s": "当地时间 12 月 17 日，Anthropic 宣布在 Claude 桌面版应用中推出“快速撰写”（Quick Wri…（来源：IT之家）",
       "u": "https://www.ithome.com/1/044/165.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-18T16:40",
-      "t": "DeepSeek 上线“语音助手”，支持四种音色切换",
-      "s": "DeepSeek 已正式上线语音助手功能，支持陪聊、回答问题、查信息、帮写、帮分析，并提供四种音色，全部用海洋意象命名：…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504393"
     }
   ],
   "timeline": [
+    [
+      "12-18 19:48",
+      "MDSS v0.5.0 发布：让 AI 照着内部后台，直接写出 Vue 与 AntD"
+    ],
+    [
+      "12-18 19:31",
+      "视频大模型，一年跑进决赛圈"
+    ],
     [
       "12-18 19:14",
       "人工智能基础设施的另一面：从能力建设到价值体系构建"
@@ -156,16 +164,8 @@
       "大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑"
     ],
     [
-      "12-18 18:48",
-      "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报"
-    ],
-    [
       "12-18 18:24",
       "“正常履职”四天后，AI算力新贵董事长全面辞任"
-    ],
-    [
-      "12-18 18:03",
-      "博主教我学 AI，ChatGPT 却说这是在毁掉我？"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 351433,
+      "s": 351455,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340110,
+      "s": 340127,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324524,
+      "s": 324538,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241855,
+      "s": 241861,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209247,
+      "s": 209252,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162308,
+      "s": 162316,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159568,
+      "s": 159566,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148439,
+      "s": 148442,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130726,
+      "s": 130737,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127401,
+      "s": 127404,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
