@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-18T15:42', t:'开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展', s:'uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身…（来源：OSCHINA）', u:'https://www.oschina.net/news/504390'},
+    {c:'HOT', d:'2026-12-18T15:33', t:'特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快', s:'据南华早报报道，美国总统唐纳德 · 特朗普（Donald Trump）于 12 月 14 日在美国佛罗里达州海湖庄园举行…（来源：IT之家）', u:'https://www.ithome.com/1/044/070.htm'},
     {c:'INDUSTRY', d:'2026-12-18T15:09', t:'官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用', s:'凤凰网财经今天（12 月 18 日）报道，针对安卓版微信漏洞，微信安全团队回应称在 10 月初收到报告，并快速完成全量修…（来源：IT之家）', u:'https://www.ithome.com/1/044/024.htm'},
     {c:'MODEL', d:'2026-12-18T14:59', t:'中国石油发布能源化工具身智能大脑：无人实验室完成验证，样品瓶识别准确率达 98%', s:'据“中国石油报”公众号今日报道，中国石油数智研究院发布面向能源化工行业的具身智能大脑，并在无人实验室完成应用验证。从样品…（来源：IT之家）', u:'https://www.ithome.com/1/044/013.htm'},
     {c:'HOT', d:'2026-12-18T14:56', t:'美国六家连锁加油站面临集体诉讼：涉嫌共用 AI 软件操纵油价，令消费者多掏钱', s:'当地时间 17 日，据外媒 Carscoops 报道，美国六家连锁加油站运营商涉嫌利用同一款 AI 定价软件协调油价，导…（来源：IT之家）', u:'https://www.ithome.com/1/044/011.htm'},
@@ -469,7 +471,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-18T14:22', t:'《科学》2026 十大突破：AI 变革数学居首，中国两项成果入选', s:'《科学》（Science）杂志昨日（12 月 17 日）发布博文，公布了其评选的 2026 年度十大科学突破，人工智能（…（来源：IT之家）', u:'https://www.ithome.com/1/043/998.htm'},
     {c:'HOT', d:'2026-12-18T14:22', t:'小红书年度关键词「手搓」背后，一场正在发生的社区演变', s:'AI降低了创造的门槛，也让社区进一步承载生活的可能。（来源：钛媒体）', u:'https://www.tmtpost.com/8244679.html'},
     {c:'MEDPHARMA', d:'2026-12-18T14:09', t:'智源发布OCDDE，揭示AI制药的推理时扩展潜力', s:'智源发布OCDDE，揭示AI制药的推理时扩展潜力（来源：头条医药AI）', u:'https://www.toutiao.com/article/7720521259364270634/'},
-    {c:'HOT', d:'2026-12-18T14:08', t:'摩根大通 CEO 戴蒙：力争明年年中前做好应对量子计算的准备', s:'AI 正给保护消费者信息的加密技术带来越来越大的威胁。据路透社今天（18 日）下午报道，两名知情人士透露，摩根大通 CE…（来源：IT之家）', u:'https://www.ithome.com/1/043/993.htm'},
     {c:'MODEL', d:'2026-12-18T13:08', t:'智能离开模型之后，2026 T-EDGE双城记释放8个信号', s:'AI商业化进入持续验证阶段。（来源：钛媒体）', u:'https://www.tmtpost.com/8245442.html'},
     {c:'HOT', d:'2026-12-18T11:07', t:'2026 年度单词：AI 时代，我们更需要「能动性」', s:'Use agents. Have agency.#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内…（来源：爱范儿）', u:'https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'HOT', d:'2026-12-18T11:00', t:'页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台', s:'一个既懂你审美，又懂你需求的 AI 工作台#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一…（来源：爱范儿）', u:'https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign'},
@@ -478,26 +479,25 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MEDPHARMA', d:'2026-12-18T10:09', t:'跨国药企密集加码AI制药，港股通医疗ETF易方达(520850)标的...', s:'跨国药企密集加码AI制药，港股通医疗ETF易方达(520850)标的...（来源：头条医药AI）', u:'https://www.toutiao.com/article/7720460486906626601/'},
     {c:'HOT', d:'2026-12-18T08:59', t:'AI巨头买空旧书：一道正在消失的护城河', s:'买书、切脊、扫描。（来源：钛媒体）', u:'https://www.tmtpost.com/8245169.html'},
     {c:'FUNDING', d:'2026-12-18T08:38', t:'Edge AI Daily 早报（12月18日）', s:'美国拟为受限英伟达GPU加装地理停用机制，出口管制由禁售延伸至禁用；英伟达拟130亿美元收购Hugging Face，并…（来源：钛媒体）', u:'https://www.tmtpost.com/8245130.html'},
-    {c:'MODEL', d:'2026-12-18T07:20', t:'【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南', s:'幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生…（来源：钛媒体）', u:'https://www.tmtpost.com/8245032.html'},
   ];
   const TIMELINE = [
+    ['12-18 15:42','开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展'],
+    ['12-18 15:33','特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快'],
     ['12-18 15:09','官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用'],
     ['12-18 14:59','中国石油发布能源化工具身智能大脑：无人实验室完成验证，样品瓶识别准确率达 98%'],
     ['12-18 14:56','美国六家连锁加油站面临集体诉讼：涉嫌共用 AI 软件操纵油价，令消费者多掏钱'],
     ['12-18 14:54','Mojo 编程语言 v1.3.0 发布，主打 GPU 编程、高性能计算和 AI 推理'],
-    ['12-18 14:53','暴涨 85% 破 100 万副：集邦称 2026 中国 AR 眼镜狂揽全球 78% 出货份额'],
-    ['12-18 14:39','《自然》杂志 2027 展望：探测器再赴月球背面、AI 颠覆理论物理学、“最强减肥药”审批...'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:351226, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:339988, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:324464, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241808, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209193, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:162246, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159553, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148417, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:130583, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:351263, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:340002, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:324469, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241814, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209201, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:162252, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159554, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148422, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:130598, u:'https://github.com/Leonxlnx/taste-skill', new:false},
     {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127346, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {

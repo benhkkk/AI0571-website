@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T15:31:58",
+  "updated": "2026-12-18T16:02:29",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-18T15:42",
+      "t": "开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展",
+      "s": "uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504390"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-18T15:33",
+      "t": "特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快",
+      "s": "据南华早报报道，美国总统唐纳德 · 特朗普（Donald Trump）于 12 月 14 日在美国佛罗里达州海湖庄园举行…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/070.htm"
+    },
     {
       "c": "INDUSTRY",
       "d": "2026-12-18T15:09",
@@ -72,13 +86,6 @@
       "u": "https://www.toutiao.com/article/7720521259364270634/"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-18T14:08",
-      "t": "摩根大通 CEO 戴蒙：力争明年年中前做好应对量子计算的准备",
-      "s": "AI 正给保护消费者信息的加密技术带来越来越大的威胁。据路透社今天（18 日）下午报道，两名知情人士透露，摩根大通 CE…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/043/993.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-18T13:08",
       "t": "智能离开模型之后，2026 T-EDGE双城记释放8个信号",
@@ -133,16 +140,17 @@
       "t": "Edge AI Daily 早报（12月18日）",
       "s": "美国拟为受限英伟达GPU加装地理停用机制，出口管制由禁售延伸至禁用；英伟达拟130亿美元收购Hugging Face，并…（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8245130.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-18T07:20",
-      "t": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
-      "s": "幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生…（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8245032.html"
     }
   ],
   "timeline": [
+    [
+      "12-18 15:42",
+      "开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展"
+    ],
+    [
+      "12-18 15:33",
+      "特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快"
+    ],
     [
       "12-18 15:09",
       "官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用"
@@ -158,14 +166,6 @@
     [
       "12-18 14:54",
       "Mojo 编程语言 v1.3.0 发布，主打 GPU 编程、高性能计算和 AI 推理"
-    ],
-    [
-      "12-18 14:53",
-      "暴涨 85% 破 100 万副：集邦称 2026 中国 AR 眼镜狂揽全球 78% 出货份额"
-    ],
-    [
-      "12-18 14:39",
-      "《自然》杂志 2027 展望：探测器再赴月球背面、AI 颠覆理论物理学、“最强减肥药”审批..."
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 351226,
+      "s": 351263,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 339988,
+      "s": 340002,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324464,
+      "s": 324469,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241808,
+      "s": 241814,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209193,
+      "s": 209201,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162246,
+      "s": 162252,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159553,
+      "s": 159554,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148417,
+      "s": 148422,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130583,
+      "s": 130598,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
