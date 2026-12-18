@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-18T16:31:45",
+  "updated": "2026-12-18T17:02:01",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-18T16:57",
+      "t": "【AI 智能运维平台】本周更新：AI 智能体支持通过自然语言管理监控策略",
+      "s": "Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504394"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-18T16:40",
+      "t": "DeepSeek 上线“语音助手”，支持四种音色切换",
+      "s": "DeepSeek 已正式上线语音助手功能，支持陪聊、回答问题、查信息、帮写、帮分析，并提供四种音色，全部用海洋意象命名：…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504393"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-18T16:27",
+      "t": "隐私红线再受考验：微软拟让 Copilot AI 查看用户上网足迹，默认关闭",
+      "s": "科技媒体 NeoWin 昨日（12 月 17 日）发布博文，报道称微软计划拓展 Microsoft 365 Copilo…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/157.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-18T16:19",
@@ -56,13 +77,6 @@
       "t": "官方安全团队回应“AI 攻破安卓版微信”：已全量修复，请大家放心使用",
       "s": "凤凰网财经今天（12 月 18 日）报道，针对安卓版微信漏洞，微信安全团队回应称在 10 月初收到报告，并快速完成全量修…（来源：IT之家）",
       "u": "https://www.ithome.com/1/044/024.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-18T14:59",
-      "t": "中国石油发布能源化工具身智能大脑：无人实验室完成验证，样品瓶识别准确率达 98%",
-      "s": "据“中国石油报”公众号今日报道，中国石油数智研究院发布面向能源化工行业的具身智能大脑，并在无人实验室完成应用验证。从样品…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/013.htm"
     },
     {
       "c": "MODEL",
@@ -126,23 +140,21 @@
       "t": "AI制药合作加码、创新药出海里程碑可期，恒生生物科技ETF易...",
       "s": "AI制药合作加码、创新药出海里程碑可期，恒生生物科技ETF易...（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7720460646537495049/"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-18T10:09",
-      "t": "跨国药企密集加码AI制药，港股通医疗ETF易方达(520850)标的...",
-      "s": "跨国药企密集加码AI制药，港股通医疗ETF易方达(520850)标的...（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7720460486906626601/"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-18T08:59",
-      "t": "AI巨头买空旧书：一道正在消失的护城河",
-      "s": "买书、切脊、扫描。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8245169.html"
     }
   ],
   "timeline": [
+    [
+      "12-18 16:57",
+      "【AI 智能运维平台】本周更新：AI 智能体支持通过自然语言管理监控策略"
+    ],
+    [
+      "12-18 16:40",
+      "DeepSeek 上线“语音助手”，支持四种音色切换"
+    ],
+    [
+      "12-18 16:27",
+      "隐私红线再受考验：微软拟让 Copilot AI 查看用户上网足迹，默认关闭"
+    ],
     [
       "12-18 16:19",
       "米哈游“无用”AI 大模型官网 wuyong.com 完成备案，刘伟曾称三年投入最多 1000 亿元"
@@ -154,18 +166,6 @@
     [
       "12-18 16:16",
       "Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元"
-    ],
-    [
-      "12-18 16:12",
-      "Anthropic 探讨 AI 福利：Claude 若具意识该不该发工资、开银行账户"
-    ],
-    [
-      "12-18 15:42",
-      "开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展"
-    ],
-    [
-      "12-18 15:33",
-      "特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 351283,
+      "s": 351318,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340017,
+      "s": 340037,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324477,
+      "s": 324488,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241818,
+      "s": 241823,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209207,
+      "s": 209215,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162262,
+      "s": 162269,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159555,
+      "s": 159559,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148421,
+      "s": 148424,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130618,
+      "s": 130638,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127352,
+      "s": 127359,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
