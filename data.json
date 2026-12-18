@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-18T13:32:13",
+  "updated": "2026-12-18T14:02:09",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-18T13:38",
+      "t": "告别 Electron：开源 AI 编程工具 OpenCode 桌面版转投 Rust 技术栈，性能最高提升 100 倍",
+      "s": "开源 AI 编程工具 OpenCode 昨日（12 月 17 日）在 X 平台发布推文，宣布自 2.6.0 版本开始，桌…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/043/988.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-18T13:10",
@@ -56,13 +63,6 @@
       "t": "地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场",
       "s": "2026 地平线技术生态大会于今日（12 月 18 日）举行，地平线创始人兼 CEO 余凯正式发布征程 7P 智驾芯片…（来源：IT之家）",
       "u": "https://www.ithome.com/1/043/934.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-18T11:26",
-      "t": "欧洲重回开源前沿竞争：Mistral 预览 DeepSeek V4.1 Flash 1214 同档模型",
-      "s": "法国人工智能企业 Mistral AI 当地时间 17 日发布了其最新高效开源模型 Mistral 5 Nano / F…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/043/930.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-18 13:38",
+      "告别 Electron：开源 AI 编程工具 OpenCode 桌面版转投 Rust 技术栈，性能最高提升 100 倍"
+    ],
+    [
       "12-18 13:10",
       "Grok AI 迎来“下饺子”式更新：马斯克剧透三连发，4.8 下周登场"
     ],
@@ -162,10 +166,6 @@
     [
       "12-18 11:53",
       "好莱坞影星本 · 阿弗莱克认为 AI 并无意识：说到底只是浮点运算、线性代数"
-    ],
-    [
-      "12-18 11:52",
-      "比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 351117,
+      "s": 351136,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 339925,
+      "s": 339933,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324439,
+      "s": 324441,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241796,
+      "s": 241800,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209153,
+      "s": 209161,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162214,
+      "s": 162221,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159546,
+      "s": 159547,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148394,
+      "s": 148401,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130523,
+      "s": 130537,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127325,
+      "s": 127333,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
