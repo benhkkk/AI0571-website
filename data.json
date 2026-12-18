@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-18T09:02:06",
+  "updated": "2026-12-18T09:31:47",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-18T08:59",
+      "t": "AI巨头买空旧书：一道正在消失的护城河",
+      "s": "买书、切脊、扫描。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8245169.html"
+    },
     {
       "c": "FUNDING",
       "d": "2026-12-18T08:38",
@@ -133,16 +140,13 @@
       "t": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
       "s": "国产算力生态迎来新变量（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/517805.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-17T18:29",
-      "t": "当一首 AI 神曲有了「真人版」…",
-      "s": "AI 音乐在重新发明「歌手」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）",
-      "u": "https://www.ifanr.com/1702267?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "timeline": [
+    [
+      "12-18 08:59",
+      "AI巨头买空旧书：一道正在消失的护城河"
+    ],
     [
       "12-18 08:38",
       "Edge AI Daily 早报（12月18日）"
@@ -162,10 +166,6 @@
     [
       "12-18 08:04",
       "消息称因开发延期及供应链问题，OpenAI 智能音箱产品推迟至明年 3 月后发布"
-    ],
-    [
-      "12-18 07:46",
-      "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 350855,
+      "s": 350881,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 339792,
+      "s": 339805,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324382,
+      "s": 324388,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241753,
+      "s": 241754,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209085,
+      "s": 209090,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162159,
+      "s": 162162,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148367,
+      "s": 148368,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130403,
+      "s": 130416,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127296,
+      "s": 127300,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
