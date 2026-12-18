@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T13:02:13",
+  "updated": "2026-12-18T13:32:13",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-18T13:10",
+      "t": "Grok AI 迎来“下饺子”式更新：马斯克剧透三连发，4.8 下周登场",
+      "s": "全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 18 日）在 X 平台发布推文，称参数规模在 1.7 万亿…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/043/981.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-18T13:08",
+      "t": "智能离开模型之后，2026 T-EDGE双城记释放8个信号",
+      "s": "AI商业化进入持续验证阶段。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8245442.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-18T12:11",
@@ -46,16 +60,9 @@
     {
       "c": "MODEL",
       "d": "2026-12-18T11:26",
-      "t": "Mistral 预览 DeepSeek V4.1 Flash 1214 同档性能模型，仅需 55% 参数",
+      "t": "欧洲重回开源前沿竞争：Mistral 预览 DeepSeek V4.1 Flash 1214 同档模型",
       "s": "法国人工智能企业 Mistral AI 当地时间 17 日发布了其最新高效开源模型 Mistral 5 Nano / F…（来源：IT之家）",
       "u": "https://www.ithome.com/1/043/930.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-18T11:25",
-      "t": "美国一男子听信 Grok 赌博建议输光积蓄后自杀，遗属把 xAI 告上法庭",
-      "s": "据彭博社报道，美国马里兰州 27 岁男子理查德 · 韦布五世的家人将马斯克旗下的 xAI 告上法庭，称其听信聊天机器人 …（来源：IT之家）",
-      "u": "https://www.ithome.com/1/043/929.htm"
     },
     {
       "c": "HOT",
@@ -133,16 +140,17 @@
       "t": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
       "s": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之…（来源：雷锋网）",
       "u": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-17T19:50",
-      "t": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "s": "跨本体跨任务零样本泛化（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/517829.html"
     }
   ],
   "timeline": [
+    [
+      "12-18 13:10",
+      "Grok AI 迎来“下饺子”式更新：马斯克剧透三连发，4.8 下周登场"
+    ],
+    [
+      "12-18 13:08",
+      "智能离开模型之后，2026 T-EDGE双城记释放8个信号"
+    ],
     [
       "12-18 12:11",
       "ChatGPT 智能体 Dots 登陆苹果 Apple Watch"
@@ -158,14 +166,6 @@
     [
       "12-18 11:52",
       "比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书"
-    ],
-    [
-      "12-18 11:45",
-      "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办"
-    ],
-    [
-      "12-18 11:36",
-      "地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 351093,
+      "s": 351117,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 339909,
+      "s": 339925,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324434,
+      "s": 324439,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241791,
+      "s": 241796,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209148,
+      "s": 209153,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162205,
+      "s": 162214,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159543,
+      "s": 159546,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148390,
+      "s": 148394,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130510,
+      "s": 130523,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
