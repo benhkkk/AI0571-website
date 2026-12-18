@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T22:31:41",
+  "updated": "2026-12-18T23:02:18",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-18T22:39",
+      "t": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
+      "s": "超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/333.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-18T22:35",
+      "t": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
+      "s": "智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/332.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-18T21:36",
@@ -126,23 +140,17 @@
       "t": "应对 AI 需求增长：铠侠宣布收购东芝 SSD 菲律宾业务，消息称交易额超 300 亿日元",
       "s": "当地时间 12 月 18 日，铠侠宣布，为确保 SSD 产品稳定生产与供应，铠侠株式会社已签署协议，收购一家新设公司的全…（来源：IT之家）",
       "u": "https://www.ithome.com/1/044/190.htm"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-18T16:58",
-      "t": "AI制药从模型走向真实订单:风口之上，谁能先跨过商业化门槛?",
-      "s": "AI制药从模型走向真实订单:风口之上，谁能先跨过商业化门槛?（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7720565872468836898/"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-18T16:57",
-      "t": "【AI 智能运维平台】本周更新：AI 智能体支持通过自然语言管理监控策略",
-      "s": "Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504394"
     }
   ],
   "timeline": [
+    [
+      "12-18 22:39",
+      "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量"
+    ],
+    [
+      "12-18 22:35",
+      "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元"
+    ],
     [
       "12-18 21:36",
       "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布"
@@ -158,14 +166,6 @@
     [
       "12-18 20:07",
       "RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s"
-    ],
-    [
-      "12-18 19:56",
-      "清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注"
-    ],
-    [
-      "12-18 19:48",
-      "MDSS v0.5.0 发布：让 AI 照着内部后台，直接写出 Vue 与 AntD"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 351632,
+      "s": 351665,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340192,
+      "s": 340207,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324594,
+      "s": 324601,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241872,
+      "s": 241876,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209279,
+      "s": 209284,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162348,
+      "s": 162356,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159574,
+      "s": 159579,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148459,
+      "s": 148465,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 130809,
+      "s": 130824,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127434,
+      "s": 127437,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
