@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-19T17:02:12",
+  "updated": "2026-12-19T17:29:50",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-19T17:20",
+      "t": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
+      "s": "程序员最后一道防线，Anthropic也准备拆了（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8246526.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-19T17:20",
+      "t": "具身公司的城墙会被大模型“冲垮”吗？",
+      "s": "具身智能提前开始“大逃杀”？（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8246190.html"
+    },
+    {
+      "c": "FUNDING",
+      "d": "2026-12-19T16:40",
+      "t": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
+      "s": "高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapd…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/529.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-19T16:23",
@@ -72,13 +93,6 @@
       "u": "https://www.ithome.com/1/044/490.htm"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-19T13:41",
-      "t": "AOC“宙斯盾 Q27G4Z8”27 英寸显示器上架：2K 280Hz、支持“48 分区 AI 动态低蓝光”功能，1110 元",
-      "s": "AOC 现已在京东上架一款型号为“Q27G4Z8”的 27 英寸显示器，该机主打 2K 280Hz，定价为 1110 元…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/487.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-19T11:18",
       "t": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
@@ -126,23 +140,21 @@
       "t": "创造奇迹！腾势Z量产电车纽北圈速第一",
       "s": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/517984.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-18T21:33",
-      "t": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "s": "大Bench理论是对的（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/517972.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-18T20:16",
-      "t": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
-      "s": "在 Agent 时代守护人的意义#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉…（来源：爱范儿）",
-      "u": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "timeline": [
+    [
+      "12-19 17:20",
+      "程序员连代码都不用看了？Anthropic开源新语言Rattle"
+    ],
+    [
+      "12-19 17:20",
+      "具身公司的城墙会被大模型“冲垮”吗？"
+    ],
+    [
+      "12-19 16:40",
+      "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合"
+    ],
     [
       "12-19 16:23",
       "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技"
@@ -154,18 +166,6 @@
     [
       "12-19 15:39",
       "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随"
-    ],
-    [
-      "12-19 15:31",
-      "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率"
-    ],
-    [
-      "12-19 15:25",
-      "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；"
-    ],
-    [
-      "12-19 15:21",
-      "网易《天下：无限》官宣：共创“数值与养成”、AI+DLSS 重做美术资产，2028 年上线"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 352412,
+      "s": 352437,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340610,
+      "s": 340620,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324828,
+      "s": 324833,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209646,
+      "s": 209651,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162558,
+      "s": 162564,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159676,
+      "s": 159677,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148539,
+      "s": 148544,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131136,
+      "s": 131142,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127544,
+      "s": 127549,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
