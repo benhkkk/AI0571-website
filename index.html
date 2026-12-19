@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-19T17:23', t:'AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价', s:'三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量（来源：钛媒体）', u:'https://www.tmtpost.com/8245322.html'},
     {c:'MODEL', d:'2026-12-19T17:20', t:'程序员连代码都不用看了？Anthropic开源新语言Rattle', s:'程序员最后一道防线，Anthropic也准备拆了（来源：钛媒体）', u:'https://www.tmtpost.com/8246526.html'},
     {c:'MODEL', d:'2026-12-19T17:20', t:'具身公司的城墙会被大模型“冲垮”吗？', s:'具身智能提前开始“大逃杀”？（来源：钛媒体）', u:'https://www.tmtpost.com/8246190.html'},
     {c:'FUNDING', d:'2026-12-19T16:40', t:'高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合', s:'高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapd…（来源：IT之家）', u:'https://www.ithome.com/1/044/529.htm'},
@@ -478,22 +479,21 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-19T09:20', t:'机器人数据的下一道关：标准与流动', s:'把训练数据砍掉四分之三，机器人为什么学得反而更好了？（来源：钛媒体）', u:'https://www.tmtpost.com/8238446.html'},
     {c:'MODEL', d:'2026-12-19T08:50', t:'Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线', s:'把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。#欢迎关注爱范儿官方微信公众…（来源：爱范儿）', u:'https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-19T08:46', t:'Edge AI Daily 早报（12月19日）', s:'谷歌Gemini Helium全球推送百万Token上下文与并行子代理，主打可预测的单位任务成本；OpenAI推出GPT…（来源：钛媒体）', u:'https://www.tmtpost.com/8246327.html'},
-    {c:'HOT', d:'2026-12-18T22:40', t:'创造奇迹！腾势Z量产电车纽北圈速第一', s:'腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一（来源：量子位）', u:'https://www.qbitai.com/2026/12/517984.html'},
   ];
   const TIMELINE = [
+    ['12-19 17:23','AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价'],
     ['12-19 17:20','程序员连代码都不用看了？Anthropic开源新语言Rattle'],
     ['12-19 17:20','具身公司的城墙会被大模型“冲垮”吗？'],
     ['12-19 16:40','高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合'],
     ['12-19 16:23','全球首例！众擎量产版人形机器人 T800 完成三周空翻特技'],
     ['12-19 15:44','没有验证，AI 的猜想永远只是猜想'],
-    ['12-19 15:39','北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:352437, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:340620, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:324833, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:352438, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:340621, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:324834, u:'https://github.com/affaan-m/ECC', new:false},
     {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241964, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209651, u:'https://github.com/anthropics/skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209652, u:'https://github.com/anthropics/skills', new:false},
     {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:162564, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159677, u:'https://github.com/anthropics/claude-code', new:false},
     {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148544, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
