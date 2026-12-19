@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-19T10:51', t:'“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI', s:'Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个…（来源：IT之家）', u:'https://www.ithome.com/1/044/403.htm'},
+    {c:'HOT', d:'2026-12-19T10:48', t:'2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”', s:'据央视新闻报道，2027 年全国硕士研究生招生考试今天开考。考试报名人数为 347 万，共设考点 2400 多个，考场 …（来源：IT之家）', u:'https://www.ithome.com/1/044/402.htm'},
     {c:'MODEL', d:'2026-12-19T10:35', t:'11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程', s:'科技媒体 Windows Latest 今天（12 月 19 日）发布博文，报道称针对微软 CEO 萨蒂亚 · 纳德拉（…（来源：IT之家）', u:'https://www.ithome.com/1/044/400.htm'},
     {c:'MEDPHARMA', d:'2026-12-19T10:23', t:'AI制药融资+1!启明创投领投生鹜医药超亿元种子轮融资', s:'AI制药融资+1!启明创投领投生鹜医药超亿元种子轮融资（来源：头条医药AI）', u:'https://www.toutiao.com/article/7720835125436482048/'},
     {c:'INDUSTRY', d:'2026-12-19T10:22', t:'文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场', s:'文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。该车型基于与吉利远程合作打造的 …（来源：IT之家）', u:'https://www.ithome.com/1/044/397.htm'},
@@ -468,9 +470,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-19T09:49', t:'Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11', s:'@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式，在 macOS…（来源：IT之家）', u:'https://www.ithome.com/1/044/391.htm'},
     {c:'MODEL', d:'2026-12-19T09:49', t:'刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件', s:'当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：i…（来源：爱范儿）', u:'https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-19T09:20', t:'机器人数据的下一道关：标准与流动', s:'把训练数据砍掉四分之三，机器人为什么学得反而更好了？（来源：钛媒体）', u:'https://www.tmtpost.com/8238446.html'},
-    {c:'MODEL', d:'2026-12-19T09:17', t:'GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局', s:'开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文，称其调用 OpenAI 的 GPT…（来源：IT之家）', u:'https://www.ithome.com/1/044/382.htm'},
     {c:'MODEL', d:'2026-12-19T08:50', t:'Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线', s:'把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。#欢迎关注爱范儿官方微信公众…（来源：爱范儿）', u:'https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'HOT', d:'2026-12-19T08:47', t:'Anthropic CEO 阿莫迪向同行“开炮”：有的 CEO“凌驾于法律之上”', s:'谈起科技圈的其他掌门人，Anthropic CEO 达里奥 · 阿莫迪毫不留情。据《商业内幕》18 日报道，阿莫迪这次将…（来源：IT之家）', u:'https://www.ithome.com/1/044/374.htm'},
     {c:'MODEL', d:'2026-12-19T08:46', t:'Edge AI Daily 早报（12月19日）', s:'谷歌Gemini Helium全球推送百万Token上下文与并行子代理，主打可预测的单位任务成本；OpenAI推出GPT…（来源：钛媒体）', u:'https://www.tmtpost.com/8246327.html'},
     {c:'HOT', d:'2026-12-18T22:40', t:'创造奇迹！腾势Z量产电车纽北圈速第一', s:'腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一（来源：量子位）', u:'https://www.qbitai.com/2026/12/517984.html'},
     {c:'MODEL', d:'2026-12-18T21:33', t:'刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创', s:'大Bench理论是对的（来源：量子位）', u:'https://www.qbitai.com/2026/12/517972.html'},
@@ -481,22 +481,22 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-18T19:00', t:'机器人也有补贴了，中国会迎来下一个家电时代吗？', s:'从冰箱到机器人，中国制造还需要一场消费革命。（来源：钛媒体）', u:'https://www.tmtpost.com/8245518.html'},
   ];
   const TIMELINE = [
+    ['12-19 10:51','“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI'],
+    ['12-19 10:48','2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”'],
     ['12-19 10:35','11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程'],
     ['12-19 10:23','AI制药融资+1!启明创投领投生鹜医药超亿元种子轮融资'],
     ['12-19 10:22','文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场'],
     ['12-19 10:21','非营利组织呼吁谷歌开放关闭 AI 搜索功能权限，并推出插件帮你屏蔽 AI 概览'],
-    ['12-19 10:15','谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右'],
-    ['12-19 10:01','影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题'],
   ];
   const SKILLS = [
     {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:352122, u:'https://github.com/mattpocock/skills', new:false},
     {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:340487, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:324742, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:324743, u:'https://github.com/affaan-m/ECC', new:false},
     {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241921, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209548, u:'https://github.com/anthropics/skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209549, u:'https://github.com/anthropics/skills', new:false},
     {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:162496, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159635, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148514, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148515, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
     {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131049, u:'https://github.com/Leonxlnx/taste-skill', new:false},
     {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127515, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
