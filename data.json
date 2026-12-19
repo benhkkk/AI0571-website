@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-19T16:02:19",
+  "updated": "2026-12-19T16:31:46",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-19T16:23",
+      "t": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
+      "s": "众擎机器人今日宣布，量产版人形机器人 T800 成功完成全球首例三周空翻特技。众擎机器人创始人兼 CEO 赵同阳也在朋友…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/525.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-19T15:44",
       "t": "没有验证，AI 的猜想永远只是猜想",
       "s": "验证才是让Ai飞起来的那道关（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8246464.html"
+    },
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-19T15:39",
+      "t": "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随",
+      "s": "据新浪科技今日报道，12 月 19 日，北京人形全球生态大会在北京举办，北京人形机器人创新中心总经理熊友军在与媒体交流时…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/519.htm"
     },
     {
       "c": "MODEL",
@@ -56,20 +70,6 @@
       "t": "AOC“宙斯盾 Q27G4Z8”27 英寸显示器上架：2K 280Hz、支持“48 分区 AI 动态低蓝光”功能，1110 元",
       "s": "AOC 现已在京东上架一款型号为“Q27G4Z8”的 27 英寸显示器，该机主打 2K 280Hz，定价为 1110 元…（来源：IT之家）",
       "u": "https://www.ithome.com/1/044/487.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-19T13:39",
-      "t": "Meta 最强本地 AI 模型：Muse Glimmer 1.5 发布，32GB 显存装下 100 万词元上下文",
-      "s": "Meta 昨日（12 月 18 日）推出开源多模态模型 Muse Glimmer 1.5，为 30B 参数的稠密 AI …（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/486.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-19T13:21",
-      "t": "OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管",
-      "s": "华尔街日报昨日（12 月 18 日）发布博文，报道称 OpenAI 撤回了今年夏季对安全团队汇报架构的调整，公司研究主管…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/483.htm"
     },
     {
       "c": "MODEL",
@@ -144,8 +144,16 @@
   ],
   "timeline": [
     [
+      "12-19 16:23",
+      "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技"
+    ],
+    [
       "12-19 15:44",
       "没有验证，AI 的猜想永远只是猜想"
+    ],
+    [
+      "12-19 15:39",
+      "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随"
     ],
     [
       "12-19 15:31",
@@ -158,14 +166,6 @@
     [
       "12-19 15:21",
       "网易《天下：无限》官宣：共创“数值与养成”、AI+DLSS 重做美术资产，2028 年上线"
-    ],
-    [
-      "12-19 14:49",
-      "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文"
-    ],
-    [
-      "12-19 14:36",
-      "不造头显改当元件供应商：AR 厂商 Magic Leap 总部迁往得州，拟在当地建设光波导生产设施"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 352362,
+      "s": 352394,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340576,
+      "s": 340592,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324813,
+      "s": 324819,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241954,
+      "s": 241959,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209625,
+      "s": 209638,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162545,
+      "s": 162548,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159669,
+      "s": 159673,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131119,
+      "s": 131130,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127536,
+      "s": 127540,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
