@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-19T09:02:26",
+  "updated": "2026-12-19T09:32:41",
   "news": [
     {
       "c": "MODEL",
-      "d": "2026-12-19T09:01",
-      "t": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程",
-      "s": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html"
+      "d": "2026-12-19T09:20",
+      "t": "机器人数据的下一道关：标准与流动",
+      "s": "把训练数据砍掉四分之三，机器人为什么学得反而更好了？（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8238446.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-19T09:17",
+      "t": "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局",
+      "s": "开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文，称其调用 OpenAI 的 GPT…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/382.htm"
     },
     {
       "c": "MODEL",
@@ -63,13 +70,6 @@
       "t": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
       "s": "Anthropic 前安全研究员姆里南克 · 夏尔马透露，他一度担心，Anthropic CEO 达里奥 · 阿莫迪对 …（来源：IT之家）",
       "u": "https://www.ithome.com/1/044/356.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-19T06:54",
-      "t": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
-      "s": "OpenAI 昨日（12 月 18 日）发布博文，报告称公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/347.htm"
     },
     {
       "c": "MODEL",
@@ -144,8 +144,12 @@
   ],
   "timeline": [
     [
-      "12-19 09:01",
-      "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程"
+      "12-19 09:20",
+      "机器人数据的下一道关：标准与流动"
+    ],
+    [
+      "12-19 09:17",
+      "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局"
     ],
     [
       "12-19 08:50",
@@ -162,10 +166,6 @@
     [
       "12-19 08:24",
       "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术"
-    ],
-    [
-      "12-19 08:01",
-      "多伦多大学提醒教职工：应对潜在网络攻击，需做好随时离线办公的准备"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 352062,
+      "s": 352077,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340444,
+      "s": 340453,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324727,
+      "s": 324728,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209521,
+      "s": 209529,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162479,
+      "s": 162481,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159630,
+      "s": 159633,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148510,
+      "s": 148511,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131027,
+      "s": 131028,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127507,
+      "s": 127509,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
