@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-19T22:21', t:'联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元', s:'联想百应 AI 主机 D50 已上架京东开启预约，售价显示为 2999 元。京东联想百应 AI 主机 D50 商用办公台…（来源：IT之家）', u:'https://www.ithome.com/1/044/610.htm'},
     {c:'MODEL', d:'2026-12-19T21:44', t:'科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元', s:'科大讯飞推出录音鼠标 AM60，定价为 697 元，现已开始预售，预售到手价 657 元。这款鼠标厚 12.5mm，重约…（来源：IT之家）', u:'https://www.ithome.com/1/044/606.htm'},
     {c:'MODEL', d:'2026-12-19T21:07', t:'zblogMCP服务管家发布，让 AI 读懂你的网站', s:'MCP（Model Context Protocol）让 AI 客户端可以连接外部系统。开发者 @玄火 基于这一协议做了…（来源：OSCHINA）', u:'https://www.oschina.net/news/504404'},
     {c:'MODEL', d:'2026-12-19T20:04', t:'北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级', s:'12 月 19 日，以 “万物生” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款…（来源：IT之家）', u:'https://www.ithome.com/1/044/595.htm'},
@@ -467,7 +468,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-19T18:59', t:'摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%', s:'摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径，Anthr…（来源：IT之家）', u:'https://www.ithome.com/1/044/588.htm'},
     {c:'INDUSTRY', d:'2026-12-19T18:09', t:'1年14万亿Token，TCL把AI落地的焦虑搞没了', s:'这条路没有捷径，却走得扎实、走得长远。（来源：钛媒体）', u:'https://www.tmtpost.com/8246373.html'},
     {c:'INDUSTRY', d:'2026-12-19T18:04', t:'米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断', s:'据扬子晚报，12 月 17 日，2026 年度游戏行业精选案例成果交流会在上海市西岸国际会展中心举行。本次游戏论坛上，A…（来源：IT之家）', u:'https://www.ithome.com/1/044/548.htm'},
-    {c:'MODEL', d:'2026-12-19T17:37', t:'月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文', s:'X 平台博主 @lyraxana 爆料称，Kimi K3.2 Flash 已经部署，目前正由早期测试者进行测试。据悉，这…（来源：IT之家）', u:'https://www.ithome.com/1/044/543.htm'},
     {c:'HOT', d:'2026-12-19T17:23', t:'AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价', s:'三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量（来源：钛媒体）', u:'https://www.tmtpost.com/8245322.html'},
     {c:'MODEL', d:'2026-12-19T17:20', t:'程序员连代码都不用看了？Anthropic开源新语言Rattle', s:'程序员最后一道防线，Anthropic也准备拆了（来源：钛媒体）', u:'https://www.tmtpost.com/8246526.html'},
     {c:'MODEL', d:'2026-12-19T17:20', t:'具身公司的城墙会被大模型“冲垮”吗？', s:'具身智能提前开始“大逃杀”？（来源：钛媒体）', u:'https://www.tmtpost.com/8246190.html'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-19T08:50', t:'Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线', s:'把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。#欢迎关注爱范儿官方微信公众…（来源：爱范儿）', u:'https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign'},
   ];
   const TIMELINE = [
+    ['12-19 22:21','联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元'],
     ['12-19 21:44','科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元'],
     ['12-19 21:07','zblogMCP服务管家发布，让 AI 读懂你的网站'],
     ['12-19 20:04','北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级'],
     ['12-19 19:22','总部设中国上海，世界人工智能合作组织进入实体化运行新阶段'],
     ['12-19 19:01','旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fabl…'],
-    ['12-19 18:59','摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:352690, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:340727, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:324931, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:241998, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209726, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:162654, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159715, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148561, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131234, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127590, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:352715, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:340734, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:324942, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242001, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209737, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:162661, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159714, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148564, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131247, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127591, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
