@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T19:01:59",
+  "updated": "2026-12-19T19:31:54",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-19T19:01",
+      "t": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
+      "s": "人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/589.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-19T18:59",
+      "t": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%",
+      "s": "摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径，Anthr…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/588.htm"
+    },
     {
       "c": "INDUSTRY",
       "d": "2026-12-19T18:09",
@@ -87,13 +101,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-19T15:31",
-      "t": "最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率",
-      "s": "在最新开源存储系统 3FS 技术论文中，深度求索（DeepSeek）公开了 V4 系列大模型生产环境下的 KV 缓存实测…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/511.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-19T15:25",
       "t": "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
       "s": "（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利…（来源：钛媒体）",
@@ -105,13 +112,6 @@
       "t": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
       "s": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026…（来源：雷锋网）",
       "u": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-19T12:56",
-      "t": "支持 AI Agent 管理网盘：夸克 SVIP 年末 8.5 元 / 月低过 11.11",
-      "s": "夸克 SVIP 年卡官方定价 300 元，日常大促价 158 元 / 年、25 元 / 月。今日双年卡 + 15 天卡仅…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/467.htm"
     },
     {
       "c": "MEDPHARMA",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-19 19:01",
+      "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fabl…"
+    ],
+    [
+      "12-19 18:59",
+      "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%"
+    ],
+    [
       "12-19 18:09",
       "1年14万亿Token，TCL把AI落地的焦虑搞没了"
     ],
@@ -158,14 +166,6 @@
     [
       "12-19 17:23",
       "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价"
-    ],
-    [
-      "12-19 17:21",
-      "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴"
-    ],
-    [
-      "12-19 17:20",
-      "程序员连代码都不用看了？Anthropic开源新语言Rattle"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 352521,
+      "s": 352543,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340649,
+      "s": 340660,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324865,
+      "s": 324871,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241971,
+      "s": 241977,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209672,
+      "s": 209681,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162596,
+      "s": 162609,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159689,
+      "s": 159694,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131166,
+      "s": 131175,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127562,
+      "s": 127566,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
