@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T09:32:41",
+  "updated": "2026-12-19T10:02:37",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-19T09:49",
+      "t": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
+      "s": "@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式，在 macOS…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/391.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-19T09:49",
+      "t": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+      "s": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：i…（来源：爱范儿）",
+      "u": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-19T09:20",
@@ -72,13 +86,6 @@
       "u": "https://www.ithome.com/1/044/356.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-19T01:00",
-      "t": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
-      "s": "北京时间今天（19 日）凌晨，OpenAI 正式推出 GPT-Live-1.2，这是 OpenAI 迄今最智能、声音最自…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/346.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-18T22:40",
       "t": "创造奇迹！腾势Z量产电车纽北圈速第一",
@@ -133,16 +140,17 @@
       "t": "大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑",
       "s": "过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度…（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8245726.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-18T18:48",
-      "t": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
-      "s": "要闻提示1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片2.欧盟对字节TikTok罚款137亿元，Tik…（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html"
     }
   ],
   "timeline": [
+    [
+      "12-19 09:49",
+      "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11"
+    ],
+    [
+      "12-19 09:49",
+      "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件"
+    ],
     [
       "12-19 09:20",
       "机器人数据的下一道关：标准与流动"
@@ -158,14 +166,6 @@
     [
       "12-19 08:47",
       "Anthropic CEO 阿莫迪向同行“开炮”：有的 CEO“凌驾于法律之上”"
-    ],
-    [
-      "12-19 08:46",
-      "Edge AI Daily 早报（12月19日）"
-    ],
-    [
-      "12-19 08:24",
-      "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 352077,
+      "s": 352090,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340453,
+      "s": 340471,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 324728,
+      "s": 324733,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 241914,
+      "s": 241916,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209529,
+      "s": 209538,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162481,
+      "s": 162485,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131028,
+      "s": 131034,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127509,
+      "s": 127513,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
