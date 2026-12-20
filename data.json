@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-21T07:01:54",
+  "updated": "2026-12-21T07:31:41",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-21T07:21",
+      "t": "微软 CEO 纳德拉：前沿 AI 模型应优先供给网络安全防御人员使用，且按成本价提供",
+      "s": "微软首席执行官萨提亚 · 纳德拉（Satya Nadella）呼吁，让网络安全防御人员优先使用最先进的人工智能技术，并降…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/851.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-21T07:11",
+      "t": "一边大力拥抱 AI、一边禁止用自家游戏训练 AI，Epic 被玩家质疑“双标”",
+      "s": "Epic Games 已开始陆续向用户发送电子邮件，通知他们新版服务条款将于明年 1 月生效。新条款将适用于旗下所有游戏…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/848.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-21T07:00",
+      "t": "AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用",
+      "s": "电影《沙丘 3（Dune：Part Three）》导演丹尼斯 · 维伦纽瓦（Denis Villeneuve）近日接受《…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/846.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-20T22:45",
@@ -72,32 +93,11 @@
       "u": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html"
     },
     {
-      "c": "FUNDING",
-      "d": "2026-12-20T19:19",
-      "t": "OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年",
-      "s": "当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。OpenAI…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/808.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-20T19:12",
       "t": "北京市首个人工智能安全产业园在朝阳开园",
       "s": "12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。园区由中关…（来源：雷锋网）",
       "u": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-20T18:57",
-      "t": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
-      "s": "据央视新闻报道，近日，按照工业和信息化部 6G 创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/806.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-20T18:37",
-      "t": "国产 6000 米级电动作业级无人遥控潜水器进入研制阶段",
-      "s": "据新华社报道，近日，申昊科技与鹭江创新实验室宣布共创新一代 AI 感知增强型 6000 米级电动作业级 ROV（无人遥控…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/804.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,18 @@
   ],
   "timeline": [
     [
+      "12-21 07:21",
+      "微软 CEO 纳德拉：前沿 AI 模型应优先供给网络安全防御人员使用，且按成本价提供"
+    ],
+    [
+      "12-21 07:11",
+      "一边大力拥抱 AI、一边禁止用自家游戏训练 AI，Epic 被玩家质疑“双标”"
+    ],
+    [
+      "12-21 07:00",
+      "AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用"
+    ],
+    [
       "12-20 22:45",
       "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”"
     ],
@@ -154,18 +166,6 @@
     [
       "12-20 21:24",
       "消息称 LG 电子击败博通获得 Meta 视频编码转码 ASIC 芯片设计订单"
-    ],
-    [
-      "12-20 21:21",
-      "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027"
-    ],
-    [
-      "12-20 21:12",
-      "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人"
-    ],
-    [
-      "12-20 21:10",
-      "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 353805,
+      "s": 353818,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 341310,
+      "s": 341316,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 325747,
+      "s": 325758,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242221,
+      "s": 242224,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210224,
+      "s": 210231,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 163203,
+      "s": 163212,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159891,
+      "s": 159893,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148696,
+      "s": 148698,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131670,
+      "s": 131686,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127858,
+      "s": 127859,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
