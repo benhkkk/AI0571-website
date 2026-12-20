@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:02:09",
+  "updated": "2026-12-20T13:31:44",
   "news": [
     {
       "c": "MODEL",
@@ -21,6 +21,20 @@
       "t": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
       "s": "一心三用，边听边看边说（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8246629.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-20T11:26",
+      "t": "地平线余凯：智能驾驶与具身智能的回顾与思考",
+      "s": "余凯：各位朋友，早上好！2026 年年末，我们天南地北的朋友相聚于此。此时北京寒风凛冽，江浙飘雪，深圳也稍有凉意——但相…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-20T11:18",
+      "t": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来",
+      "s": "余凯：今天，我的老朋友、比亚迪集团高级副总裁杨冬生也来到了现场。接下来，让我们以热烈的掌声欢迎杨总上台，聊一聊这些年的并…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html"
     },
     {
       "c": "INDUSTRY",
@@ -107,9 +121,16 @@
       "u": "https://www.qbitai.com/2026/12/518009.html"
     },
     {
+      "c": "HOT",
+      "d": "2026-12-19T21:49",
+      "t": "Z-BlogPHP 官方 AI 开发技能公测",
+      "s": "现在用 AI 写代码的人越来越多。想给网站加个小功能，跟 AI 说几句，它就能给出一版代码。省事，但也有麻烦：AI 并不…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504405"
+    },
+    {
       "c": "MODEL",
       "d": "2026-12-19T21:07",
-      "t": "zblogMCP服务管家发布，让 AI 读懂你的网站",
+      "t": "zblogMCP 服务管家发布，让 AI 读懂你的网站",
       "s": "MCP（Model Context Protocol）让 AI 客户端可以连接外部系统。开发者 @玄火 基于这一协议做了…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504404"
     },
@@ -119,27 +140,6 @@
       "t": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
       "s": "这条路没有捷径，却走得扎实、走得长远。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8246373.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-19T17:23",
-      "t": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
-      "s": "三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8245322.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-19T17:20",
-      "t": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
-      "s": "程序员最后一道防线，Anthropic也准备拆了（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8246526.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-19T17:20",
-      "t": "具身公司的城墙会被大模型“冲垮”吗？",
-      "s": "具身智能提前开始“大逃杀”？（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8246190.html"
     }
   ],
   "timeline": [
@@ -156,16 +156,16 @@
       "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？"
     ],
     [
+      "12-20 11:26",
+      "地平线余凯：智能驾驶与具身智能的回顾与思考"
+    ],
+    [
+      "12-20 11:18",
+      "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来"
+    ],
+    [
       "12-20 11:15",
       "卖算力的地平线，开始反思算力崇拜了"
-    ],
-    [
-      "12-20 11:11",
-      "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了"
-    ],
-    [
-      "12-20 11:04",
-      "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 353194,
+      "s": 353206,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340960,
+      "s": 340969,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 325240,
+      "s": 325249,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242087,
+      "s": 242091,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209952,
+      "s": 209958,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162899,
+      "s": 162903,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159791,
+      "s": 159795,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131411,
+      "s": 131414,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127688,
+      "s": 127692,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
