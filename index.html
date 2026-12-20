@@ -459,6 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-20T14:34', t:'XXL-AI v2.1.0 发布｜AI应用开发平台（多模态支持、性能增强、工具整合/Token压缩）', s:'Release Notes 【本地版（Desk 桌面端）】 1、【多模态】模型会话支持图片：模型会话需要传递文件给LLM…（来源：OSCHINA）', u:'https://www.oschina.net/news/504409'},
+    {c:'HOT', d:'2026-12-20T14:23', t:'“不务正业”曾毓群：电池之外又造了一个千亿帝国', s:'宁王啥都做：矿业、设备、材料、整车、AI算力、具身智能、核电......（来源：钛媒体）', u:'https://www.tmtpost.com/8246981.html'},
+    {c:'MODEL', d:'2026-12-20T14:22', t:'谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走', s:'美国马里兰州一名具有神经多样性特征的高中女生的母亲当地时间周三对谷歌提起诉讼，指控该公司旗下的 AI 工具 Gemini…（来源：IT之家）', u:'https://www.ithome.com/1/044/712.htm'},
     {c:'HOT', d:'2026-12-20T13:37', t:'美光单季净利472亿美元，HBM盈利为何不及普通内存', s:'美光把产能先给了AI大厂。（来源：钛媒体）', u:'https://www.tmtpost.com/8246915.html'},
     {c:'MODEL', d:'2026-12-20T13:10', t:'Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对', s:'当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元（IT之家注：现汇率约合 1,041 …（来源：IT之家）', u:'https://www.ithome.com/1/044/706.htm'},
     {c:'MODEL', d:'2026-12-20T11:59', t:'赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元', s:'据 21 世纪经济报道今日报道，工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给…（来源：IT之家）', u:'https://www.ithome.com/1/044/694.htm'},
@@ -472,33 +475,30 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-20T10:25', t:'继黎曼猜想之后，OpenAI 称又攻克一道“千禧年大奖难题”', s:'OpenAI 于当地时间 12 月 19 日发布了一篇预印本论文，声称证明了伯奇和斯温纳顿-戴尔猜想（Birch and…（来源：IT之家）', u:'https://www.ithome.com/1/044/681.htm'},
     {c:'MODEL', d:'2026-12-20T10:03', t:'程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价', s:'据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具…（来源：IT之家）', u:'https://www.ithome.com/1/044/675.htm'},
     {c:'MODEL', d:'2026-12-20T09:49', t:'代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品', s:'外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Ag…（来源：IT之家）', u:'https://www.ithome.com/1/044/673.htm'},
-    {c:'MODEL', d:'2026-12-20T09:35', t:'马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI', s:'当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 G…（来源：IT之家）', u:'https://www.ithome.com/1/044/671.htm'},
     {c:'MEDPHARMA', d:'2026-12-20T09:33', t:'揭牌运营!无锡AI制药又有新动作', s:'揭牌运营!无锡AI制药又有新动作（来源：头条医药AI）', u:'https://www.toutiao.com/article/7721193002496049707/'},
     {c:'INDUSTRY', d:'2026-12-20T09:11', t:'Edge AI Daily 早报（12月20日）', s:'美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000…（来源：钛媒体）', u:'https://www.tmtpost.com/8246828.html'},
-    {c:'HOT', d:'2026-12-19T21:49', t:'Z-BlogPHP 官方 AI 开发技能公测', s:'现在用 AI 写代码的人越来越多。想给网站加个小功能，跟 AI 说几句，它就能给出一版代码。省事，但也有麻烦：AI 并不…（来源：OSCHINA）', u:'https://www.oschina.net/news/504405'},
-    {c:'MODEL', d:'2026-12-19T21:07', t:'zblogMCP 服务管家发布，让 AI 读懂你的网站', s:'MCP（Model Context Protocol）让 AI 客户端可以连接外部系统。开发者 @玄火 基于这一协议做了…（来源：OSCHINA）', u:'https://www.oschina.net/news/504404'},
-    {c:'INDUSTRY', d:'2026-12-19T18:09', t:'1年14万亿Token，TCL把AI落地的焦虑搞没了', s:'这条路没有捷径，却走得扎实、走得长远。（来源：钛媒体）', u:'https://www.tmtpost.com/8246373.html'},
-    {c:'HOT', d:'2026-12-19T17:23', t:'AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价', s:'三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量（来源：钛媒体）', u:'https://www.tmtpost.com/8245322.html'},
+    {c:'HOT', d:'2026-12-19T23:59', t:'清华数学系退学转码做3A，他带着1个亿逐梦游戏圈', s:'想成为死前发财的游戏界梵高。（来源：量子位）', u:'https://www.qbitai.com/2026/12/518011.html'},
+    {c:'MODEL', d:'2026-12-19T23:56', t:'绷，GPT-6.3 Astra学会汽修了，听声就能修。。。', s:'没拍到的东西，也能被AI猜出来了！（来源：量子位）', u:'https://www.qbitai.com/2026/12/518009.html'},
   ];
   const TIMELINE = [
+    ['12-20 14:34','XXL-AI v2.1.0 发布｜AI应用开发平台（多模态支持、性能增强、工具整合/Token压缩）'],
+    ['12-20 14:23','“不务正业”曾毓群：电池之外又造了一个千亿帝国'],
+    ['12-20 14:22','谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走'],
     ['12-20 13:37','美光单季净利472亿美元，HBM盈利为何不及普通内存'],
     ['12-20 13:10','Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对'],
     ['12-20 11:59','赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元'],
-    ['12-20 11:39','美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT'],
-    ['12-20 11:39','连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？'],
-    ['12-20 11:26','地平线余凯：智能驾驶与具身智能的回顾与思考'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:353237, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:340982, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:325267, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:353248, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:340988, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:325272, u:'https://github.com/affaan-m/ECC', new:false},
     {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242098, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209967, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:162913, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209972, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:162917, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159801, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148610, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131422, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127711, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148611, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131424, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127714, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
