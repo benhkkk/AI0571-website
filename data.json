@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-20T08:32:12",
+  "updated": "2026-12-20T09:01:39",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-20T08:33",
+      "t": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
+      "s": "OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/660.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-20T08:07",
@@ -49,13 +56,6 @@
       "t": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
       "s": "当地时间 2026 年 12 月 17 日，General Reasoning 公司发布了一款复古风格的 AI 聊天演示…（来源：IT之家）",
       "u": "https://www.ithome.com/1/044/638.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-20T06:49",
-      "t": "苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局",
-      "s": "苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：S…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/635.htm"
     },
     {
       "c": "HOT",
@@ -135,14 +135,18 @@
       "u": "https://www.tmtpost.com/8246516.html"
     },
     {
-      "c": "INDUSTRY",
-      "d": "2026-12-19T14:45",
-      "t": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
-      "s": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026…（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html"
+      "c": "MEDPHARMA",
+      "d": "2026-12-19T10:23",
+      "t": "AI制药融资+1!启明创投领投生鹜医药超亿元种子轮融资",
+      "s": "AI制药融资+1!启明创投领投生鹜医药超亿元种子轮融资（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7720835125436482048/"
     }
   ],
   "timeline": [
+    [
+      "12-20 08:33",
+      "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整"
+    ],
     [
       "12-20 08:07",
       "22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示"
@@ -162,10 +166,6 @@
     [
       "12-20 07:24",
       "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”"
-    ],
-    [
-      "12-20 07:11",
-      "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 353058,
+      "s": 353070,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340898,
+      "s": 340904,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 325155,
+      "s": 325162,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242067,
+      "s": 242068,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209896,
+      "s": 209904,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162841,
+      "s": 162846,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159776,
+      "s": 159779,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131367,
+      "s": 131371,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127669,
+      "s": 127668,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
