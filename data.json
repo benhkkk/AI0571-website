@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-20T09:01:39",
+  "updated": "2026-12-20T09:13:36",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-20T09:11",
+      "t": "Edge AI Daily 早报（12月20日）",
+      "s": "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000…（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8246828.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-20T08:33",
@@ -128,21 +135,18 @@
       "u": "https://www.qbitai.com/2026/12/517999.html"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-19T15:25",
-      "t": "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
-      "s": "（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利…（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8246516.html"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-19T10:23",
-      "t": "AI制药融资+1!启明创投领投生鹜医药超亿元种子轮融资",
-      "s": "AI制药融资+1!启明创投领投生鹜医药超亿元种子轮融资（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7720835125436482048/"
+      "c": "INDUSTRY",
+      "d": "2026-12-19T14:45",
+      "t": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+      "s": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html"
     }
   ],
   "timeline": [
+    [
+      "12-20 09:11",
+      "Edge AI Daily 早报（12月20日）"
+    ],
     [
       "12-20 08:33",
       "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整"
@@ -162,10 +166,6 @@
     [
       "12-20 07:28",
       "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”"
-    ],
-    [
-      "12-20 07:24",
-      "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 353070,
+      "s": 353073,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340904,
+      "s": 340906,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 325162,
+      "s": 325167,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242068,
+      "s": 242069,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209904,
+      "s": 209905,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162846,
+      "s": 162850,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159779,
+      "s": 159783,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131371,
+      "s": 131375,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127668,
+      "s": 127669,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
