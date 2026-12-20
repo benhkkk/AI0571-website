@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-20T08:07', t:'22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示', s:'据英国《卫报》报道，埃利奥特 · 卡伦德（Elliot Callender）已经在美国旧金山市中心一个繁忙的街角驻守了近…（来源：IT之家）', u:'https://www.ithome.com/1/044/652.htm'},
+    {c:'MODEL', d:'2026-12-20T07:48', t:'OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码', s:'OpenAI 迄今为止能力最强的 AI 模型才发布一周，人们就已经发现了一些令人不安的用途。从还原被碎纸机粉碎的文件，到…（来源：IT之家）', u:'https://www.ithome.com/1/044/649.htm'},
     {c:'MODEL', d:'2026-12-20T07:30', t:'美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元', s:'据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该…（来源：IT之家）', u:'https://www.ithome.com/1/044/646.htm'},
     {c:'MODEL', d:'2026-12-20T07:28', t:'Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”', s:'据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claud…（来源：IT之家）', u:'https://www.ithome.com/1/044/645.htm'},
     {c:'INDUSTRY', d:'2026-12-20T07:24', t:'谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”', s:'在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。如今…（来源：IT之家）', u:'https://www.ithome.com/1/044/643.htm'},
@@ -467,7 +469,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-20T06:49', t:'苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局', s:'苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：S…（来源：IT之家）', u:'https://www.ithome.com/1/044/635.htm'},
     {c:'HOT', d:'2026-12-19T23:59', t:'清华数学系退学转码做3A，他带着1个亿逐梦游戏圈', s:'想成为死前发财的游戏界梵高。（来源：量子位）', u:'https://www.qbitai.com/2026/12/518011.html'},
     {c:'MODEL', d:'2026-12-19T23:56', t:'绷，GPT-6.3 Astra学会汽修了，听声就能修。。。', s:'没拍到的东西，也能被AI猜出来了！（来源：量子位）', u:'https://www.qbitai.com/2026/12/518009.html'},
-    {c:'MODEL', d:'2026-12-19T22:50', t:'为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型', s:'Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址…（来源：IT之家）', u:'https://www.ithome.com/1/044/616.htm'},
     {c:'MODEL', d:'2026-12-19T21:07', t:'zblogMCP服务管家发布，让 AI 读懂你的网站', s:'MCP（Model Context Protocol）让 AI 客户端可以连接外部系统。开发者 @玄火 基于这一协议做了…（来源：OSCHINA）', u:'https://www.oschina.net/news/504404'},
     {c:'INDUSTRY', d:'2026-12-19T18:09', t:'1年14万亿Token，TCL把AI落地的焦虑搞没了', s:'这条路没有捷径，却走得扎实、走得长远。（来源：钛媒体）', u:'https://www.tmtpost.com/8246373.html'},
     {c:'HOT', d:'2026-12-19T17:23', t:'AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价', s:'三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量（来源：钛媒体）', u:'https://www.tmtpost.com/8245322.html'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-19T15:39', t:'A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元', s:'A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元（来源：量子位）', u:'https://www.qbitai.com/2026/12/517999.html'},
     {c:'MODEL', d:'2026-12-19T15:25', t:'【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；', s:'（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利…（来源：钛媒体）', u:'https://www.tmtpost.com/8246516.html'},
     {c:'INDUSTRY', d:'2026-12-19T14:45', t:'地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程', s:'12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html'},
-    {c:'MEDPHARMA', d:'2026-12-19T10:23', t:'AI制药融资+1!启明创投领投生鹜医药超亿元种子轮融资', s:'AI制药融资+1!启明创投领投生鹜医药超亿元种子轮融资（来源：头条医药AI）', u:'https://www.toutiao.com/article/7720835125436482048/'},
   ];
   const TIMELINE = [
+    ['12-20 08:07','22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示'],
+    ['12-20 07:48','OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码'],
     ['12-20 07:30','美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元'],
     ['12-20 07:28','Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”'],
     ['12-20 07:24','谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”'],
     ['12-20 07:11','AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾'],
-    ['12-20 07:07','对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相'],
-    ['12-20 06:49','苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:353050, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:340894, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:325147, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:353058, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:340898, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:325155, u:'https://github.com/affaan-m/ECC', new:false},
     {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242067, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209887, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:162834, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159771, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148586, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131363, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127666, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:209896, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:162841, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159776, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148587, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131367, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127669, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
