@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-20T10:02:42",
+  "updated": "2026-12-20T10:31:38",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-20T10:03",
+      "t": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+      "s": "据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/675.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-20T09:49",
@@ -14,13 +21,6 @@
       "t": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
       "s": "当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 G…（来源：IT之家）",
       "u": "https://www.ithome.com/1/044/671.htm"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-20T09:33",
-      "t": "揭牌运营!无锡AI制药又有新动作",
-      "s": "揭牌运营!无锡AI制药又有新动作（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7721193002496049707/"
     },
     {
       "c": "INDUSTRY",
@@ -63,13 +63,6 @@
       "t": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
       "s": "据路透社报道，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该…（来源：IT之家）",
       "u": "https://www.ithome.com/1/044/646.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-20T07:28",
-      "t": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
-      "s": "据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claud…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/645.htm"
     },
     {
       "c": "HOT",
@@ -140,9 +133,20 @@
       "t": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
       "s": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/517999.html"
+    },
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-19T14:45",
+      "t": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+      "s": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html"
     }
   ],
   "timeline": [
+    [
+      "12-20 10:03",
+      "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价"
+    ],
     [
       "12-20 09:49",
       "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品"
@@ -150,10 +154,6 @@
     [
       "12-20 09:35",
       "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI"
-    ],
-    [
-      "12-20 09:33",
-      "揭牌运营!无锡AI制药又有新动作"
     ],
     [
       "12-20 09:11",
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 353093,
+      "s": 353115,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340916,
+      "s": 340925,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 325181,
+      "s": 325188,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242075,
+      "s": 242077,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209916,
+      "s": 209920,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162859,
+      "s": 162867,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148590,
+      "s": 148592,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131386,
+      "s": 131389,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127674,
+      "s": 127676,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
