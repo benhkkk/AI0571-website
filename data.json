@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-20T12:02:15",
+  "updated": "2026-12-20T12:31:53",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-20T11:59",
+      "t": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
+      "s": "据 21 世纪经济报道今日报道，工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/694.htm"
+    },
+    {
+      "c": "FUNDING",
+      "d": "2026-12-20T11:39",
+      "t": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+      "s": "今年以来，美国为 AI 服务付费的家庭占比已增长一倍以上，其中超过三分之二的付费家庭使用 ChatGPT。知名风险投资机…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/691.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-20T11:39",
@@ -79,20 +93,6 @@
       "u": "https://www.ithome.com/1/044/664.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-20T08:33",
-      "t": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
-      "s": "OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/660.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-20T08:07",
-      "t": "22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示",
-      "s": "据英国《卫报》报道，埃利奥特 · 卡伦德（Elliot Callender）已经在美国旧金山市中心一个繁忙的街角驻守了近…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/652.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-19T23:59",
       "t": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-20 11:59",
+      "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元"
+    ],
+    [
+      "12-20 11:39",
+      "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT"
+    ],
+    [
       "12-20 11:39",
       "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？"
     ],
@@ -158,14 +166,6 @@
     [
       "12-20 11:04",
       "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用"
-    ],
-    [
-      "12-20 10:25",
-      "继黎曼猜想之后，OpenAI 称又攻克一道“千禧年大奖难题”"
-    ],
-    [
-      "12-20 10:03",
-      "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 353168,
+      "s": 353181,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 340950,
+      "s": 340954,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 325210,
+      "s": 325228,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242085,
+      "s": 242087,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 209942,
+      "s": 209949,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162890,
+      "s": 162895,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159788,
+      "s": 159789,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148597,
+      "s": 148599,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131401,
+      "s": 131407,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127683,
+      "s": 127687,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
