@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-20T17:02:17",
+  "updated": "2026-12-20T17:31:39",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-20T17:00",
+      "t": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+      "s": "五位重度用户的产品观察。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8246734.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-20T16:46",
       "t": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
       "s": "梁文锋把幻方量化挣钱的秘密“开源”了（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8246901.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-20T16:40",
+      "t": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持",
+      "s": "Grok Build 云端智能体功能近日迎来两项升级，新增 macOS 虚拟机及 Linux 嵌套虚拟化支持，进一步拓展…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/775.htm"
     },
     {
       "c": "MODEL",
@@ -126,26 +140,20 @@
       "t": "地平线余凯：智能驾驶与具身智能的回顾与思考",
       "s": "余凯：各位朋友，早上好！2026 年年末，我们天南地北的朋友相聚于此。此时北京寒风凛冽，江浙飘雪，深圳也稍有凉意——但相…（来源：雷锋网）",
       "u": "https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-20T11:18",
-      "t": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来",
-      "s": "余凯：今天，我的老朋友、比亚迪集团高级副总裁杨冬生也来到了现场。接下来，让我们以热烈的掌声欢迎杨总上台，聊一聊这些年的并…（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html"
-    },
-    {
-      "c": "INDUSTRY",
-      "d": "2026-12-20T11:15",
-      "t": "卖算力的地平线，开始反思算力崇拜了",
-      "s": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8246814.html"
     }
   ],
   "timeline": [
     [
+      "12-20 17:00",
+      "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？"
+    ],
+    [
       "12-20 16:46",
       "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末"
+    ],
+    [
+      "12-20 16:40",
+      "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持"
     ],
     [
       "12-20 15:09",
@@ -158,14 +166,6 @@
     [
       "12-20 14:56",
       "地平线余凯：闭幕致辞"
-    ],
-    [
-      "12-20 14:53",
-      "共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办"
-    ],
-    [
-      "12-20 14:49",
-      "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 353331,
+      "s": 353348,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 341029,
+      "s": 341042,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 325333,
+      "s": 325355,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242112,
+      "s": 242121,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210008,
+      "s": 210014,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 162948,
+      "s": 162959,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159814,
+      "s": 159816,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148620,
+      "s": 148622,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131449,
+      "s": 131460,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127735,
+      "s": 127740,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
