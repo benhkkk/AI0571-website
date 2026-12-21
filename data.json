@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-21T13:02:10",
+  "updated": "2026-12-21T13:31:43",
   "news": [
     {
-      "c": "FUNDING",
-      "d": "2026-12-21T12:15",
-      "t": "小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资",
-      "s": "据白鲸实验室今日报道，今年 11 月中旬，小米大模型 MiMo 被曝出正在谋求独立融资。报道援引一位长期关注科技行业的投…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/986.htm"
+      "c": "MEDPHARMA",
+      "d": "2026-12-21T13:29",
+      "t": "“十五五”医用配置证规划出台 AI制药验证进程提速，医药ETF...",
+      "s": "“十五五”医用配置证规划出台 AI制药验证进程提速，医药ETF...（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7721625262900216370/"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-21T13:02",
+      "t": "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话",
+      "s": "经过三年的努力，一名模组开发者宣布，他已经将《荒野大镖客：救赎》这款游戏所采用的 2010 年引擎的潜力发挥到了极致，如…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/044/992.htm"
     },
     {
       "c": "HOT",
@@ -21,13 +28,6 @@
       "t": "Anthropic 开源“类 Rust”新编程语言 Rattle，希望实现代码的端到端验证",
       "s": "先说一个已经发生的事，它比任何技术名词都更能解释 Rattle 为什么存在。 11 月 25 日，Anthropic 工…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504419/anthropics-rattle"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-21T11:59",
-      "t": "港股AI制药涨幅持续扩大 晶泰控股涨近13%",
-      "s": "港股AI制药涨幅持续扩大 晶泰控股涨近13%（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7721601907059343891/"
     },
     {
       "c": "MODEL",
@@ -93,6 +93,13 @@
       "u": "https://www.tmtpost.com/8247606.html"
     },
     {
+      "c": "MEDPHARMA",
+      "d": "2026-12-21T10:38",
+      "t": "AI制药扩产消息发酵，港股医疗ETF永赢(159366)跟踪指数覆盖A...",
+      "s": "AI制药扩产消息发酵，港股医疗ETF永赢(159366)跟踪指数覆盖A...（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7721581045128233515/"
+    },
+    {
       "c": "INDUSTRY",
       "d": "2026-12-21T10:21",
       "t": "解读丨从数字世界到物理世界，手机AI还差多远？",
@@ -133,19 +140,16 @@
       "t": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU",
       "s": "博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行…（来源：IT之家）",
       "u": "https://www.ithome.com/1/044/884.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-21T09:20",
-      "t": "劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元",
-      "s": "据湖北日报报道，12 月 17 日，湖北劲牌公司内部公布了一项总体安排 —— 自 2027 年 1 月 1 日起，全公司…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/883.htm"
     }
   ],
   "timeline": [
     [
-      "12-21 12:15",
-      "小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资"
+      "12-21 13:29",
+      "“十五五”医用配置证规划出台 AI制药验证进程提速，医药ETF..."
+    ],
+    [
+      "12-21 13:02",
+      "玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话"
     ],
     [
       "12-21 12:08",
@@ -154,10 +158,6 @@
     [
       "12-21 12:05",
       "Anthropic 开源“类 Rust”新编程语言 Rattle，希望实现代码的端到端验证"
-    ],
-    [
-      "12-21 11:59",
-      "港股AI制药涨幅持续扩大 晶泰控股涨近13%"
     ],
     [
       "12-21 11:50",
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 353990,
+      "s": 354003,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 341402,
+      "s": 341413,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 325836,
+      "s": 325846,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242264,
+      "s": 242269,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210307,
+      "s": 210314,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 163287,
+      "s": 163294,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159921,
+      "s": 159924,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131757,
+      "s": 131763,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127896,
+      "s": 127902,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
