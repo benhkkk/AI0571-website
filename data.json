@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-21T15:02:30",
+  "updated": "2026-12-21T15:31:53",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-21T15:10",
+      "t": "AI办公，穿墙而来",
+      "s": "FORCE 2026大会观察手记。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8247247.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-21T14:55",
@@ -49,6 +56,13 @@
       "t": "海内外AI制药催化不断!港股医疗ETF永赢(159366)跟踪指数午后...",
       "s": "海内外AI制药催化不断!港股医疗ETF永赢(159366)跟踪指数午后...（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7721635144703984182/"
+    },
+    {
+      "c": "MEDPHARMA",
+      "d": "2026-12-21T13:51",
+      "t": "AI制药概念涨幅持续扩大，皓元医药涨20%，科创医药ETF华夏(5...",
+      "s": "AI制药概念涨幅持续扩大，皓元医药涨20%，科创医药ETF华夏(5...（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7721630760893858314/"
     },
     {
       "c": "MODEL",
@@ -109,13 +123,6 @@
     {
       "c": "MEDPHARMA",
       "d": "2026-12-21T11:09",
-      "t": "AI制药概念活跃，湿实验验证需求重新吸引市场关注",
-      "s": "AI制药概念活跃，湿实验验证需求重新吸引市场关注（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7721589118437835299/"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-21T11:09",
       "t": "AI制药概念持续活跃，港股通医疗冲击4连涨",
       "s": "AI制药概念持续活跃，港股通医疗冲击4连涨（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7721589116709732899/"
@@ -133,16 +140,13 @@
       "t": "GFlow v1.5.0 发布：Go生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
       "s": "AI 先审 · 人再签 · 签完自动办 —— 轻量级、极易扩展、国产数据库开箱即用的新一代中国式审批工作流平台 一、平台…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504417"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-21T11:02",
-      "t": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
-      "s": "一名独立游戏开发者表示，自己花费 5 年多时间打造的赛车游戏，被人利用 ChatGPT 仅用约 20 分钟就仿制了出来…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/044/927.htm"
     }
   ],
   "timeline": [
+    [
+      "12-21 15:10",
+      "AI办公，穿墙而来"
+    ],
     [
       "12-21 14:55",
       "程序员集体掀桌，“拒绝Claude”一天破万星"
@@ -162,10 +166,6 @@
     [
       "12-21 14:25",
       "AI制药概念走向实验验证，港股通医疗ETF易方达(520850)标的..."
-    ],
-    [
-      "12-21 14:19",
-      "停工前夕出事：消息称 Nscale 为 Anthropic 建设的数据中心发生局部结构倒塌事故"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 354056,
+      "s": 354075,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 341448,
+      "s": 341466,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 325874,
+      "s": 325888,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242278,
+      "s": 242281,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210332,
+      "s": 210341,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 163319,
+      "s": 163328,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159939,
+      "s": 159943,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148731,
+      "s": 148732,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131786,
+      "s": 131801,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127913,
+      "s": 127916,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }

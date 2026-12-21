@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'INDUSTRY', d:'2026-12-21T15:10', t:'AI办公，穿墙而来', s:'FORCE 2026大会观察手记。（来源：钛媒体）', u:'https://www.tmtpost.com/8247247.html'},
     {c:'MODEL', d:'2026-12-21T14:55', t:'程序员集体掀桌，“拒绝Claude”一天破万星', s:'我的代码，全世界都能免费用，唯独Anthropic不行。（来源：钛媒体）', u:'https://www.tmtpost.com/8247824.html'},
     {c:'HOT', d:'2026-12-21T14:55', t:'做会议纪要的AI，为何成了公司的赛博史官？', s:'是新同事还是空降管理员。（来源：钛媒体）', u:'https://www.tmtpost.com/8247828.html'},
     {c:'HOT', d:'2026-12-21T14:55', t:'当保险公司开始给机器人算账', s:'一台机器人摔倒，中国保险公司赔了5976.87元。日本的新保险方案甚至考虑了机器人受损后，企业为维持工作而支出的替代人工…（来源：钛媒体）', u:'https://www.tmtpost.com/8247793.html'},
@@ -466,6 +467,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MEDPHARMA', d:'2026-12-21T14:25', t:'AI制药概念走向实验验证，港股通医疗ETF易方达(520850)标的...', s:'AI制药概念走向实验验证，港股通医疗ETF易方达(520850)标的...（来源：头条医药AI）', u:'https://www.toutiao.com/article/7721639525336662528/'},
     {c:'FUNDING', d:'2026-12-21T14:19', t:'停工前夕出事：消息称 Nscale 为 Anthropic 建设的数据中心发生局部结构倒塌事故', s:'据英国《金融时报》当地时间周一援引知情人士的消息报道，英伟达投资的 AI 基础设施公司 Nscale 正在美国西弗吉尼亚…（来源：IT之家）', u:'https://www.ithome.com/1/045/010.htm'},
     {c:'MEDPHARMA', d:'2026-12-21T14:08', t:'海内外AI制药催化不断!港股医疗ETF永赢(159366)跟踪指数午后...', s:'海内外AI制药催化不断!港股医疗ETF永赢(159366)跟踪指数午后...（来源：头条医药AI）', u:'https://www.toutiao.com/article/7721635144703984182/'},
+    {c:'MEDPHARMA', d:'2026-12-21T13:51', t:'AI制药概念涨幅持续扩大，皓元医药涨20%，科创医药ETF华夏(5...', s:'AI制药概念涨幅持续扩大，皓元医药涨20%，科创医药ETF华夏(5...（来源：头条医药AI）', u:'https://www.toutiao.com/article/7721630760893858314/'},
     {c:'MODEL', d:'2026-12-21T13:40', t:'打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能', s:'美团宣布推出全新“小美”App，其号称是美团基于 Personal Agent（个人智能体）架构全新打造的个人助理，具备…（来源：IT之家）', u:'https://www.ithome.com/1/044/998.htm'},
     {c:'MODEL', d:'2026-12-21T13:37', t:'qOntology 开源本体工程平台 v1.1.7 版本更新：升级 AI 辅助建模能力，新增知识图谱抽取消息提醒', s:'qOntology 本体工程平台 v1.1.7 正式发布。 本次版本围绕 AI 辅助建模、智能问答和项目版本管理进行优化…（来源：OSCHINA）', u:'https://www.oschina.net/news/504423'},
     {c:'HOT', d:'2026-12-21T13:02', t:'玩家耗时三年打造《荒野大镖客：救赎》高清重制 Mod：4K 材质、动态天气、AI 新增剧情对话', s:'经过三年的努力，一名模组开发者宣布，他已经将《荒野大镖客：救赎》这款游戏所采用的 2010 年引擎的潜力发挥到了极致，如…（来源：IT之家）', u:'https://www.ithome.com/1/044/992.htm'},
@@ -474,31 +476,29 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-21T11:50', t:'谷歌和OpenAI，抢的是还没读的那封邮件', s:'谷歌手里有原件，ChatGPT手里可能有前因后果。（来源：钛媒体）', u:'https://www.tmtpost.com/8247716.html'},
     {c:'MEDPHARMA', d:'2026-12-21T11:28', t:'逻辑重构，AI制药进入“对账期”', s:'逻辑重构，AI制药进入“对账期”（来源：头条医药AI）', u:'https://www.toutiao.com/article/7721593978101039616/'},
     {c:'MODEL', d:'2026-12-21T11:14', t:'Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%', s:'Anthropic 旗下开发工具包 Bun 于 12 月 18 日发布 1.5 版，新增提前编译（AOT）功能。Bun …（来源：IT之家）', u:'https://www.ithome.com/1/044/931.htm'},
-    {c:'MEDPHARMA', d:'2026-12-21T11:09', t:'AI制药概念活跃，湿实验验证需求重新吸引市场关注', s:'AI制药概念活跃，湿实验验证需求重新吸引市场关注（来源：头条医药AI）', u:'https://www.toutiao.com/article/7721589118437835299/'},
     {c:'MEDPHARMA', d:'2026-12-21T11:09', t:'AI制药概念持续活跃，港股通医疗冲击4连涨', s:'AI制药概念持续活跃，港股通医疗冲击4连涨（来源：头条医药AI）', u:'https://www.toutiao.com/article/7721589116709732899/'},
     {c:'HOT', d:'2026-12-21T11:08', t:'字节腾讯阿里重启烧钱大战：AI办公投放每月狂砸两亿', s:'大厂烧钱战场从C端换到AI办公。（来源：钛媒体）', u:'https://www.tmtpost.com/8247609.html'},
     {c:'MODEL', d:'2026-12-21T11:07', t:'GFlow v1.5.0 发布：Go生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台', s:'AI 先审 · 人再签 · 签完自动办 —— 轻量级、极易扩展、国产数据库开箱即用的新一代中国式审批工作流平台 一、平台…（来源：OSCHINA）', u:'https://www.oschina.net/news/504417'},
-    {c:'MODEL', d:'2026-12-21T11:02', t:'耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业', s:'一名独立游戏开发者表示，自己花费 5 年多时间打造的赛车游戏，被人利用 ChatGPT 仅用约 20 分钟就仿制了出来…（来源：IT之家）', u:'https://www.ithome.com/1/044/927.htm'},
   ];
   const TIMELINE = [
+    ['12-21 15:10','AI办公，穿墙而来'],
     ['12-21 14:55','程序员集体掀桌，“拒绝Claude”一天破万星'],
     ['12-21 14:55','做会议纪要的AI，为何成了公司的赛博史官？'],
     ['12-21 14:55','当保险公司开始给机器人算账'],
     ['12-21 14:44','曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合'],
     ['12-21 14:25','AI制药概念走向实验验证，港股通医疗ETF易方达(520850)标的...'],
-    ['12-21 14:19','停工前夕出事：消息称 Nscale 为 Anthropic 建设的数据中心发生局部结构倒塌事故'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:354056, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:341448, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:325874, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242278, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:210332, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:163319, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159939, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148731, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131786, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127913, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:354075, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:341466, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:325888, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242281, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:210341, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:163328, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159943, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148732, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131801, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127916, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
