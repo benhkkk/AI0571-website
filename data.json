@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T03:02:56",
+  "updated": "2026-12-22T03:32:00",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-22T02:42",
+      "t": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "s": "“把AI当外挂换不来生产力”（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/518444.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-22T02:26",
+      "t": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "s": "聚焦物理世界感知和本体控制（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/518393.html"
+    },
     {
       "c": "HOT",
       "d": "2026-12-22T01:07",
@@ -100,6 +114,13 @@
       "u": "https://www.oschina.net/news/504439/openai-gpt-live-1-2"
     },
     {
+      "c": "HOT",
+      "d": "2026-12-21T18:55",
+      "t": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "s": "不懂专业编程，也能用代码拍出商业级广告和CG感大片（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/518369.html"
+    },
+    {
       "c": "MODEL",
       "d": "2026-12-21T18:49",
       "t": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
@@ -114,35 +135,22 @@
       "u": "https://www.tmtpost.com/8239087.html"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-21T18:27",
-      "t": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
-      "s": "杨植麟的战略转向。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8247588.html"
-    },
-    {
       "c": "MODEL",
-      "d": "2026-12-21T18:27",
-      "t": "低价大模型，正在吃掉批量任务市场",
-      "s": "不再比拼 “最强”：低价长上下文模型重塑企业 AI 采购逻辑。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8247605.html"
-    },
-    {
-      "c": "INDUSTRY",
-      "d": "2026-12-21T18:27",
-      "t": "当初爱奇艺如果选择猥琐发育会怎样",
-      "s": "文章设想爱奇艺若更早布局免费短剧，或许能争取用户时间与内容供给。AI能降低制作成本，但平台的分发能力、版权合作和观众入口…（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8247822.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-21T18:24",
-      "t": "Apache Doris 4.2 正式发布：全面增强 AI 搜索、Agent 可观测性与湖仓分析能力",
-      "s": "Apache Doris 4.2.0 正式发布。面向 AI 搜索、Agent 可观测性、多模态湖仓与实时分析场景，Apa…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504437"
+      "d": "2026-12-21T18:35",
+      "t": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "s": "一场实操、六场分享，全景透视大模型高性能推理（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/518337.html"
     }
   ],
   "timeline": [
+    [
+      "12-22 02:42",
+      "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027"
+    ],
+    [
+      "12-22 02:26",
+      "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了"
+    ],
     [
       "12-22 01:07",
       "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子"
@@ -158,14 +166,6 @@
     [
       "12-21 23:16",
       "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据"
-    ],
-    [
-      "12-21 22:37",
-      "科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求"
-    ],
-    [
-      "12-21 22:37",
-      "OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 354518,
+      "s": 354530,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 341752,
+      "s": 341754,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 326189,
+      "s": 326197,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242408,
+      "s": 242411,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210518,
+      "s": 210524,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 163535,
+      "s": 163543,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160015,
+      "s": 160016,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148787,
+      "s": 148788,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 132011,
+      "s": 132017,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128037,
+      "s": 128040,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
