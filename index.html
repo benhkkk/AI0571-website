@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-21T19:44', t:'英特尔 CEO 陈立武：单一客户已承诺采购近 22 亿美元 Crescent Island GPU', s:'据科技媒体 Wccftech 今天报道，英特尔近期披露下一代 Crescent Island GPU 的详细信息，该系列…（来源：IT之家）', u:'https://www.ithome.com/1/045/326.htm'},
+    {c:'MODEL', d:'2026-12-21T19:26', t:'谷歌确认：AI 编程平台 Antigravity 将推出手机版', s:'谷歌 Antigravity 负责人瓦伦 · 莫汉（Varun Mohan）近日在 X 平台表示，他们已经向所有 Ant…（来源：IT之家）', u:'https://www.ithome.com/1/045/302.htm'},
     {c:'HOT', d:'2026-12-21T19:08', t:'鸿海 52 年历史首度参加 CES，2027 年双展位秀 AI、机器人、电动交通', s:'鸿海 (Hong Hai, Foxconn) 今日宣布明年将在企业成立 52 年来首次出席 CES 消费电子展，并在拉斯…（来源：IT之家）', u:'https://www.ithome.com/1/045/299.htm'},
     {c:'MODEL', d:'2026-12-21T19:03', t:'GPT-Live-1.2 上线：支持全双工视频，能同时听、说、看的全新语音模型', s:'上一代语音模型做到的是「边听边说」，GPT-Live-1.2 把这件事升级到了「边听、边说、边看」——摄像头一直开着，G…（来源：OSCHINA）', u:'https://www.oschina.net/news/504439/openai-gpt-live-1-2'},
     {c:'MODEL', d:'2026-12-21T18:49', t:'只会生成逼真画面不算世界模型，智象提出Agentic World Model', s:'数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。（来源：钛媒体）', u:'https://www.tmtpost.com/8248224.html'},
@@ -472,33 +474,31 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-21T18:17', t:'让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界', s:'AI 正在让越来越多人有能力参与三维世界的创造#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容…（来源：爱范儿）', u:'https://www.ifanr.com/1703201?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-21T17:48', t:'DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token', s:'OpenRouter 最新测算显示，12 月 14 日至 12 月 20 日（上周）全球 AI 大模型总调用量 308 …（来源：IT之家）', u:'https://www.ithome.com/1/045/217.htm'},
     {c:'MEDPHARMA', d:'2026-12-21T17:37', t:'Claude 提出了数万条生物学猜想，Anthropic 悬赏一亿美元征集验证', s:'三颗一组，是生物学最基础的规则之一 ——DNA 上的三个字母编码一个氨基酸，这就是遗传密码。现在有人提出，可能有生物在读…（来源：OSCHINA）', u:'https://www.oschina.net/news/504432/anthropic-conjectures'},
-    {c:'MODEL', d:'2026-12-21T17:20', t:'一场周六的算力会议后，Gemini 三位技术负责人都走了', s:'谁掌握算力，谁就掌握谷歌 AI？ 作者丨刘昱 编辑丨岑峰 今年早些时候的一个周六上午，谷歌联合创始人谢尔盖·布林（Ser…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html'},
     {c:'MODEL', d:'2026-12-21T17:15', t:'三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，升级 Android 17 与盖乐世 AI 新功能', s:'三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，本次升级带来盖乐世 AI、效率提升与多任务…（来源：IT之家）', u:'https://www.ithome.com/1/045/195.htm'},
     {c:'MODEL', d:'2026-12-21T17:13', t:'小冰之父李笛新作实测：4B 端侧模型搭多智能体 Harness，30 日留存跑出 40%+', s:'十多年前把微软“小冰”拉进微信群的那群人，现在正把一整套“人与 AI”共生的社会装进手机里。这一次，以小团子之名。由“小…（来源：IT之家）', u:'https://www.ithome.com/1/045/194.htm'},
     {c:'MODEL', d:'2026-12-21T17:09', t:'OpenAI Tibo 称 GPT-6.3 Astra 需求增长速度前所未见，否认模型“降智”', s:'OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）在 X 平台发文称…（来源：IT之家）', u:'https://www.ithome.com/1/045/193.htm'},
-    {c:'MODEL', d:'2026-12-21T17:08', t:'GPT-6.3 Astra，快被网友玩成「物理外挂」了', s:'能破微信聊天马赛克？用 Ultra 试了一次成功一次失败。 作者丨刘昱 编辑丨岑峰 GPT-6.3 Astra 最近让网…（来源：雷锋网）', u:'https://www.leiphone.com/category/ai/c3giwNIT7JwV1sCL.html'},
-    {c:'MODEL', d:'2026-12-21T17:07', t:'消息称日本政府拟为先进芯片、模型“国家队”编列约 1.9 万亿日元 2027 财年支持预算', s:'日本媒体《读卖新闻》当地时间 19 日报道称，日本政府计划在其 2027 财年预算草案中为先进芯片制造商 Rapidus…（来源：IT之家）', u:'https://www.ithome.com/1/045/190.htm'},
     {c:'MODEL', d:'2026-12-21T17:04', t:'Agent驶入生产深水区，火山引擎建成“新码头”', s:'1956年的集装箱革命，正在中国企业级Agent重演。（来源：钛媒体）', u:'https://www.tmtpost.com/8247591.html'},
+    {c:'MODEL', d:'2026-12-21T16:26', t:'模型是概率性、工厂要确定性，工业AI不能只靠“会说话”的模型', s:'当中国开源模型们进入全球工业AI生态时，卡住工业创新加速的仍是数据难题。（来源：钛媒体）', u:'https://www.tmtpost.com/8247725.html'},
   ];
   const TIMELINE = [
+    ['12-21 19:44','英特尔 CEO 陈立武：单一客户已承诺采购近 22 亿美元 Crescent Island GPU'],
+    ['12-21 19:26','谷歌确认：AI 编程平台 Antigravity 将推出手机版'],
     ['12-21 19:08','鸿海 52 年历史首度参加 CES，2027 年双展位秀 AI、机器人、电动交通'],
     ['12-21 19:03','GPT-Live-1.2 上线：支持全双工视频，能同时听、说、看的全新语音模型'],
     ['12-21 18:49','只会生成逼真画面不算世界模型，智象提出Agentic World Model'],
     ['12-21 18:49','3130万亿Token之后，失衡的账本与换轨的底座'],
-    ['12-21 18:28','蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份'],
-    ['12-21 18:27','Kimi K3退场、Flash接棒，月之暗面的新取舍？'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:354251, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:341553, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:325980, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242325, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:210403, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:163409, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159966, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148748, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131879, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127971, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:354267, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:341569, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:325997, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242330, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:210410, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:163413, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159971, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148749, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131883, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127974, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
