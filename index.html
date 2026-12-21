@@ -459,6 +459,10 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-21T09:30', t:'AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用', s:'今年，印度占星类应用迎来爆发式增长，下载量首次超过约会类应用。随着线上算命日益流行，占星也成为人工智能走进消费者日常生活…（来源：IT之家）', u:'https://www.ithome.com/1/044/885.htm'},
+    {c:'MODEL', d:'2026-12-21T09:29', t:'具身寒冬“画饼”指南', s:'大模型来了，旧故事失灵了。（来源：钛媒体）', u:'https://www.tmtpost.com/8247348.html'},
+    {c:'MODEL', d:'2026-12-21T09:26', t:'诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU', s:'博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行…（来源：IT之家）', u:'https://www.ithome.com/1/044/884.htm'},
+    {c:'HOT', d:'2026-12-21T09:20', t:'劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元', s:'据湖北日报报道，12 月 17 日，湖北劲牌公司内部公布了一项总体安排 —— 自 2027 年 1 月 1 日起，全公司…（来源：IT之家）', u:'https://www.ithome.com/1/044/883.htm'},
     {c:'MODEL', d:'2026-12-21T09:18', t:'OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施', s:'OpenAI 当地时间上周日表示，在旗下 AI 智能体开始自行设定并追求目标、绕过部分安全措施和隔离机制后，公司已叫停一…（来源：IT之家）', u:'https://www.ithome.com/1/044/881.htm'},
     {c:'MODEL', d:'2026-12-21T09:03', t:'大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%', s:'尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美…（来源：IT之家）', u:'https://www.ithome.com/1/044/876.htm'},
     {c:'HOT', d:'2026-12-21T09:03', t:'太空电话打通！首颗“雄安造”卫星圆满完成“天基智算载荷 1.0”在轨测试，还能与星载 AI 短信对话', s:'鸿擎科技（北京蓝箭鸿擎科技有限公司）今日宣布，近日，由其自主研发的首颗“雄安造”卫星 ——“雄安一号”（鸿鹄 03 星）…（来源：IT之家）', u:'https://www.ithome.com/1/044/875.htm'},
@@ -467,9 +471,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'FUNDING', d:'2026-12-21T08:39', t:'早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼', s:'· 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 · OpenAI 融资谈判承压，贷款机构要求把期限从 5 年…（来源：爱范儿）', u:'https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'INDUSTRY', d:'2026-12-21T08:34', t:'Edge AI Daily 早报（12月21日）', s:'美国参议院推进芯片出口管制并纳入AI Overwatch等法案文本，英伟达面临结构性政策风险；Anthropic限制外部…（来源：钛媒体）', u:'https://www.tmtpost.com/8247253.html'},
     {c:'HOT', d:'2026-12-21T08:33', t:'AI走入真实场景，蚂蚁再答信任命题', s:'要让AI真正服务于人，仅有强大的智能还不够，还要做到可信、可控、可解释。（来源：钛媒体）', u:'https://www.tmtpost.com/8247320.html'},
-    {c:'MODEL', d:'2026-12-21T08:21', t:'马斯克解释 Grok Bot 如何利用用户数据：重在收集失败案例', s:'当地时间 12 月 20 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，进一步解释了 AI 智能体 …（来源：IT之家）', u:'https://www.ithome.com/1/044/865.htm'},
-    {c:'MODEL', d:'2026-12-21T07:21', t:'微软 CEO 纳德拉：前沿 AI 模型应优先供给网络安全防御人员使用，且按成本价提供', s:'微软首席执行官萨提亚 · 纳德拉（Satya Nadella）呼吁，让网络安全防御人员优先使用最先进的人工智能技术，并降…（来源：IT之家）', u:'https://www.ithome.com/1/044/851.htm'},
-    {c:'MODEL', d:'2026-12-21T07:11', t:'一边大力拥抱 AI、一边禁止用自家游戏训练 AI，Epic 被玩家质疑“双标”', s:'Epic Games 已开始陆续向用户发送电子邮件，通知他们新版服务条款将于明年 1 月生效。新条款将适用于旗下所有游戏…（来源：IT之家）', u:'https://www.ithome.com/1/044/848.htm'},
     {c:'MODEL', d:'2026-12-20T21:21', t:'端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027', s:'模型与硬件的协同边界，正在被重新定义（来源：量子位）', u:'https://www.qbitai.com/2026/12/518200.html'},
     {c:'MODEL', d:'2026-12-20T21:10', t:'华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！', s:'从算得更少转向硬件代价最小（来源：量子位）', u:'https://www.qbitai.com/2026/12/518186.html'},
     {c:'MODEL', d:'2026-12-20T20:53', t:'乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车', s:'俄罗斯方块专治顶级AI（来源：量子位）', u:'https://www.qbitai.com/2026/12/518072.html'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-20T19:12', t:'北京市首个人工智能安全产业园在朝阳开园', s:'12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。园区由中关…（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html'},
     {c:'HOT', d:'2026-12-20T18:13', t:'当AI不再稀缺，什么才是最值钱的资源？', s:'当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。（来源：钛媒体）', u:'https://www.tmtpost.com/8247069.html'},
     {c:'MODEL', d:'2026-12-20T17:23', t:'多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027', s:'科学大模型正在突破人类感知极限（来源：量子位）', u:'https://www.qbitai.com/2026/12/518027.html'},
-    {c:'HOT', d:'2026-12-20T17:19', t:'4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手', s:'一方客厅养一方机器人，专治买完吃灰（来源：量子位）', u:'https://www.qbitai.com/2026/12/518025.html'},
   ];
   const TIMELINE = [
+    ['12-21 09:30','AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用'],
+    ['12-21 09:29','具身寒冬“画饼”指南'],
+    ['12-21 09:26','诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU'],
+    ['12-21 09:20','劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元'],
     ['12-21 09:18','OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施'],
     ['12-21 09:03','大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%'],
-    ['12-21 09:03','太空电话打通！首颗“雄安造”卫星圆满完成“天基智算载荷 1.0”在轨测试，还能与星载 AI 短信对话'],
-    ['12-21 09:00','钉钉创始人陈航（无招）成立新公司“水簇分子”，经营范围含 AI 软件开发等'],
-    ['12-21 08:41','贾跃亭透露汽车业务及资产出售进展良好，宣布 FFR 将参展 CES 发布教育大脑、ProToken 等'],
-    ['12-21 08:39','早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:353868, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:341337, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:325795, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242238, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:210261, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:163238, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159903, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148700, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131709, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127867, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:353889, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:341350, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:325801, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242237, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:210269, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:163248, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:159906, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148702, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:131712, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:127870, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
