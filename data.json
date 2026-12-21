@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-21T21:32:28",
+  "updated": "2026-12-21T22:03:19",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-21T21:42",
+      "t": "同德时隔 17 年再度推出 AMD 平台产品，搭载锐龙 AI Max+ 395 的迷你主机亮相",
+      "s": "据外媒 VideoCardz 今天报道，同德近日推出三款 AMD 迷你主机，其中两款搭载了锐龙 AI Max+ 395 …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/045/387.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-21T21:24",
@@ -58,13 +65,6 @@
       "u": "https://www.oschina.net/news/504439/openai-gpt-live-1-2"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-21T18:55",
-      "t": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
-      "s": "不懂专业编程，也能用代码拍出商业级广告和CG感大片（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/518369.html"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-21T18:49",
       "t": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
@@ -77,13 +77,6 @@
       "t": "3130万亿Token之后，失衡的账本与换轨的底座",
       "s": "在这场剧烈的重定价里，资本对单纯的用户与故事失去耐心，行业正被迫从单一模型竞赛，强行换轨向大厂全栈算力、不挑卡的极端工程…（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8239087.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-21T18:35",
-      "t": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-      "s": "一场实操、六场分享，全景透视大模型高性能推理（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/518337.html"
     },
     {
       "c": "MEDPHARMA",
@@ -140,9 +133,20 @@
       "t": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
       "s": "OpenRouter 最新测算显示，12 月 14 日至 12 月 20 日（上周）全球 AI 大模型总调用量 308 …（来源：IT之家）",
       "u": "https://www.ithome.com/1/045/217.htm"
+    },
+    {
+      "c": "MEDPHARMA",
+      "d": "2026-12-21T17:37",
+      "t": "Claude 提出了数万条生物学猜想，Anthropic 悬赏一亿美元征集验证",
+      "s": "三颗一组，是生物学最基础的规则之一 ——DNA 上的三个字母编码一个氨基酸，这就是遗传密码。现在有人提出，可能有生物在读…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504432/anthropic-conjectures"
     }
   ],
   "timeline": [
+    [
+      "12-21 21:42",
+      "同德时隔 17 年再度推出 AMD 平台产品，搭载锐龙 AI Max+ 395 的迷你主机亮相"
+    ],
     [
       "12-21 21:24",
       "号称“日本国内自研最高水准”，Third Intelligence 推出 edama-petit-0.1 模型"
@@ -162,10 +166,6 @@
     [
       "12-21 19:15",
       "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体"
-    ],
-    [
-      "12-21 19:11",
-      "九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 354330,
+      "s": 354349,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 341601,
+      "s": 341609,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 326042,
+      "s": 326057,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242353,
+      "s": 242360,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210428,
+      "s": 210432,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 163436,
+      "s": 163448,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159979,
+      "s": 159982,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148755,
+      "s": 148759,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131912,
+      "s": 131928,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127986,
+      "s": 127993,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
