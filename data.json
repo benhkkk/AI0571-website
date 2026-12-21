@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-21T10:31:33",
+  "updated": "2026-12-21T11:01:37",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-21T11:01",
+      "t": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人",
+      "s": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 …（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-21T10:54",
+      "t": "纳德拉发长文警告：AI正在向全世界征收一笔永久性的税",
+      "s": "AI攻防催生“永久税”，纳德拉提议改革安全AI计费。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8247593.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-21T10:44",
+      "t": "通用大模型吞噬一切，这次轮到世界模型了",
+      "s": "每一个处在产业黄昏的人，都曾相信自己不可替代。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8247606.html"
+    },
     {
       "c": "HOT",
       "d": "2026-12-21T09:36",
@@ -114,35 +135,26 @@
       "u": "https://www.qbitai.com/2026/12/518024.html"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-20T19:38",
-      "t": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人",
-      "s": "十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断…（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-20T19:12",
-      "t": "北京市首个人工智能安全产业园在朝阳开园",
-      "s": "12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。园区由中关…（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-20T18:13",
       "t": "当AI不再稀缺，什么才是最值钱的资源？",
       "s": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8247069.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-20T17:23",
-      "t": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "s": "科学大模型正在突破人类感知极限（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/518027.html"
     }
   ],
   "timeline": [
+    [
+      "12-21 11:01",
+      "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人"
+    ],
+    [
+      "12-21 10:54",
+      "纳德拉发长文警告：AI正在向全世界征收一笔永久性的税"
+    ],
+    [
+      "12-21 10:44",
+      "通用大模型吞噬一切，这次轮到世界模型了"
+    ],
     [
       "12-21 09:36",
       "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券"
@@ -154,18 +166,6 @@
     [
       "12-21 09:29",
       "具身寒冬“画饼”指南"
-    ],
-    [
-      "12-21 09:26",
-      "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU"
-    ],
-    [
-      "12-21 09:20",
-      "劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元"
-    ],
-    [
-      "12-21 09:18",
-      "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 353908,
+      "s": 353930,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 341362,
+      "s": 341373,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 325804,
+      "s": 325812,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242242,
+      "s": 242244,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210279,
+      "s": 210285,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 163255,
+      "s": 163262,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 159911,
+      "s": 159913,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148707,
+      "s": 148709,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 131721,
+      "s": 131731,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 127875,
+      "s": 127876,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
