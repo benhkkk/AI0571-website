@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T00:02:17",
+  "updated": "2026-12-23T00:31:48",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-22T23:57",
+      "t": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
+      "s": "今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。有用户咨询…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/045/997.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-22T23:48",
+      "t": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
+      "s": "12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。这是无锡首个搭载该…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/045/995.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-22T23:29",
@@ -80,13 +94,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-22T19:45",
-      "t": "谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时",
-      "s": "谷歌旗下 AI 助手 Gemini 也已经开始区分忙时和闲时。有网友晒出 Gemini 客户端弹窗截图，显示其正在测试限…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/045/916.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-22T19:40",
       "t": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
       "s": "WALL-B具身通用模型撑起复杂任务（来源：量子位）",
@@ -105,13 +112,6 @@
       "t": "离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉",
       "s": "要闻提示1.买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限”2.DeepSeek …（来源：雷锋网）",
       "u": "https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-22T19:15",
-      "t": "豆包工作接入 Kimi K3.2 Flash 模型，面向高频任务场景",
-      "s": "豆包工作今日宣布接入 Kimi 最新模型 Kimi K3.2 Flash。据介绍，Kimi K3.2 Flash 面向高…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/045/910.htm"
     },
     {
       "c": "INDUSTRY",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-22 23:57",
+      "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款"
+    ],
+    [
+      "12-22 23:48",
+      "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证"
+    ],
+    [
       "12-22 23:29",
       "AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元"
     ],
@@ -158,14 +166,6 @@
     [
       "12-22 22:06",
       "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”"
-    ],
-    [
-      "12-22 21:56",
-      "巴克莱调查：73% 投资者预计 AI 资本支出将在未来两年内见顶"
-    ],
-    [
-      "12-22 21:42",
-      "摩根大通近两年来首次下调全球 CoWoS 需求预期，英伟达 Rubin 芯片放量不及预期"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 355245,
+      "s": 355261,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 342204,
+      "s": 342215,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 326659,
+      "s": 326669,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242623,
+      "s": 242628,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210810,
+      "s": 210814,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 163863,
+      "s": 163875,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160107,
+      "s": 160110,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148894,
+      "s": 148895,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 132342,
+      "s": 132351,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128211,
+      "s": 128216,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
