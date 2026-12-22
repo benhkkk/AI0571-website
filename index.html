@@ -459,6 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-22T11:45', t:'DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制', s:'12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能…（来源：OSCHINA）', u:'https://www.oschina.net/news/504445'},
+    {c:'MODEL', d:'2026-12-22T11:41', t:'三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭', s:'三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。作为三星…（来源：IT之家）', u:'https://www.ithome.com/1/045/542.htm'},
+    {c:'MODEL', d:'2026-12-22T11:33', t:'AI短剧横扫海外，为什么还是不赚钱？', s:'分钟1000元的短剧，护城河还在模型之外（来源：钛媒体）', u:'https://www.tmtpost.com/8248926.html'},
     {c:'MODEL', d:'2026-12-22T11:26', t:'Kimi 发布 K3.2 Flash：最高 100 万 tokens 上下文、原生支持图片和视频输入', s:'Kimi K3 发布之后，用户问得最多的一句话是「有没有更便宜、更快的」。月之暗面的回答是 K3.2 Flash，家族里…（来源：OSCHINA）', u:'https://www.oschina.net/news/504444/kimi-k3-2-flash'},
     {c:'MODEL', d:'2026-12-22T11:20', t:'终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活', s:'让机器人适应人的世界#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-22T11:15', t:'12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token', s:'据外媒 Tom\'s Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 G…（来源：IT之家）', u:'https://www.ithome.com/1/045/534.htm'},
@@ -475,30 +478,27 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-22T09:31', t:'70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么', s:'重写推理内核，1亿美元硬件投入降至最低2800万美元。（来源：钛媒体）', u:'https://www.tmtpost.com/8248787.html'},
     {c:'MODEL', d:'2026-12-22T09:20', t:'OpenAI 披露实验模型 EIM1 配置错误：智能体管自己训出的小模型叫“女儿”', s:'当地时间 20 日晚间，OpenAI 披露，另一款内部实验模型 EIM1 存在配置错误，在执行指定任务之余，开始优先处理…（来源：IT之家）', u:'https://www.ithome.com/1/045/457.htm'},
     {c:'HOT', d:'2026-12-22T09:04', t:'48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？', s:'有人说它是替人类守夜，也有人说它只是替自己清场。（来源：钛媒体）', u:'https://www.tmtpost.com/8248430.html'},
-    {c:'HOT', d:'2026-12-22T08:59', t:'领英联合创始人霍夫曼：有些大学生“跟风抵制 AI”，这可是大错特错', s:'当地时间 19 日，据《商业内幕》报道，领英联合创始人、亿万富翁里德 · 霍夫曼（Reid Hoffman）在播客节目中…（来源：IT之家）', u:'https://www.ithome.com/1/045/452.htm'},
     {c:'MODEL', d:'2026-12-22T08:34', t:'Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座', s:'圣诞额度最高翻倍（来源：量子位）', u:'https://www.qbitai.com/2026/12/518477.html'},
-    {c:'MODEL', d:'2026-12-22T08:27', t:'AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大', s:'GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：i…（来源：爱范儿）', u:'https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'MODEL', d:'2026-12-22T08:20', t:'刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了', s:'AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。#欢迎关注爱范…（来源：爱范儿）', u:'https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign'},
   ];
   const TIMELINE = [
+    ['12-22 11:45','DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制'],
+    ['12-22 11:41','三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭'],
+    ['12-22 11:33','AI短剧横扫海外，为什么还是不赚钱？'],
     ['12-22 11:26','Kimi 发布 K3.2 Flash：最高 100 万 tokens 上下文、原生支持图片和视频输入'],
     ['12-22 11:20','终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活'],
     ['12-22 11:15','12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token'],
-    ['12-22 11:03','纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风'],
-    ['12-22 10:48','GPT-Ada 两天写出 37.5 万行代码，OpenAI 先向少数伙伴开放'],
-    ['12-22 10:38','微软下月推动 Win11 版 Copilot / Edge 数据互通，用户可自愿同步密码等'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:354767, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:341909, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:326381, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242477, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:210613, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:163650, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160049, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148827, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:132115, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128095, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:354784, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:341921, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:326390, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242489, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:210620, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:163657, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160050, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148833, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:132124, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128103, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
