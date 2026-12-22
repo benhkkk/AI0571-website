@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:31:40",
+  "updated": "2026-12-22T09:02:33",
   "news": [
     {
       "c": "MODEL",
@@ -14,6 +14,13 @@
       "t": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
       "s": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。#欢迎关注爱范…（来源：爱范儿）",
       "u": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-22T08:18",
+      "t": "Anthropic 修订《Claude 宪法》：未经人类确认不得执行破坏性操作，不得盲从其它 AI 指令",
+      "s": "据路透社报道，Anthropic 当地时间周一为 Claude 推出了一系列新的安全措施，旨在防止自主性日益增强的 AI…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/045/443.htm"
     },
     {
       "c": "FUNDING",
@@ -87,13 +94,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-22T07:06",
-      "t": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6：一段话就能生成可供 3D 打印的模型",
-      "s": "Anthropic 当地时间周一正式发布了 Claude Sonnet 5.6 和 Opus 5.6 两款新模型，距离今…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/045/428.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-22T07:01",
       "t": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
       "s": "卓绝智慧，禁止使用#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）",
@@ -136,10 +136,10 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-21T19:03",
-      "t": "GPT-Live-1.2 上线：支持全双工视频，能同时听、说、看的全新语音模型",
-      "s": "上一代语音模型做到的是「边听边说」，GPT-Live-1.2 把这件事升级到了「边听、边说、边看」——摄像头一直开着，G…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504439/openai-gpt-live-1-2"
+      "d": "2026-12-21T19:15",
+      "t": "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体",
+      "s": "要闻提示1.特朗普：芯片是中国制造的，不卖中国很荒唐2.存储涨价压力下寻求降本！曝更多手机厂商考虑取消充电器3.再传尚界…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html"
     }
   ],
   "timeline": [
@@ -152,6 +152,10 @@
       "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了"
     ],
     [
+      "12-22 08:18",
+      "Anthropic 修订《Claude 宪法》：未经人类确认不得执行破坏性操作，不得盲从其它 AI 指令"
+    ],
+    [
       "12-22 08:12",
       "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队"
     ],
@@ -162,10 +166,6 @@
     [
       "12-22 08:02",
       "Edge AI Daily 早报（12月22日）"
-    ],
-    [
-      "12-22 07:45",
-      "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 354647,
+      "s": 354661,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 341838,
+      "s": 341849,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 326307,
+      "s": 326320,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242442,
+      "s": 242444,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210582,
+      "s": 210587,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 163614,
+      "s": 163617,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160030,
+      "s": 160032,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148806,
+      "s": 148808,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 132071,
+      "s": 132078,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128063,
+      "s": 128064,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
