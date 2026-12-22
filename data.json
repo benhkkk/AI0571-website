@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-22T13:32:07",
+  "updated": "2026-12-22T14:02:17",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-22T13:34",
+      "t": "SeasAGI 0.2.7 发布：网关应该长在你自己的机器上",
+      "s": "1. SeasAGI 是什么？ SeasAGI 是一个本地的大模型 API 智能网关，开源客户端加开放核心服务端。它装在…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504447"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-22T13:19",
@@ -42,6 +49,13 @@
       "t": "高喊“全力拥抱 AI”却禁止用《堡垒之夜》训练模型，Epic CEO 斯威尼回应“双标”质疑",
       "s": "就在几周前公开宣称公司将“全力拥抱 AI”后，Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）…（来源：IT之家）",
       "u": "https://www.ithome.com/1/045/553.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-22T11:54",
+      "t": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026",
+      "s": "渲染器与规划器都是应用，只有模拟器是核心枢纽。 作者｜吴优编辑｜董子博 2026年12月18-19日，第九届 GAIR …（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html"
     },
     {
       "c": "INDUSTRY",
@@ -126,23 +140,13 @@
       "t": "港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026",
       "s": "用代码搭骨架，用生成填血肉。 作者丨邓哲敏 编辑丨齐铖湧 视频生成模型已经能造出可以漫游的世界，那一个三维世界，还需要被…（来源：雷锋网）",
       "u": "https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-22T11:03",
-      "t": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
-      "s": "《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Ant…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/045/529.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-22T10:48",
-      "t": "GPT-Ada 两天写出 37.5 万行代码，OpenAI 先向少数伙伴开放",
-      "s": "OpenAI Voyager 官方主视觉 GPT-Ada 的官方发布页上，反复出现的入口是“Get in touch”和…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504442/openai-voyager-gpt-ada"
     }
   ],
   "timeline": [
+    [
+      "12-22 13:34",
+      "SeasAGI 0.2.7 发布：网关应该长在你自己的机器上"
+    ],
     [
       "12-22 13:19",
       "校园 AI 假条陡增，韩国加强管控"
@@ -162,10 +166,6 @@
     [
       "12-22 12:31",
       "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026"
-    ],
-    [
-      "12-22 12:26",
-      "高喊“全力拥抱 AI”却禁止用《堡垒之夜》训练模型，Epic CEO 斯威尼回应“双标”质疑"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 354821,
+      "s": 354841,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 341957,
+      "s": 341963,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 326414,
+      "s": 326425,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242503,
+      "s": 242509,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210639,
+      "s": 210643,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 163680,
+      "s": 163685,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160055,
+      "s": 160056,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148837,
+      "s": 148840,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 132150,
+      "s": 132158,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128123,
+      "s": 128129,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
