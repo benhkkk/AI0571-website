@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-22T20:54', t:'厘清智能发布Litchi World，推动机器人训练环境随任务扩展', s:'厘清智能发布Litchi World，推动机器人训练环境随任务扩展（来源：量子位）', u:'https://www.qbitai.com/2026/12/518852.html'},
     {c:'HOT', d:'2026-12-22T20:32', t:'中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知', s:'15万条亚马逊用户评价里，只有3条提到水面清洁。泳池机器人厂商为什么花了100多天验证这个需求？（来源：钛媒体）', u:'https://www.tmtpost.com/8249679.html'},
     {c:'MODEL', d:'2026-12-22T20:13', t:'硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？', s:'Claude 5.6双模型发布，为何反遭全网退订？（来源：钛媒体）', u:'https://www.tmtpost.com/8249438.html'},
     {c:'MODEL', d:'2026-12-22T20:10', t:'Anthropic 放缓 AI 研发承诺被批走过场，知情人士称暂停六周训练“毫无意义”', s:'据外媒 Axios 今天报道，12 名知情人士透露，尽管 Anthropic 承诺放缓前沿 AI 研发进度，但这家公司的…（来源：IT之家）', u:'https://www.ithome.com/1/045/925.htm'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-22T18:28', t:'Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成', s:'Anthropic 旗下 Claude Code 的创作者 Boris Cherny 提出，“软件奇点”（Softwar…（来源：IT之家）', u:'https://www.ithome.com/1/045/889.htm'},
     {c:'FUNDING', d:'2026-12-22T18:11', t:'腾讯首个金融 Personal Agent 将于 12 月底推出，名为 Rena 览财、面向个人投资者', s:'据蓝鲸新闻今天报道，腾讯金融科技 Agent 策略产品负责人杨春雪透露，腾讯首个金融 Personal Agent 将于…（来源：IT之家）', u:'https://www.ithome.com/1/045/884.htm'},
     {c:'MODEL', d:'2026-12-22T18:03', t:'GPUWorks 开源版 v26.13.0 版本发布！', s:'GPUWorks v26.13.0 相比 v26.12.0，重点扩展了内置模型目录与国产算力适配（新增支持摩尔线程 MT…（来源：OSCHINA）', u:'https://www.oschina.net/news/504471'},
-    {c:'MODEL', d:'2026-12-22T18:02', t:'“制裁” Anthropic 的许可证火了，有开发者称 Claude 拒绝处理这类代码', s:'一张 Claude 对话截图，把一份上线不到三天的许可证推到了更多人面前。X 用户 fullstack（@DavidFS…（来源：OSCHINA）', u:'https://www.oschina.net/news/504470/mit-no-claude-license'},
   ];
   const TIMELINE = [
+    ['12-22 20:54','厘清智能发布Litchi World，推动机器人训练环境随任务扩展'],
     ['12-22 20:32','中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知'],
     ['12-22 20:13','硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？'],
     ['12-22 20:10','Anthropic 放缓 AI 研发承诺被批走过场，知情人士称暂停六周训练“毫无意义”'],
     ['12-22 19:45','谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时'],
     ['12-22 19:40','模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人'],
-    ['12-22 19:40','DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:355134, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:342141, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:326615, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242599, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:210766, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:163806, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:355158, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:342148, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:326623, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242602, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:210772, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:163812, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160101, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148873, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:132290, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128188, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:148878, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:132302, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128195, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);

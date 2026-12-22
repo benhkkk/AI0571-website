@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-22T21:31:45",
+  "updated": "2026-12-22T22:02:56",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-22T20:54",
+      "t": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "s": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/518852.html"
+    },
     {
       "c": "HOT",
       "d": "2026-12-22T20:32",
@@ -133,16 +140,13 @@
       "t": "GPUWorks 开源版 v26.13.0 版本发布！",
       "s": "GPUWorks v26.13.0 相比 v26.12.0，重点扩展了内置模型目录与国产算力适配（新增支持摩尔线程 MT…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504471"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-22T18:02",
-      "t": "“制裁” Anthropic 的许可证火了，有开发者称 Claude 拒绝处理这类代码",
-      "s": "一张 Claude 对话截图，把一份上线不到三天的许可证推到了更多人面前。X 用户 fullstack（@DavidFS…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504470/mit-no-claude-license"
     }
   ],
   "timeline": [
+    [
+      "12-22 20:54",
+      "厘清智能发布Litchi World，推动机器人训练环境随任务扩展"
+    ],
     [
       "12-22 20:32",
       "中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知"
@@ -162,10 +166,6 @@
     [
       "12-22 19:40",
       "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人"
-    ],
-    [
-      "12-22 19:40",
-      "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 355134,
+      "s": 355158,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 342141,
+      "s": 342148,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 326615,
+      "s": 326623,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242599,
+      "s": 242602,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 210766,
+      "s": 210772,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 163806,
+      "s": 163812,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 148873,
+      "s": 148878,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 132290,
+      "s": 132302,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128188,
+      "s": 128195,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
