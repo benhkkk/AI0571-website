@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T22:01:59",
+  "updated": "2026-12-23T22:31:52",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-23T22:07",
+      "t": "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相",
+      "s": "外媒 MIXED 近日曝光摩托罗拉即将推出的 Moto AI Pin 吊坠，该产品设计小巧，定位日常穿戴设备，预计将在 …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/046/583.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-23T22:02",
+      "t": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
+      "s": "法拉第未来官方今日宣布，美国具身智能（EAI）机器人公司 FF EAI Robotics Ecosystem Inc.位…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/046/581.htm"
+    },
     {
       "c": "MEDDEVICE",
       "d": "2026-12-23T21:21",
@@ -72,13 +86,6 @@
       "u": "https://www.ithome.com/1/046/464.htm"
     },
     {
-      "c": "INDUSTRY",
-      "d": "2026-12-23T18:36",
-      "t": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
-      "s": "宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多任务多个工件…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/046/462.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-23T18:34",
       "t": "开发者为什么对 Claude Code 点“拒绝”？",
@@ -91,13 +98,6 @@
       "t": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
       "s": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精…（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519067.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-23T18:19",
-      "t": "Token 支出暴涨约 6 倍，麦肯锡高管联系高用量员工、探讨削减空间",
-      "s": "据金融时报报道，麦肯锡正在限制其咨询顾问在 AI 方面的支出。目前，企业正采取措施遏制对这一技术的浪费性使用，以应对飙升…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/046/457.htm"
     },
     {
       "c": "INDUSTRY",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-23 22:07",
+      "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相"
+    ],
+    [
+      "12-23 22:02",
+      "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人"
+    ],
+    [
       "12-23 21:21",
       "AI进化速递丨6项智能化医疗器械国家标准发布"
     ],
@@ -158,14 +166,6 @@
     [
       "12-23 20:11",
       "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快"
-    ],
-    [
-      "12-23 20:09",
-      "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资"
-    ],
-    [
-      "12-23 19:58",
-      "技嘉 AORUS Master 游戏本预热：搭载 AMD 锐龙 AI 500 处理器，CES 2027 正式亮相"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 355921,
+      "s": 355941,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 342705,
+      "s": 342722,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 327234,
+      "s": 327254,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242801,
+      "s": 242803,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211160,
+      "s": 211165,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164247,
+      "s": 164255,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160208,
+      "s": 160214,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149097,
+      "s": 149100,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 132721,
+      "s": 132725,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128379,
+      "s": 128384,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
