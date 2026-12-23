@@ -459,7 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
-    {c:'MODEL', d:'2026-12-23T17:48', t:'高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型过低问题', s:'Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 …（来源：IT之家）', u:'https://www.ithome.com/1/046/446.htm'},
+    {c:'HOT', d:'2026-12-23T18:19', t:'Token 支出暴涨约 6 倍，麦肯锡高管联系高用量员工、探讨削减空间', s:'据金融时报报道，麦肯锡正在限制其咨询顾问在 AI 方面的支出。目前，企业正采取措施遏制对这一技术的浪费性使用，以应对飙升…（来源：IT之家）', u:'https://www.ithome.com/1/046/457.htm'},
+    {c:'MODEL', d:'2026-12-23T18:10', t:'我国重点行业 AI 整体渗透率突破 80%，已有 1245 款生成式人工智能服务完成备案', s:'今天，中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》。今年以来，我国人工智能产业延续高速增长态势…（来源：IT之家）', u:'https://www.ithome.com/1/046/453.htm'},
+    {c:'MODEL', d:'2026-12-23T17:48', t:'高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题', s:'Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 …（来源：IT之家）', u:'https://www.ithome.com/1/046/446.htm'},
     {c:'MODEL', d:'2026-12-23T17:43', t:'面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源', s:'据《科创板日报》报道，面壁智能今日在 TechDay 发布 MiniCPM-o 5.5 模型，官方将其定义为原生全双工全…（来源：IT之家）', u:'https://www.ithome.com/1/046/442.htm'},
     {c:'INDUSTRY', d:'2026-12-23T17:42', t:'陈宇森，阿里AI最锋利的矛', s:'大厂加速整合AI办公业务，从“拆分”转向“合并”，推动AI to B竞争从单点到全栈整合。（来源：钛媒体）', u:'https://www.tmtpost.com/8249784.html'},
     {c:'MODEL', d:'2026-12-23T17:08', t:'杨植麟和梁文锋，争当“闪电侠”', s:'月之暗面发布首款Flash模型，价格对齐DeepSeek V4.1 Flash（来源：钛媒体）', u:'https://www.tmtpost.com/8249698.html'},
@@ -474,31 +476,29 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-23T16:38', t:'Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户', s:'据路透社 12 月 22 日报道，印度竞争委员会（CCI）正审查 Meta 涉嫌滥用市场支配地位一事，争议焦点是该公司禁…（来源：IT之家）', u:'https://www.ithome.com/1/046/365.htm'},
     {c:'HOT', d:'2026-12-23T16:32', t:'Anthropic又放大招：交出222份研究成果，证明了量子计算猜想', s:'仅用4页纸就证明了量子计算猜想！（来源：钛媒体）', u:'https://www.tmtpost.com/8250628.html'},
     {c:'MODEL', d:'2026-12-23T16:30', t:'八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目', s:'国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部…（来源：IT之家）', u:'https://www.ithome.com/1/046/362.htm'},
-    {c:'MODEL', d:'2026-12-23T16:18', t:'豆包输入法 iOS 端更新 1.6.12 版，语音输入支持免跳转', s:'豆包输入法官方昨日宣布，豆包输入法 iOS 端更新，语音输入支持免跳转。开启「免跳转」模式，一次也不用跳转，不用常驻后台…（来源：IT之家）', u:'https://www.ithome.com/1/046/354.htm'},
     {c:'MODEL', d:'2026-12-23T16:00', t:'AIVA ME7：当周更的大模型，遇上急不得的造车', s:'专为 AI 造的车，绝对不能是一台「速成车」。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容…（来源：爱范儿）', u:'https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'MODEL', d:'2026-12-23T15:43', t:'GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了', s:'此刻大概是 AI 平权最短暂、也最美好的一个阶段了。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精…（来源：爱范儿）', u:'https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'MODEL', d:'2026-12-23T15:41', t:'LM Studio 为苹果 iPhone / iPad 带来 AI 智能体应用 Bionic，支持远程调用电脑算力、本地部署', s:'LM Studio 现已在苹果 iOS 平台推出 AI 智能体应用 Bionic，用户可使用 iPhone 或 iPad…（来源：IT之家）', u:'https://www.ithome.com/1/046/341.htm'},
-    {c:'MODEL', d:'2026-12-23T15:33', t:'BeikeShop 更新 v3.0 开放免费下载！内置 AI Agent，支持 MCP 协议', s:'前言： 继 BeikeShop v2.0 开放免费下载后，我们现已面向所有用户开放免费下载 BeikeShop v3.0…（来源：OSCHINA）', u:'https://www.oschina.net/news/504492'},
+    {c:'MODEL', d:'2026-12-23T15:49', t:'物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代', s:'12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI …（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html'},
+    {c:'MODEL', d:'2026-12-23T15:48', t:'迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026', s:'2026年12月18日，由雷峰网、AI科技评论主办的「第九届GAIR全球人工智能与机器人大会」在深圳前海开幕。当天下午…（来源：雷锋网）', u:'https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html'},
   ];
   const TIMELINE = [
-    ['12-23 17:48','高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型过低问题'],
+    ['12-23 18:19','Token 支出暴涨约 6 倍，麦肯锡高管联系高用量员工、探讨削减空间'],
+    ['12-23 18:10','我国重点行业 AI 整体渗透率突破 80%，已有 1245 款生成式人工智能服务完成备案'],
+    ['12-23 17:48','高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题'],
     ['12-23 17:43','面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源'],
     ['12-23 17:42','陈宇森，阿里AI最锋利的矛'],
     ['12-23 17:08','杨植麟和梁文锋，争当“闪电侠”'],
-    ['12-23 17:07','Cortrix v1.0.0-rc.2 预发布：FiQA 召回率相对提升 24.4%，代码改用 Apache 2.0'],
-    ['12-23 17:00','揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:355793, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:342595, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327117, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242769, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211080, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164190, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160183, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149037, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:132651, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128345, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:355811, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:342606, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327132, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242770, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211090, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164195, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160182, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149044, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:132655, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128348, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
