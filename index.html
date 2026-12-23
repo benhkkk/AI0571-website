@@ -459,6 +459,10 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-23T19:01', t:'让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命', s:'这个年末，AI 有话对你说#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign'},
+    {c:'HOT', d:'2026-12-23T18:44', t:'前理想“智驾一号位”郎咸朋已加盟？新石器回应：不予置评', s:'今日有传闻称，前理想汽车自动驾驶高级副总裁、被称为理想汽车“智驾一号位”的郎咸朋已在本月入职 L4 级无人配送头部企业新…（来源：IT之家）', u:'https://www.ithome.com/1/046/464.htm'},
+    {c:'INDUSTRY', d:'2026-12-23T18:36', t:'宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业', s:'宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多任务多个工件…（来源：IT之家）', u:'https://www.ithome.com/1/046/462.htm'},
+    {c:'MODEL', d:'2026-12-23T18:34', t:'开发者为什么对 Claude Code 点“拒绝”？', s:'先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常…（来源：OSCHINA）', u:'https://www.oschina.net/doc/850'},
     {c:'HOT', d:'2026-12-23T18:19', t:'Token 支出暴涨约 6 倍，麦肯锡高管联系高用量员工、探讨削减空间', s:'据金融时报报道，麦肯锡正在限制其咨询顾问在 AI 方面的支出。目前，企业正采取措施遏制对这一技术的浪费性使用，以应对飙升…（来源：IT之家）', u:'https://www.ithome.com/1/046/457.htm'},
     {c:'MODEL', d:'2026-12-23T18:10', t:'我国重点行业 AI 整体渗透率突破 80%，已有 1245 款生成式人工智能服务完成备案', s:'今天，中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》。今年以来，我国人工智能产业延续高速增长态势…（来源：IT之家）', u:'https://www.ithome.com/1/046/453.htm'},
     {c:'MODEL', d:'2026-12-23T17:48', t:'高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题', s:'Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 …（来源：IT之家）', u:'https://www.ithome.com/1/046/446.htm'},
@@ -473,32 +477,28 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-23T16:45', t:'跨境电商加码AI，新的增量在哪里？', s:'跨境电商，开始拼AI了（来源：钛媒体）', u:'https://www.tmtpost.com/8250577.html'},
     {c:'MEDDEVICE', d:'2026-12-23T16:44', t:'AI 医疗器械有了国标:数据集、标注、追溯都被写进条文', s:'AI 医疗器械有了国标:数据集、标注、追溯都被写进条文（来源：头条设备AI）', u:'https://www.toutiao.com/article/7722417229177831951/'},
     {c:'MODEL', d:'2026-12-23T16:41', t:'驰为推出 Unibox AI495 Pro 迷你主机：锐龙 AI Max+ Pro 495 处理器，192GB 内存', s:'驰为现已在海外市场推出 UniBox AI495 Pro 迷你主机，定价 6,999 美元（IT之家注：现汇率约合 46…（来源：IT之家）', u:'https://www.ithome.com/1/046/366.htm'},
-    {c:'MODEL', d:'2026-12-23T16:38', t:'Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户', s:'据路透社 12 月 22 日报道，印度竞争委员会（CCI）正审查 Meta 涉嫌滥用市场支配地位一事，争议焦点是该公司禁…（来源：IT之家）', u:'https://www.ithome.com/1/046/365.htm'},
     {c:'HOT', d:'2026-12-23T16:32', t:'Anthropic又放大招：交出222份研究成果，证明了量子计算猜想', s:'仅用4页纸就证明了量子计算猜想！（来源：钛媒体）', u:'https://www.tmtpost.com/8250628.html'},
-    {c:'MODEL', d:'2026-12-23T16:30', t:'八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目', s:'国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部…（来源：IT之家）', u:'https://www.ithome.com/1/046/362.htm'},
     {c:'MODEL', d:'2026-12-23T16:00', t:'AIVA ME7：当周更的大模型，遇上急不得的造车', s:'专为 AI 造的车，绝对不能是一台「速成车」。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容…（来源：爱范儿）', u:'https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'MODEL', d:'2026-12-23T15:49', t:'物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代', s:'12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI …（来源：雷锋网）', u:'https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html'},
-    {c:'MODEL', d:'2026-12-23T15:48', t:'迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026', s:'2026年12月18日，由雷峰网、AI科技评论主办的「第九届GAIR全球人工智能与机器人大会」在深圳前海开幕。当天下午…（来源：雷锋网）', u:'https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html'},
   ];
   const TIMELINE = [
+    ['12-23 19:01','让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命'],
+    ['12-23 18:44','前理想“智驾一号位”郎咸朋已加盟？新石器回应：不予置评'],
+    ['12-23 18:36','宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业'],
+    ['12-23 18:34','开发者为什么对 Claude Code 点“拒绝”？'],
     ['12-23 18:19','Token 支出暴涨约 6 倍，麦肯锡高管联系高用量员工、探讨削减空间'],
     ['12-23 18:10','我国重点行业 AI 整体渗透率突破 80%，已有 1245 款生成式人工智能服务完成备案'],
-    ['12-23 17:48','高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题'],
-    ['12-23 17:43','面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源'],
-    ['12-23 17:42','陈宇森，阿里AI最锋利的矛'],
-    ['12-23 17:08','杨植麟和梁文锋，争当“闪电侠”'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:355811, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:342606, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327132, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242770, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211090, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164195, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160182, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149044, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:132655, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128348, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:355823, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:342618, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327145, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242779, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211102, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164205, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160187, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149054, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:132665, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128354, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
