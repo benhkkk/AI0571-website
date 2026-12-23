@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-23T17:40:12",
+  "updated": "2026-12-23T18:01:55",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-23T17:48",
+      "t": "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型过低问题",
+      "s": "Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/046/446.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-23T17:43",
+      "t": "面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源",
+      "s": "据《科创板日报》报道，面壁智能今日在 TechDay 发布 MiniCPM-o 5.5 模型，官方将其定义为原生全双工全…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/046/442.htm"
+    },
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-23T17:42",
+      "t": "陈宇森，阿里AI最锋利的矛",
+      "s": "大厂加速整合AI办公业务，从“拆分”转向“合并”，推动AI to B竞争从单点到全栈整合。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8249784.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-23T17:08",
@@ -119,30 +140,21 @@
       "t": "BeikeShop 更新 v3.0 开放免费下载！内置 AI Agent，支持 MCP 协议",
       "s": "前言： 继 BeikeShop v2.0 开放免费下载后，我们现已面向所有用户开放免费下载 BeikeShop v3.0…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504492"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-23T15:28",
-      "t": "老蒙聚焦:AI制药",
-      "s": "老蒙聚焦:AI制药（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7722397922944270874/"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-23T15:27",
-      "t": "微软 Copilot 接入 Claude Opus / Sonnet 5.6 模型，Office 应用内也能用",
-      "s": "Anthropic 昨天（22 日）发布了 Claude Opus 5.6 和 Sonnet 5.6 两款模型，在多项任…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/046/302.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-23T15:18",
-      "t": "ChatGPT Dots 智能体新增跟踪会议功能：支持转录、主动执行任务等功能",
-      "s": "OpenAI 工程师 Samir 今天宣布，ChatGPT Dots 智能体新增跟踪会议功能。IT之家了解到，该功能面向…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/046/273.htm"
     }
   ],
   "timeline": [
+    [
+      "12-23 17:48",
+      "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型过低问题"
+    ],
+    [
+      "12-23 17:43",
+      "面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源"
+    ],
+    [
+      "12-23 17:42",
+      "陈宇森，阿里AI最锋利的矛"
+    ],
     [
       "12-23 17:08",
       "杨植麟和梁文锋，争当“闪电侠”"
@@ -154,18 +166,6 @@
     [
       "12-23 17:00",
       "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能"
-    ],
-    [
-      "12-23 16:56",
-      "广州 2030 年智能算力目标 70~100 万 P：算力网实施方案储备项目超 70 个，总投资近千亿元"
-    ],
-    [
-      "12-23 16:51",
-      "科技巨头加码、机器人进实验室，AI制药进入闭环竞速"
-    ],
-    [
-      "12-23 16:46",
-      "OpenAI 推出Voyager 计划，GPT-Ada正改变具身智能的竞争规则"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 355778,
+      "s": 355793,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 342588,
+      "s": 342595,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 327107,
+      "s": 327117,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242768,
+      "s": 242769,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211079,
+      "s": 211080,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164185,
+      "s": 164190,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160185,
+      "s": 160183,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149031,
+      "s": 149037,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 132643,
+      "s": 132651,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128342,
+      "s": 128345,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
