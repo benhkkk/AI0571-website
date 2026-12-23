@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-24T06:51', t:'OpenAI ChatGPT AI 应用明年 1 月 15 日起不再支持 Intel Mac', s:'OpenAI 宣布将于 2027 年 1 月 15 日开始，旗下 ChatGPT 应用和多款 Codex 工具将停止支持…（来源：IT之家）', u:'https://www.ithome.com/1/046/611.htm'},
     {c:'MODEL', d:'2026-12-24T00:25', t:'腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运', s:'腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排，除数据备份与迁移功能外…（来源：IT之家）', u:'https://www.ithome.com/1/046/607.htm'},
     {c:'MODEL', d:'2026-12-23T23:45', t:'Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽', s:'据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude…（来源：IT之家）', u:'https://www.ithome.com/1/046/602.htm'},
     {c:'HOT', d:'2026-12-23T23:34', t:'摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元', s:'摩根士丹利具身智能团队近日预计，全球机器人硬件销售额将从 2030 年的约 4,500 亿美元（IT之家注：现汇率约合 …（来源：IT之家）', u:'https://www.ithome.com/1/046/600.htm'},
@@ -468,7 +469,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-23T22:07', t:'摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相', s:'外媒 MIXED 近日曝光摩托罗拉即将推出的 Moto AI Pin 吊坠，该产品设计小巧，定位日常穿戴设备，预计将在 …（来源：IT之家）', u:'https://www.ithome.com/1/046/583.htm'},
     {c:'HOT', d:'2026-12-23T22:02', t:'法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人', s:'法拉第未来官方今日宣布，美国具身智能（EAI）机器人公司 FF EAI Robotics Ecosystem Inc.位…（来源：IT之家）', u:'https://www.ithome.com/1/046/581.htm'},
     {c:'MEDDEVICE', d:'2026-12-23T21:21', t:'AI进化速递丨6项智能化医疗器械国家标准发布', s:'AI进化速递丨6项智能化医疗器械国家标准发布（来源：头条设备AI）', u:'https://www.toutiao.com/article/7722488898412167680/'},
-    {c:'HOT', d:'2026-12-23T21:07', t:'Nothing 宣发视频暗示新品阵容，或包含智能手表、笔记本和折叠屏手机', s:'Nothing 官方昨天在 X 平台发文，宣传自家的首款 AI 设备 Ear (note)。Nothing 在这段视频中…（来源：IT之家）', u:'https://www.ithome.com/1/046/568.htm'},
     {c:'MODEL', d:'2026-12-23T20:11', t:'OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快', s:'AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 36…（来源：OSCHINA）', u:'https://www.oschina.net/news/504503/blood-lang'},
     {c:'MODEL', d:'2026-12-23T19:19', t:'连拿央国企大标背后，百度搭子没把Agent当工具卖', s:'再先进的模型，如果不能转化成企业的经营效益，企业就仍然是智能时代的局外人。（来源：钛媒体）', u:'https://www.tmtpost.com/8250658.html'},
     {c:'MODEL', d:'2026-12-23T19:01', t:'让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命', s:'这个年末，AI 有话对你说#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-23T17:07', t:'Cortrix v1.0.0-rc.2 预发布：FiQA 召回率相对提升 24.4%，代码改用 Apache 2.0', s:'开源的 Semantic Storage（语义存储）项目 Cortrix 发布 v1.0.0-rc.2，这是预发布版本…（来源：OSCHINA）', u:'https://www.oschina.net/news/504499'},
   ];
   const TIMELINE = [
+    ['12-24 06:51','OpenAI ChatGPT AI 应用明年 1 月 15 日起不再支持 Intel Mac'],
     ['12-24 00:25','腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运'],
     ['12-23 23:45','Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽'],
     ['12-23 23:34','摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元'],
     ['12-23 23:15','Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度'],
     ['12-23 22:53','智谱开源 GLM-5.4 AI 模型，总参数 754B'],
-    ['12-23 22:10','面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:356179, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:342877, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327458, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242873, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211288, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164355, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160246, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:356187, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:342890, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327467, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242874, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211290, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164363, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160249, u:'https://github.com/anthropics/claude-code', new:false},
     {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149144, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
     {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:132900, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128435, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128437, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
