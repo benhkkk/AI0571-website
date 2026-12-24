@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T12:32:51",
+  "updated": "2026-12-24T13:02:22",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-24T12:54",
+      "t": "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月",
+      "s": "AI 研究机构 Epoch AI 当地时间 12 月 22 日发布的一份研究报告显示，自 2024 年 1 月以来，以 …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/046/801.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-24T12:41",
+      "t": "美国警方试用 AI 转录工具，查错花的时间比省下的还多",
+      "s": "据英国《金融时报》当地时间 12 月 23 日报道，负责监督英格兰和威尔士警方使用人工智能技术的机构透露，美国警方在一次…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/046/798.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-24T12:14",
@@ -93,25 +107,11 @@
       "u": "https://www.ithome.com/1/046/702.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-24T11:00",
-      "t": "OpenAI 拟推“积分返利”计划，AI 权益换取企业数据",
-      "s": "科技媒体 testingcatalog 于 12 月 22 日发布博文，报道称 OpenAI 公司正在筹备面向 Chat…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/046/692.htm"
-    },
-    {
       "c": "MEDPHARMA",
       "d": "2026-12-24T10:57",
       "t": "大模型巨头与跨国药企持续布局AI制药，港股通医疗ETF易方达(...",
       "s": "大模型巨头与跨国药企持续布局AI制药，港股通医疗ETF易方达(...（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7722699324270248490/"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-24T10:55",
-      "t": "奥迪与 CARIAD 获德国 L4 级高速自动驾驶测试许可：最高时速 130 公里、接管时间最长 120 秒",
-      "s": "奥迪与大众汽车集团旗下软件公司 CARIAD 已获得德国联邦机动车运输管理局（KBA）批准，可在德国高速公路上测试 L4…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/046/677.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-24 12:54",
+      "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月"
+    ],
+    [
+      "12-24 12:41",
+      "美国警方试用 AI 转录工具，查错花的时间比省下的还多"
+    ],
+    [
       "12-24 12:14",
       "越南启用人工智能“女警”机器人，协助民众办理行政手续"
     ],
@@ -158,14 +166,6 @@
     [
       "12-24 11:54",
       "AI上岗、零工当道，2026酒店人才风向悄然换轨"
-    ],
-    [
-      "12-24 11:44",
-      "AI办公是操作系统级别的变革吗？"
-    ],
-    [
-      "12-24 11:33",
-      "全球TOP级游戏主播做AI游戏，AI集体“发疯”，还惊动了Codex负责人？"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 356356,
+      "s": 356373,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 342972,
+      "s": 342983,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 327548,
+      "s": 327557,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242906,
+      "s": 242911,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211367,
+      "s": 211373,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164415,
+      "s": 164421,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149169,
+      "s": 149170,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 132981,
+      "s": 132989,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128470,
+      "s": 128471,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
