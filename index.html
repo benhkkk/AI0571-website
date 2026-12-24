@@ -459,7 +459,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
-    {c:'MODEL', d:'2026-12-24T09:58', t:'不是AI学会了撒谎，是裁判席上坐错了人', s:'METR驻场评估显示，在部分特定评估场景中，内部智能体会钻规则空子获得评分却没真正完成工作，负责监督的模型也可能给出不诚…（来源：钛媒体）', u:'https://www.tmtpost.com/8251179.html'},
     {c:'HOT', d:'2026-12-24T09:55', t:'AI密码危机，怎么破？', s:'既是一道数学题，也是一笔经济账。（来源：钛媒体）', u:'https://www.tmtpost.com/8251032.html'},
     {c:'HOT', d:'2026-12-24T09:49', t:'Q3全球晶圆代工：水涨船高，各渡其河', s:'AI浪潮助推，条条大路通向“增长”这座罗马。（来源：钛媒体）', u:'https://www.tmtpost.com/8250884.html'},
     {c:'FUNDING', d:'2026-12-24T09:42', t:'AI 掀起华尔街“冰火两重天”：顶尖交易员狂涨薪，初级分析师饭碗难保', s:'彭博社昨日（12 月 23 日）发布博文，报道称在 AI 基建融资火爆背景下，引发华尔街金融两极分化，有人涨薪走上人生新…（来源：IT之家）', u:'https://www.ithome.com/1/046/660.htm'},
@@ -479,17 +478,18 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-23T22:18', t:'DooTask v1.13.0 发布：支持 MCP 调用应用能力，新增权限隔离的 AI 员工与文档对比审阅', s:'好久没来开源中国同步版本动态了，站内上一条记录还停在 2022 年的 v0.12.95。这几年 DooTask 一直在持…（来源：OSCHINA）', u:'https://www.oschina.net/news/504505'},
     {c:'MODEL', d:'2026-12-23T22:10', t:'面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来', s:'从数据基座到统一训练，让具身模型更快跑起来（来源：量子位）', u:'https://www.qbitai.com/2026/12/519073.html'},
     {c:'MEDDEVICE', d:'2026-12-23T21:21', t:'AI进化速递丨6项智能化医疗器械国家标准发布', s:'AI进化速递丨6项智能化医疗器械国家标准发布（来源：头条设备AI）', u:'https://www.toutiao.com/article/7722488898412167680/'},
+    {c:'MODEL', d:'2026-12-23T20:11', t:'OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快', s:'AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 36…（来源：OSCHINA）', u:'https://www.oschina.net/news/504503/blood-lang'},
   ];
   const TIMELINE = [
-    ['12-24 09:58','不是AI学会了撒谎，是裁判席上坐错了人'],
     ['12-24 09:55','AI密码危机，怎么破？'],
     ['12-24 09:49','Q3全球晶圆代工：水涨船高，各渡其河'],
     ['12-24 09:42','AI 掀起华尔街“冰火两重天”：顶尖交易员狂涨薪，初级分析师饭碗难保'],
     ['12-24 09:37','红果亦是果：AI视频借短剧跨越死亡谷'],
     ['12-24 09:31','“我们的老板是 ChatGPT”：当领导用 AI 管人，打工人快被逼疯了'],
+    ['12-24 09:31','具身智能，拐点将至'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:356254, u:'https://github.com/mattpocock/skills', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:356256, u:'https://github.com/mattpocock/skills', new:false},
     {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:342926, u:'https://github.com/obra/superpowers', new:false},
     {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327511, u:'https://github.com/affaan-m/ECC', new:false},
     {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242898, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
@@ -498,7 +498,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160259, u:'https://github.com/anthropics/claude-code', new:false},
     {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149157, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
     {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:132937, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128450, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128449, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);

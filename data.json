@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-24T10:02:32",
+  "updated": "2026-12-24T10:04:08",
   "news": [
-    {
-      "c": "MODEL",
-      "d": "2026-12-24T09:58",
-      "t": "不是AI学会了撒谎，是裁判席上坐错了人",
-      "s": "METR驻场评估显示，在部分特定评估场景中，内部智能体会钻规则空子获得评分却没真正完成工作，负责监督的模型也可能给出不诚…（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8251179.html"
-    },
     {
       "c": "HOT",
       "d": "2026-12-24T09:55",
@@ -140,13 +133,16 @@
       "t": "AI进化速递丨6项智能化医疗器械国家标准发布",
       "s": "AI进化速递丨6项智能化医疗器械国家标准发布（来源：头条设备AI）",
       "u": "https://www.toutiao.com/article/7722488898412167680/"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-23T20:11",
+      "t": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
+      "s": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 36…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504503/blood-lang"
     }
   ],
   "timeline": [
-    [
-      "12-24 09:58",
-      "不是AI学会了撒谎，是裁判席上坐错了人"
-    ],
     [
       "12-24 09:55",
       "AI密码危机，怎么破？"
@@ -166,6 +162,10 @@
     [
       "12-24 09:31",
       "“我们的老板是 ChatGPT”：当领导用 AI 管人，打工人快被逼疯了"
+    ],
+    [
+      "12-24 09:31",
+      "具身智能，拐点将至"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 356254,
+      "s": 356256,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128450,
+      "s": 128449,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
