@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-25T06:31:24",
+  "updated": "2026-12-25T07:01:24",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-25T06:41",
+      "t": "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出",
+      "s": "据外媒 SamMobile 报道，三星正在为 One UI 9.5 的 Galaxy Store 应用商店测试 AI 生…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/241.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-25T00:17",
@@ -49,13 +56,6 @@
       "t": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款",
       "s": "米哈游联合创始人蔡浩宇创立的 AI 公司 Anuttacon 旗下游戏《Whispers from the Star》（…（来源：IT之家）",
       "u": "https://www.ithome.com/1/047/223.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-24T22:38",
-      "t": "曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量",
-      "s": "台积电先进制程产能持续面临供应压力。根据 DigiTimes 今日报道，受 AI 数据中心扩张带动，台积电整体产能利用率…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/221.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-25 06:41",
+      "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出"
+    ],
+    [
       "12-25 00:17",
       "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查"
     ],
@@ -162,10 +166,6 @@
     [
       "12-24 23:08",
       "Anthropic 股价持续反弹：盘中创历史新高，相比最低点价格翻倍"
-    ],
-    [
-      "12-24 22:58",
-      "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 356895,
+      "s": 356906,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343297,
+      "s": 343300,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 328058,
+      "s": 328085,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211839,
+      "s": 211844,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164663,
+      "s": 164668,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160338,
+      "s": 160339,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149273,
+      "s": 149277,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133263,
+      "s": 133262,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128599,
+      "s": 128600,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
