@@ -358,7 +358,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
 <!-- ===== B. Hero ===== -->
 <section class="hero">
   <div class="container hero-inner">
-    <span class="badge mono">2026-12-24 · 今日已更新 <b id="todayCount">0</b> 条 <b id="lastCheck" style="font-weight:400;color:var(--primary)"></b></span>
+    <span class="badge mono">2026-12-25 · 今日已更新 <b id="todayCount">0</b> 条 <b id="lastCheck" style="font-weight:400;color:var(--primary)"></b></span>
     <h1 class="hero-title">洞见 AI 的每一天</h1>
     <p class="hero-sub">杭州视角 · 全球 AI 资讯速递</p>
     <div class="hero-cta">
@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-24T23:42', t:'联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能', s:'“AI 负责卷，人负责睡。”最近，这套被称作“大睡理论”的说法走红网络。关于“大模型几个月就换代，今天学会的操作下次更新…（来源：IT之家）', u:'https://www.ithome.com/1/047/236.htm'},
+    {c:'MODEL', d:'2026-12-24T23:23', t:'三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新', s:'三星 Galaxy S24 系列国行版 12 月 23 日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机…（来源：IT之家）', u:'https://www.ithome.com/1/047/232.htm'},
     {c:'HOT', d:'2026-12-24T23:08', t:'Anthropic 股价持续反弹：盘中创历史新高，相比最低点价格翻倍', s:'Anthropic 股价周四延续反弹走势，盘中一度上涨 4.7%，不但收复本周早些时候的跌幅，甚至今日开盘后创下历史新高…（来源：IT之家）', u:'https://www.ithome.com/1/047/227.htm'},
     {c:'MODEL', d:'2026-12-24T22:58', t:'OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快', s:'OpenAI 昨日在官网更新《研究加速：参差不齐的能力前沿》研究报告，将 7 款此前未公开的内部模型、最新的公开模型纳入…（来源：IT之家）', u:'https://www.ithome.com/1/047/226.htm'},
     {c:'MODEL', d:'2026-12-24T22:44', t:'米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款', s:'米哈游联合创始人蔡浩宇创立的 AI 公司 Anuttacon 旗下游戏《Whispers from the Star》（…（来源：IT之家）', u:'https://www.ithome.com/1/047/223.htm'},
@@ -472,8 +474,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'INDUSTRY', d:'2026-12-24T19:37', t:'瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片', s:'日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体…（来源：IT之家）', u:'https://www.ithome.com/1/047/180.htm'},
     {c:'MEDPHARMA', d:'2026-12-24T19:04', t:'AI驱动医药研发体系变革加速 近20家A股公司布局AI制药', s:'AI驱动医药研发体系变革加速 近20家A股公司布局AI制药（来源：头条医药AI）', u:'https://www.toutiao.com/article/7722824777160819210/'},
     {c:'HOT', d:'2026-12-24T19:00', t:'我不再养虾了，因为所有 AI 都越来越像龙虾了', s:'龙虾的一生，AI 的一年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'MODEL', d:'2026-12-24T18:54', t:'南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程', s:'南京大学计算机软件新技术国家重点实验室、人工智能学院与华为诺亚方舟实验室的研究人员发布论文，探索利用大语言模型（LLM）…（来源：IT之家）', u:'https://www.ithome.com/1/047/142.htm'},
-    {c:'MODEL', d:'2026-12-24T18:44', t:'Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件', s:'安全研究机构 JFrog 发现，Hugging Face 平台上存在一个经过恶意篡改的阿里 Qwen4 模型，利用隐藏在…（来源：IT之家）', u:'https://www.ithome.com/1/047/138.htm'},
     {c:'MODEL', d:'2026-12-24T18:44', t:'phimint：Rust 写的终端 AI 编程 agent — v0.18.0 发布：精简优化工具、新增 --headless', s:'phimint v0.18.0 已发布（2026-12-24）。phimint 是一个用 Rust 写的终端 AI 编程…（来源：OSCHINA）', u:'https://www.oschina.net/news/504527'},
     {c:'MODEL', d:'2026-12-24T18:35', t:'芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场', s:'12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会（来源：量子位）', u:'https://www.qbitai.com/2026/12/519330.html'},
     {c:'FUNDING', d:'2026-12-24T18:27', t:'前次募投未达预期又要押注机器人，瑞松科技拟再募资7.84亿', s:'再募七亿押注机器人（来源：钛媒体）', u:'https://www.tmtpost.com/8251986.html'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-24T18:15', t:'面壁发布MiniCPM-o 5.5，35B全模态模型跑上iPad', s:'Skydive偏向桌面视觉且难以进行语音交互，GPT-Live属于纯前端透传并高度依赖后端，MiniCPM-o 5.5希…（来源：钛媒体）', u:'https://www.tmtpost.com/8251632.html'},
   ];
   const TIMELINE = [
+    ['12-24 23:42','联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能'],
+    ['12-24 23:23','三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新'],
     ['12-24 23:08','Anthropic 股价持续反弹：盘中创历史新高，相比最低点价格翻倍'],
     ['12-24 22:58','OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快'],
     ['12-24 22:44','米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款'],
     ['12-24 22:38','曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量'],
-    ['12-24 22:29','三代模型，一条长线：面壁智能要把AI带进生活现场'],
-    ['12-24 22:24','北大国际医生落地：普通人看病的难题，有了一站式答案'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:356736, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:343193, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327719, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242983, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211623, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164586, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160308, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149245, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133168, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128566, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:356748, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:343201, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327736, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242986, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211648, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164594, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160312, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149248, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133179, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128569, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
