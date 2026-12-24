@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-24T19:31:52",
+  "updated": "2026-12-24T20:01:47",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-24T19:37",
+      "t": "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片",
+      "s": "日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/180.htm"
+    },
     {
       "c": "MEDPHARMA",
       "d": "2026-12-24T19:04",
@@ -53,7 +60,7 @@
     {
       "c": "MODEL",
       "d": "2026-12-24T18:25",
-      "t": "消息称 Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
+      "t": "消息称月之暗面 Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
       "s": "据《晚点 LatePost》今日报道，月之暗面（Kimi）已正式组建具身智能研究团队，人员多来自 Kimi 原多模态预训…（来源：IT之家）",
       "u": "https://www.ithome.com/1/047/100.htm"
     },
@@ -130,19 +137,16 @@
     {
       "c": "HOT",
       "d": "2026-12-24T17:38",
-      "t": "A轮还没融完，先当上了VC",
-      "s": "机器人做VC。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8252009.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-24T17:34",
-      "t": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型",
-      "s": "据首尔市政府 12 月 24 日公布，面向首尔居住青年的“青年 AI 成长券”申请起始日程由原定的 2027 年 1 月…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/038.htm"
+      "t": "对话联想凌拓 CEO 杨旭：AI 时代，存储厂商如何寻找增量？",
+      "s": "一家大型汽车企业的 CIO，最近向联想凌拓 CEO 杨旭提出了一个看似基础的问题：企业到底有哪些数据？这家企业经历过数轮…（来源：雷锋网）",
+      "u": "https://www.leiphone.com/category/ai/eGcLWY2HisWD7Hnx.html"
     }
   ],
   "timeline": [
+    [
+      "12-24 19:37",
+      "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片"
+    ],
     [
       "12-24 19:04",
       "AI驱动医药研发体系变革加速 近20家A股公司布局AI制药"
@@ -162,10 +166,6 @@
     [
       "12-24 18:44",
       "phimint：Rust 写的终端 AI 编程 agent — v0.18.0 发布：精简优化工具、新增 --headless"
-    ],
-    [
-      "12-24 18:35",
-      "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 356589,
+      "s": 356605,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343116,
+      "s": 343121,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 327662,
+      "s": 327672,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211506,
+      "s": 211517,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164529,
+      "s": 164541,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160287,
+      "s": 160286,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149216,
+      "s": 149222,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133102,
+      "s": 133106,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128540,
+      "s": 128544,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
