@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T08:02:37",
+  "updated": "2026-12-24T08:32:33",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-24T08:25",
+      "t": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
+      "s": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40% · 我国网民规模达 11.34 亿，生成…（来源：爱范儿）",
+      "u": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-24T07:58",
+      "t": "Cloudflare：AI 驱动的网络攻击激增，12 月以来安全事件求助量暴涨 3000%",
+      "s": "Cloudflare 当地时间 12 月 22 日发布报告称，过去一个月，利用 AI 发起的网络攻击大幅增加。到 12 …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/046/628.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-24T07:54",
@@ -49,13 +63,6 @@
       "t": "Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截",
       "s": "据 TechCrunch 当地时间 12 月 23 日报道，Anthropic 员工及两份最新独立研究报告披露，这家全球…（来源：IT之家）",
       "u": "https://www.ithome.com/1/046/617.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-24T07:03",
-      "t": "OpenAI 奥尔特曼：某些方面 AI 已经比人聪明了，呼吁给 AI 智商“戴上紧箍咒”",
-      "s": "OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）今天（12 月 24 日）在 X 平台发布推文，当前是…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/046/614.htm"
     },
     {
       "c": "MODEL",
@@ -133,16 +140,17 @@
       "t": "杨植麟和梁文锋，争当“闪电侠”",
       "s": "月之暗面发布首款Flash模型，价格对齐DeepSeek V4.1 Flash（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8249698.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-23T17:07",
-      "t": "Cortrix v1.0.0-rc.2 预发布：FiQA 召回率相对提升 24.4%，代码改用 Apache 2.0",
-      "s": "开源的 Semantic Storage（语义存储）项目 Cortrix 发布 v1.0.0-rc.2，这是预发布版本…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504499"
     }
   ],
   "timeline": [
+    [
+      "12-24 08:25",
+      "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」"
+    ],
+    [
+      "12-24 07:58",
+      "Cloudflare：AI 驱动的网络攻击激增，12 月以来安全事件求助量暴涨 3000%"
+    ],
     [
       "12-24 07:54",
       "OpenAI 展示 GPT-Ada 动画创作能力：通过编程构建完整 3D 世界，每个细节均可独立编辑"
@@ -158,14 +166,6 @@
     [
       "12-24 07:30",
       "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备"
-    ],
-    [
-      "12-24 07:25",
-      "SK 海力士官宣超 13 万亿韩元投资计划，加码 AI 与半导体基金"
-    ],
-    [
-      "12-24 07:22",
-      "特斯拉高管段鹏飞透露：Cybercab 将支持“指哪开哪”"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 356203,
+      "s": 356207,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 342901,
+      "s": 342904,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 327479,
+      "s": 327484,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242880,
+      "s": 242882,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211297,
+      "s": 211302,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164370,
+      "s": 164372,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160249,
+      "s": 160250,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149146,
+      "s": 149147,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 132907,
+      "s": 132914,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128442,
+      "s": 128443,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
