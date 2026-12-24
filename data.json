@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-24T20:32:15",
+  "updated": "2026-12-24T21:02:48",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-24T20:46",
+      "t": "英伟达腰斩兔死狐悲——AI产业链的股权、订单与风险传导",
+      "s": "对处于该链条上的每一家企业而言，风险管理的重心均在其自身资产负债表：对单一客户的股权、担保与应收账款，能否承受该客户一次…（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8252449.html"
+    },
     {
       "c": "INDUSTRY",
       "d": "2026-12-24T19:37",
@@ -133,16 +140,13 @@
       "t": "“大空头”伯里谈Anthropic：会做空，而且时机已近",
       "s": "伯里称AI泡沫已破，将做空Anthropic，2027年显现。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8252111.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-24T17:38",
-      "t": "对话联想凌拓 CEO 杨旭：AI 时代，存储厂商如何寻找增量？",
-      "s": "一家大型汽车企业的 CIO，最近向联想凌拓 CEO 杨旭提出了一个看似基础的问题：企业到底有哪些数据？这家企业经历过数轮…（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/ai/eGcLWY2HisWD7Hnx.html"
     }
   ],
   "timeline": [
+    [
+      "12-24 20:46",
+      "英伟达腰斩兔死狐悲——AI产业链的股权、订单与风险传导"
+    ],
     [
       "12-24 19:37",
       "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片"
@@ -162,10 +166,6 @@
     [
       "12-24 18:44",
       "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件"
-    ],
-    [
-      "12-24 18:44",
-      "phimint：Rust 写的终端 AI 编程 agent — v0.18.0 发布：精简优化工具、新增 --headless"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 356625,
+      "s": 356639,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343126,
+      "s": 343138,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 327674,
+      "s": 327681,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242958,
+      "s": 242960,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211531,
+      "s": 211544,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164551,
+      "s": 164556,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160290,
+      "s": 160292,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149223,
+      "s": 149226,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133114,
+      "s": 133122,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128547,
+      "s": 128549,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
