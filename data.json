@@ -1,12 +1,33 @@
 {
-  "updated": "2026-12-24T19:02:48",
+  "updated": "2026-12-24T19:31:52",
   "news": [
+    {
+      "c": "MEDPHARMA",
+      "d": "2026-12-24T19:04",
+      "t": "AI驱动医药研发体系变革加速 近20家A股公司布局AI制药",
+      "s": "AI驱动医药研发体系变革加速 近20家A股公司布局AI制药（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7722824777160819210/"
+    },
     {
       "c": "HOT",
       "d": "2026-12-24T19:00",
       "t": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
       "s": "龙虾的一生，AI 的一年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）",
       "u": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-24T18:54",
+      "t": "南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程",
+      "s": "南京大学计算机软件新技术国家重点实验室、人工智能学院与华为诺亚方舟实验室的研究人员发布论文，探索利用大语言模型（LLM）…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/142.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-24T18:44",
+      "t": "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件",
+      "s": "安全研究机构 JFrog 发现，Hugging Face 平台上存在一个经过恶意篡改的阿里 Qwen4 模型，利用隐藏在…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/138.htm"
     },
     {
       "c": "MODEL",
@@ -119,33 +140,24 @@
       "t": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型",
       "s": "据首尔市政府 12 月 24 日公布，面向首尔居住青年的“青年 AI 成长券”申请起始日程由原定的 2027 年 1 月…（来源：IT之家）",
       "u": "https://www.ithome.com/1/047/038.htm"
-    },
-    {
-      "c": "FUNDING",
-      "d": "2026-12-24T17:26",
-      "t": "机器人不必长得像人，优艾智合要去香港IPO",
-      "s": "搬东西的机器人，没有看仪表的机器人赚钱。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8251801.html"
-    },
-    {
-      "c": "MEDDEVICE",
-      "d": "2026-12-24T17:11",
-      "t": "六项国标落地 智能医疗器械迎规范",
-      "s": "六项国标落地 智能医疗器械迎规范（来源：头条设备AI）",
-      "u": "https://www.toutiao.com/article/7722795226800095780/"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-24T17:07",
-      "t": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "s": "开源RSI4S-Bench，实测科研Agent递归自我改进（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519301.html"
     }
   ],
   "timeline": [
     [
+      "12-24 19:04",
+      "AI驱动医药研发体系变革加速 近20家A股公司布局AI制药"
+    ],
+    [
       "12-24 19:00",
       "我不再养虾了，因为所有 AI 都越来越像龙虾了"
+    ],
+    [
+      "12-24 18:54",
+      "南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程"
+    ],
+    [
+      "12-24 18:44",
+      "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件"
     ],
     [
       "12-24 18:44",
@@ -154,18 +166,6 @@
     [
       "12-24 18:35",
       "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场"
-    ],
-    [
-      "12-24 18:27",
-      "前次募投未达预期又要押注机器人，瑞松科技拟再募资7.84亿"
-    ],
-    [
-      "12-24 18:25",
-      "消息称 Kimi 组建团队探索具身智能，舞肌前算法研究员加盟"
-    ],
-    [
-      "12-24 18:23",
-      "6 万条对话只处理 192 条，Farsight 让数据库按需调用大模型"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 356578,
+      "s": 356589,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343106,
+      "s": 343116,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 327652,
+      "s": 327662,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242949,
+      "s": 242954,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211489,
+      "s": 211506,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164523,
+      "s": 164529,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160285,
+      "s": 160287,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149215,
+      "s": 149216,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133094,
+      "s": 133102,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128539,
+      "s": 128540,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
