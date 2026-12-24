@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-24T17:03:22",
+  "updated": "2026-12-24T17:05:02",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-24T17:01",
+      "t": "AI 会写代码，但它知道哪些代码该删吗？",
+      "s": "让编程智能体清理一个 Python 代码仓库，只告诉它删掉过时的代码，不指定文件和函数，它会在哪里停手？新加坡国立大学的…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/doc/855"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-24T16:47",
@@ -121,28 +128,25 @@
       "u": "https://www.tmtpost.com/8251637.html"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-24T14:42",
-      "t": "Bitdeer Expands AI Infrastructure Business With Low-Cost, High-Speed Inference",
-      "s": "Bitdeer Expands AI Infrastructure Business With Lo…（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8251803.html"
+      "c": "MODEL",
+      "d": "2026-12-24T14:59",
+      "t": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "s": "将大语言模型领域的强化学习方法，用到机器人操作上。（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/519232.html"
     },
     {
       "c": "MODEL",
-      "d": "2026-12-24T14:37",
-      "t": "腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型",
-      "s": "腾讯刚刚发布并开源了混元 Hy4.1 flash，称该版本通过进一步扩大后训练的规模，在日常办公、前端生成和电脑操作三类…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504513/hunyuan-hy-4-1-flash"
-    },
-    {
-      "c": "INDUSTRY",
-      "d": "2026-12-24T14:34",
-      "t": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
-      "s": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世…（来源：雷锋网）",
-      "u": "https://www.leiphone.com/category/transportation/Bw2VTfo6q9BhRPBB.html"
+      "d": "2026-12-24T14:45",
+      "t": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "s": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/519214.html"
     }
   ],
   "timeline": [
+    [
+      "12-24 17:01",
+      "AI 会写代码，但它知道哪些代码该删吗？"
+    ],
     [
       "12-24 16:47",
       "腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系"
@@ -162,10 +166,6 @@
     [
       "12-24 16:07",
       "英伟达 H-1B 签证基本薪资曝光，部分软件工程师与 AI 研究员超 40 万美元"
-    ],
-    [
-      "12-24 16:02",
-      "网安危机令打印机厂商成意外赢家：施乐股价过去五天大涨超 110%"
     ]
   ],
   "skills": [
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164486,
+      "s": 164487,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
