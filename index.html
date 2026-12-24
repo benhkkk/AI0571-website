@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-24T21:21', t:'董事会“紧急”决议，ST华谊把“狄仁杰”押给了《持械入宋》总策划', s:'华谊兄弟的AI电影能成功么？（来源：钛媒体）', u:'https://www.tmtpost.com/8252470.html'},
     {c:'HOT', d:'2026-12-24T20:46', t:'英伟达腰斩兔死狐悲——AI产业链的股权、订单与风险传导', s:'对处于该链条上的每一家企业而言，风险管理的重心均在其自身资产负债表：对单一客户的股权、担保与应收账款，能否承受该客户一次…（来源：钛媒体）', u:'https://www.tmtpost.com/8252449.html'},
     {c:'INDUSTRY', d:'2026-12-24T19:37', t:'瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片', s:'日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体…（来源：IT之家）', u:'https://www.ithome.com/1/047/180.htm'},
     {c:'MEDPHARMA', d:'2026-12-24T19:04', t:'AI驱动医药研发体系变革加速 近20家A股公司布局AI制药', s:'AI驱动医药研发体系变革加速 近20家A股公司布局AI制药（来源：头条医药AI）', u:'https://www.toutiao.com/article/7722824777160819210/'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-24T17:49', t:'腾讯旗下顶级 AI 部门“优图实验室”进行组织调整', s:'12 月 24 日，根据多方媒体报道，腾讯决定调整优图实验室业务，撤销该组织，相关业务整合进腾讯云与智慧产业事业群（CS…（来源：OSCHINA）', u:'https://www.oschina.net/news/504522'},
     {c:'HOT', d:'2026-12-24T17:48', t:'消息称三星电机玻璃基板通过博通初步测试，台积电负责封装', s:'据韩媒 The Elec 今天报道，三星电机用于的玻璃基板已经通过博通首轮可靠性评估，该产品在搭载 AI 芯片和无源器件…（来源：IT之家）', u:'https://www.ithome.com/1/047/060.htm'},
     {c:'MEDPHARMA', d:'2026-12-24T17:46', t:'全球第一！国产AI打破新药结构预测天花板，首选成功率达82%', s:'亮出中国版“AI联合科学家”（来源：量子位）', u:'https://www.qbitai.com/2026/12/519324.html'},
-    {c:'HOT', d:'2026-12-24T17:39', t:'“大空头”伯里谈Anthropic：会做空，而且时机已近', s:'伯里称AI泡沫已破，将做空Anthropic，2027年显现。（来源：钛媒体）', u:'https://www.tmtpost.com/8252111.html'},
   ];
   const TIMELINE = [
+    ['12-24 21:21','董事会“紧急”决议，ST华谊把“狄仁杰”押给了《持械入宋》总策划'],
     ['12-24 20:46','英伟达腰斩兔死狐悲——AI产业链的股权、订单与风险传导'],
     ['12-24 19:37','瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片'],
     ['12-24 19:04','AI驱动医药研发体系变革加速 近20家A股公司布局AI制药'],
     ['12-24 19:00','我不再养虾了，因为所有 AI 都越来越像龙虾了'],
     ['12-24 18:54','南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程'],
-    ['12-24 18:44','Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:356639, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:343138, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327681, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242960, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211544, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164556, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160292, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149226, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133122, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128549, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:356661, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:343147, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:327688, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:242964, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211567, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164560, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160294, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149230, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133131, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128555, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
