@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T00:01:28",
+  "updated": "2026-12-25T00:31:23",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-25T00:17",
+      "t": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
+      "s": "据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/239.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-24T23:55",
+      "t": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
+      "s": "据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/237.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-24T23:42",
@@ -58,13 +72,6 @@
       "u": "https://www.tmtpost.com/8250297.html"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-24T22:09",
-      "t": "算力需求倍数级增长：华为乾崑智驾 2026 年将 80 亿研发费用投入云端训练与算力",
-      "s": "华为智能汽车解决方案 BU 官方微博昨日发布视频披露了一组数据：2026 年，华为乾崑智驾将 200 亿研发投入中的 8…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/206.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-24T21:40",
       "t": "人形机器人进厂，自动化设备榜前十有五家工控企业",
@@ -84,13 +91,6 @@
       "t": "英伟达腰斩兔死狐悲——AI产业链的股权、订单与风险传导",
       "s": "对处于该链条上的每一家企业而言，风险管理的重心均在其自身资产负债表：对单一客户的股权、担保与应收账款，能否承受该客户一次…（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8252449.html"
-    },
-    {
-      "c": "INDUSTRY",
-      "d": "2026-12-24T19:37",
-      "t": "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片",
-      "s": "日本芯片制造商 Renesas（瑞萨电子）当地时间今日宣布与该国人形机器人企业 Atom 签署谅解备忘录，双方将在半导体…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/180.htm"
     },
     {
       "c": "MEDPHARMA",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-25 00:17",
+      "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查"
+    ],
+    [
+      "12-24 23:55",
+      "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路"
+    ],
+    [
       "12-24 23:42",
       "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能"
     ],
@@ -158,14 +166,6 @@
     [
       "12-24 22:58",
       "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快"
-    ],
-    [
-      "12-24 22:44",
-      "米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款"
-    ],
-    [
-      "12-24 22:38",
-      "曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 356748,
+      "s": 356761,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343201,
+      "s": 343213,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 327736,
+      "s": 327766,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 242986,
+      "s": 242990,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211648,
+      "s": 211663,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164594,
+      "s": 164603,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160312,
+      "s": 160316,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149248,
+      "s": 149251,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133179,
+      "s": 133187,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128569,
+      "s": 128574,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
