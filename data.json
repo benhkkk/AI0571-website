@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T12:01:33",
+  "updated": "2026-12-25T12:31:28",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-25T12:12",
+      "t": "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会",
+      "s": "大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力…（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8249428.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-25T11:40",
+      "t": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益",
+      "s": "当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/376.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-25T11:21",
@@ -86,13 +100,6 @@
       "u": "https://www.tmtpost.com/8248947.html"
     },
     {
-      "c": "MEDPHARMA",
-      "d": "2026-12-25T09:35",
-      "t": "总市值 8 个月上涨 33%！AI 药物研发带火超百家生命科技企业",
-      "s": "AI 药物研发热潮正在为生命科学设备行业带来新的增长预期。当地时间 23 日，英国《金融时报》公布的分析称，2026 年…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/289.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-25T09:13",
       "t": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -133,16 +140,17 @@
       "t": "三代模型，一条长线：面壁智能要把AI带进生活现场",
       "s": "全球首个原生全双工全模态智能体模型MiniCPM-o 5.5正式亮相。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8252328.html"
-    },
-    {
-      "c": "INDUSTRY",
-      "d": "2026-12-24T22:24",
-      "t": "北大国际医生落地：普通人看病的难题，有了一站式答案",
-      "s": "专业AI打底、专家接力护航，把“看病难”拆成可落地的服务。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8250297.html"
     }
   ],
   "timeline": [
+    [
+      "12-25 12:12",
+      "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会"
+    ],
+    [
+      "12-25 11:40",
+      "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益"
+    ],
     [
       "12-25 11:21",
       "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存"
@@ -158,14 +166,6 @@
     [
       "12-25 11:13",
       "围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过"
-    ],
-    [
-      "12-25 10:49",
-      "具身大脑之争，中联重科把模型装进挖掘机"
-    ],
-    [
-      "12-25 10:16",
-      "国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357018,
+      "s": 357031,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343377,
+      "s": 343383,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 328245,
+      "s": 328263,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243048,
+      "s": 243047,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211962,
+      "s": 211973,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164723,
+      "s": 164725,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160360,
+      "s": 160363,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133312,
+      "s": 133319,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128628,
+      "s": 128630,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
