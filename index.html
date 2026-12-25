@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-25T21:35', t:'沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”', s:'沐曦股份高级副总裁孙国梁在接受科创板日报采访时表示，国产算力已经跨过“可用”关口，对于当前主流的国产优势模型，国产芯片已…（来源：IT之家）', u:'https://www.ithome.com/1/047/741.htm'},
     {c:'MODEL', d:'2026-12-25T21:28', t:'DeepSeek Search API 现已支持图片搜索：以文搜图、以图搜图', s:'DeepSeek API 官方文档今日更新，Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提…（来源：IT之家）', u:'https://www.ithome.com/1/047/740.htm'},
     {c:'MODEL', d:'2026-12-25T21:20', t:'京东宣布上线行业首个 Computer Use 语音支付，用户开口说句话就能完成支付', s:'12 月 25 日，京东宣布 PC 端（IT之家注：官方演示为 PC 网页端）上线语音支付功能，行业首个面向 AI 操作…（来源：IT之家）', u:'https://www.ithome.com/1/047/739.htm'},
     {c:'MODEL', d:'2026-12-25T20:59', t:'智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得', s:'智谱 ZCode 今日宣布推出 GLM-5.4 圣诞 Token 礼包，每个账号可领取 1 亿 Token，分两轮发放…（来源：IT之家）', u:'https://www.ithome.com/1/047/736.htm'},
@@ -474,31 +475,30 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'INDUSTRY', d:'2026-12-25T17:55', t:'活动招募｜从CES看出海品牌新竞争：台上拼创新，台下拼“AI 经营力”', s:'2027 年 1 月 6 日至 9 日，钛媒体特邀中国生态合作伙伴 Shopify 将在拉斯维加斯为中国出海品牌提供专属…（来源：钛媒体）', u:'https://www.tmtpost.com/8252431.html'},
     {c:'HOT', d:'2026-12-25T17:51', t:'字节的2026：一个豆包，两种生意', s:'为了做好一个AI助手，字节为什么需要重新安排这么多生意？这家出了名的“App工厂”，究竟想用一个“豆包”换来什么？（来源：钛媒体）', u:'https://www.tmtpost.com/8249723.html'},
     {c:'MEDPHARMA', d:'2026-12-25T17:51', t:'英矽智能停用头部大模型背后，AI制药到了真实临界点', s:'英矽智能停用头部大模型背后，AI制药到了真实临界点（来源：钛媒体）', u:'https://www.tmtpost.com/8252739.html'},
-    {c:'INDUSTRY', d:'2026-12-25T17:43', t:'AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符', s:'针对 AI 录音设备公司 Plaud 计划撤离中国市场的传闻，Plaud 合伙人、全球销售与增长营销负责人孙驰（Raym…（来源：IT之家）', u:'https://www.ithome.com/1/047/633.htm'},
     {c:'HOT', d:'2026-12-25T16:54', t:'花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感', s:'我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物）#欢迎关注爱范儿官方微信公众号：爱范儿（…（来源：爱范儿）', u:'https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-25T15:33', t:'腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速', s:'腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速（来源：量子位）', u:'https://www.qbitai.com/2026/12/519501.html'},
     {c:'HOT', d:'2026-12-25T15:27', t:'卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究', s:'Adam之父也差点丢饭碗（来源：量子位）', u:'https://www.qbitai.com/2026/12/519486.html'},
     {c:'HOT', d:'2026-12-25T15:24', t:'谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了', s:'脏数据清洗、网页开发一句话搞定（来源：量子位）', u:'https://www.qbitai.com/2026/12/519467.html'},
   ];
   const TIMELINE = [
+    ['12-25 21:35','沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”'],
     ['12-25 21:28','DeepSeek Search API 现已支持图片搜索：以文搜图、以图搜图'],
     ['12-25 21:20','京东宣布上线行业首个 Computer Use 语音支付，用户开口说句话就能完成支付'],
     ['12-25 20:59','智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得'],
     ['12-25 20:52','AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic'],
     ['12-25 20:43','亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢'],
-    ['12-25 20:39','税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:357297, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:343553, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:328523, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243119, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212149, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164842, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160406, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149335, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133459, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128699, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:357311, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:343562, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:328541, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243121, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212154, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164845, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160409, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149337, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133468, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128705, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
