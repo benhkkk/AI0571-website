@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-25T14:31:25",
+  "updated": "2026-12-25T15:01:20",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-25T14:29",
+      "t": "国内首款光追显卡来了！摩尔线程 MDC 2026 将发布下一代桌面 GPU",
+      "s": "摩尔线程近日接连发布两张产品预热海报，为将于 12 月 29 日至 30 日在北京举行的 MUSA 开发者大会（MDC …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/448.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-25T14:17",
@@ -21,6 +28,13 @@
       "t": "机器狗不用加装机械臂：一条前腿搞定 10 项双臂操作任务，还能直接部署宇树 Go2 真机",
       "s": "想让机器狗像人形机器人一样执行精细任务，常见的解法是给它安装一条机械臂。然而，这一做法将操作重心完全放在了机械臂上，原本…（来源：IT之家）",
       "u": "https://www.ithome.com/1/047/428.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-25T14:04",
+      "t": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "s": "模型、MCP、Agent三大网关合一（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/519436.html"
     },
     {
       "c": "HOT",
@@ -101,13 +115,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-25T11:13",
-      "t": "围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过",
-      "s": "@棋士柯洁 昨日（12 月 24 日）发布微博，分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/336.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-25T10:49",
       "t": "具身大脑之争，中联重科把模型装进挖掘机",
       "s": "快思考与机器人本体、物理场景绑定，仍需要结合硬件与实际工况开展针对性研发，这也是装备厂商研发人形机器人的价值所在。（来源：钛媒体）",
@@ -133,16 +140,13 @@
       "t": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
       "s": "17个Agent，自己把婚结了、娃养了（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519354.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-25T08:38",
-      "t": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
-      "s": "· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enha…（来源：爱范儿）",
-      "u": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "timeline": [
+    [
+      "12-25 14:29",
+      "国内首款光追显卡来了！摩尔线程 MDC 2026 将发布下一代桌面 GPU"
+    ],
     [
       "12-25 14:17",
       "韩国海关旅客申报网站遭 AI 黑客攻击，约 86 万人个人信息疑似泄露"
@@ -156,16 +160,12 @@
       "机器狗不用加装机械臂：一条前腿搞定 10 项双臂操作任务，还能直接部署宇树 Go2 真机"
     ],
     [
+      "12-25 14:04",
+      "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代"
+    ],
+    [
       "12-25 14:03",
       "中国智能硬件出海，过去要说服消费者，现在还要说服 AI"
-    ],
-    [
-      "12-25 13:26",
-      "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍"
-    ],
-    [
-      "12-25 13:03",
-      "美团、红杉6.5折卖股，普渡科技估值却涨了20亿"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357078,
+      "s": 357098,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343420,
+      "s": 343430,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 328316,
+      "s": 328324,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243061,
+      "s": 243064,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212018,
+      "s": 212030,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164739,
+      "s": 164742,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160371,
+      "s": 160375,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149307,
+      "s": 149309,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133346,
+      "s": 133350,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128640,
+      "s": 128643,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
