@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-25T15:31:31",
+  "updated": "2026-12-25T16:01:47",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-25T15:48",
+      "t": "MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个",
+      "s": "腾讯云今日发文，介绍与 MiniMax 在大模型研发领域的最新合作进展。腾讯云表示，今年随着 MiniMax 从 M2.…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/520.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-25T15:08",
@@ -79,13 +86,6 @@
       "u": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-25T13:26",
-      "t": "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍",
-      "s": "市场研究机构 CounterPoint Research 发布报告，对苹果新款智能家居设备 HomeView 的战略定位…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/416.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-25T13:03",
       "t": "美团、红杉6.5折卖股，普渡科技估值却涨了20亿",
@@ -135,14 +135,18 @@
       "u": "https://www.tmtpost.com/8249409.html"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-25T10:09",
-      "t": "OpenAI卖起了早鸟票",
-      "s": "领先也有保质期。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8252312.html"
+      "c": "MODEL",
+      "d": "2026-12-25T09:13",
+      "t": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "s": "17个Agent，自己把婚结了、娃养了（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/519354.html"
     }
   ],
   "timeline": [
+    [
+      "12-25 15:48",
+      "MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个"
+    ],
     [
       "12-25 15:08",
       "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话"
@@ -162,10 +166,6 @@
     [
       "12-25 14:34",
       "Transformer 核心贡献者 Lukasz Kaiser 离开 OpenAI，曾领导研发 o1"
-    ],
-    [
-      "12-25 14:29",
-      "国内首款光追显卡来了！摩尔线程 MDC 2026 将发布下一代桌面 GPU"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357115,
+      "s": 357134,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343438,
+      "s": 343456,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 328344,
+      "s": 328359,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243069,
+      "s": 243068,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212043,
+      "s": 212061,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164747,
+      "s": 164753,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160379,
+      "s": 160384,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133361,
+      "s": 133375,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128648,
+      "s": 128652,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
