@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-25T09:00', t:'曝黑客用智能体攻击或探测 51 个美国政府机构，还成功入侵国防供应商', s:'据外媒 Cyberscoop 报道，当地时间 23 日，网络安全公司 SOCRadar 公布的研究显示，使用开源黑客框架…（来源：IT之家）', u:'https://www.ithome.com/1/047/271.htm'},
     {c:'MODEL', d:'2026-12-25T08:46', t:'马斯克砸 1640 亿美元建 4 大 AI 算力基地：SpaceX 疯狂扩张背后，全美多地居民说“不”', s:'科技媒体 Business Insider 昨日（12 月 24 日）发布博文，报道称全球首富埃隆 · 马斯克（Elon…（来源：IT之家）', u:'https://www.ithome.com/1/047/268.htm'},
     {c:'MODEL', d:'2026-12-25T08:38', t:'早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨', s:'· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enha…（来源：爱范儿）', u:'https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-25T08:32', t:'高盛首席美国经济学家警告：明年消费电子还得涨价', s:'想等硬件降价再升级游戏电脑的消费者，恐怕还要失望一段时间。当地时间 24 日，据《商业内幕》报道，高盛预计 AI 基础设…（来源：IT之家）', u:'https://www.ithome.com/1/047/263.htm'},
@@ -468,7 +469,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-25T07:58', t:'微软公布 AI 智能体网络犯罪对话记录：看似高效低成本，实际执行却频出乌龙', s:'当地时间 23 日，微软公布了一批 AI 智能体与人类操作者之间的对话记录，揭示了 AI 参与网络犯罪时令人意外的一面：…（来源：IT之家）', u:'https://www.ithome.com/1/047/256.htm'},
     {c:'MODEL', d:'2026-12-25T07:06', t:'承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写', s:'微软在博客发文，称公司团队利用 AI 智能体重构了 Windows 11 内置照片应用（Microsoft Photos…（来源：IT之家）', u:'https://www.ithome.com/1/047/245.htm'},
     {c:'MODEL', d:'2026-12-25T06:41', t:'消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出', s:'据外媒 SamMobile 报道，三星正在为 One UI 9.5 的 Galaxy Store 应用商店测试 AI 生…（来源：IT之家）', u:'https://www.ithome.com/1/047/241.htm'},
-    {c:'HOT', d:'2026-12-25T00:17', t:'高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查', s:'据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后…（来源：IT之家）', u:'https://www.ithome.com/1/047/239.htm'},
     {c:'MODEL', d:'2026-12-24T22:29', t:'三代模型，一条长线：面壁智能要把AI带进生活现场', s:'全球首个原生全双工全模态智能体模型MiniCPM-o 5.5正式亮相。（来源：钛媒体）', u:'https://www.tmtpost.com/8252328.html'},
     {c:'INDUSTRY', d:'2026-12-24T22:24', t:'北大国际医生落地：普通人看病的难题，有了一站式答案', s:'专业AI打底、专家接力护航，把“看病难”拆成可落地的服务。（来源：钛媒体）', u:'https://www.tmtpost.com/8250297.html'},
     {c:'HOT', d:'2026-12-24T21:40', t:'人形机器人进厂，自动化设备榜前十有五家工控企业', s:'79家公司的ESG-V综合评级为AA级3家、A级11家、BBB级18家、BB级16家、B级22家、CCC级7家、CC级1…（来源：钛媒体）', u:'https://www.tmtpost.com/8252522.html'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-24T18:23', t:'6 万条对话只处理 192 条，Farsight 让数据库按需调用大模型', s:'要列出 361,822 段航空服务对话中出现过的所有处理结果，需要让模型逐条读完吗？加州大学欧文分校的 Ashwin G…（来源：OSCHINA）', u:'https://www.oschina.net/doc/860'},
   ];
   const TIMELINE = [
+    ['12-25 09:00','曝黑客用智能体攻击或探测 51 个美国政府机构，还成功入侵国防供应商'],
     ['12-25 08:46','马斯克砸 1640 亿美元建 4 大 AI 算力基地：SpaceX 疯狂扩张背后，全美多地居民说“不”'],
     ['12-25 08:38','早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨'],
     ['12-25 08:32','高盛首席美国经济学家警告：明年消费电子还得涨价'],
     ['12-25 08:24','Edge AI Daily 早报（12月25日）'],
     ['12-25 08:14','OpenAI 筹建 AI 转型学院：年薪超 40 万美元招校长，培养“AI 落地推动者”'],
-    ['12-25 07:59','新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:356932, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:343332, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:328154, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243035, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211891, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164683, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:356942, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:343336, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:328165, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243037, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:211902, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:164690, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160346, u:'https://github.com/anthropics/claude-code', new:false},
     {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149282, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133278, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128605, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133280, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128611, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
