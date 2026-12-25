@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T13:01:32",
+  "updated": "2026-12-25T13:31:28",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-25T13:03",
+      "t": "美团、红杉6.5折卖股，普渡科技估值却涨了20亿",
+      "s": "百亿机器人独角兽，老股打了6.5折。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8252296.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-25T12:43",
+      "t": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
+      "s": "Rabbit 现已为旗下 R1 AI 设备推送全新 OS3 系统，并将此次更新称为这款此前市场反响不佳的硬件产品的“重生…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/403.htm"
+    },
     {
       "c": "INDUSTRY",
       "d": "2026-12-25T12:12",
@@ -59,6 +73,13 @@
     },
     {
       "c": "MODEL",
+      "d": "2026-12-25T11:13",
+      "t": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
+      "s": "国际数据公司（IDC）最新发布的《中国 AI 云市场半年度追踪，2026H1》显示，2026 年上半年中国 AI 云市场…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/335.htm"
+    },
+    {
+      "c": "MODEL",
       "d": "2026-12-25T10:49",
       "t": "具身大脑之争，中联重科把模型装进挖掘机",
       "s": "快思考与机器人本体、物理场景绑定，仍需要结合硬件与实际工况开展针对性研发，这也是装备厂商研发人形机器人的价值所在。（来源：钛媒体）",
@@ -94,20 +115,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-25T09:58",
-      "t": "两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为",
-      "s": "《堡垒之夜》开发商 Epic Games 在 X 平台发布声明，警告“玩家不得使用 AI 在公开岛屿中与其他玩家对战，否…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/299.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-25T09:51",
-      "t": "让 AI 干活可以躺平？25 岁女 CEO 揭秘：每周多加班 10 小时",
-      "s": "科技媒体 Business Insider 昨日（12 月 24 日）发布博文，以 25 岁女 CEO 阿姆丽塔 · 巴…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/298.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-25T09:49",
       "t": "直接跑通 CUDA编译器！5大难题盲测国产Agent对标Anthropic真实工作能力，结果出乎意料",
       "s": "一场 AI 生产力实测以及背后的思考。（来源：钛媒体）",
@@ -129,13 +136,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-25T08:24",
-      "t": "Edge AI Daily 早报（12月25日）",
-      "s": "OpenAI推进语音入口、900亿美元算力投入、数据换积分与联邦AI监管倡议；Anthropic测试Claude跨项目消…（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8252670.html"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-24T22:34",
       "t": "JimuBI 积木大屏 v2.6.0 发布，AI 一句话生成仪表盘",
       "s": "项目介绍 真正的 AI 大屏来了，一句话描述需求，AI 自动生成数据大屏与仪表盘，支持对话式修改优化 :sparkles…（来源：OSCHINA）",
@@ -143,6 +143,14 @@
     }
   ],
   "timeline": [
+    [
+      "12-25 13:03",
+      "美团、红杉6.5折卖股，普渡科技估值却涨了20亿"
+    ],
+    [
+      "12-25 12:43",
+      "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”"
+    ],
     [
       "12-25 12:12",
       "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会"
@@ -158,14 +166,6 @@
     [
       "12-25 11:37",
       "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别"
-    ],
-    [
-      "12-25 11:21",
-      "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存"
-    ],
-    [
-      "12-25 11:17",
-      "顶不住AI的压力，手机厂商又打起了砍掉充电器的主意"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357039,
+      "s": 357047,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343392,
+      "s": 343395,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 328274,
+      "s": 328288,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243052,
+      "s": 243056,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 211980,
+      "s": 211989,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164726,
+      "s": 164730,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160364,
+      "s": 160368,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149297,
+      "s": 149302,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133321,
+      "s": 133332,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128635,
+      "s": 128637,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
