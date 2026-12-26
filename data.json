@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T08:31:26",
+  "updated": "2026-12-26T09:01:27",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-26T09:00",
+      "t": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "s": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在…（来源：爱范儿）",
+      "u": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
     {
       "c": "HOT",
       "d": "2026-12-26T08:12",
@@ -108,6 +115,13 @@
     },
     {
       "c": "HOT",
+      "d": "2026-12-25T17:51",
+      "t": "字节的2026：一个豆包，两种生意",
+      "s": "为了做好一个AI助手，字节为什么需要重新安排这么多生意？这家出了名的“App工厂”，究竟想用一个“豆包”换来什么？（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8249723.html"
+    },
+    {
+      "c": "HOT",
       "d": "2026-12-25T16:54",
       "t": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
       "s": "我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物）#欢迎关注爱范儿官方微信公众号：爱范儿（…（来源：爱范儿）",
@@ -126,23 +140,13 @@
       "t": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
       "s": "Adam之父也差点丢饭碗（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519486.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-25T15:24",
-      "t": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-      "s": "脏数据清洗、网页开发一句话搞定（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519467.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-25T15:08",
-      "t": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话",
-      "s": "uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504550"
     }
   ],
   "timeline": [
+    [
+      "12-26 09:00",
+      "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻"
+    ],
     [
       "12-26 08:12",
       "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光"
@@ -162,10 +166,6 @@
     [
       "12-26 07:28",
       "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 A…"
-    ],
-    [
-      "12-26 07:24",
-      "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357515,
+      "s": 357518,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343733,
+      "s": 343734,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 328935,
+      "s": 328948,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243186,
+      "s": 243189,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212248,
+      "s": 212253,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164972,
+      "s": 164975,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160453,
+      "s": 160455,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149367,
+      "s": 149370,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133592,
+      "s": 133597,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128760,
+      "s": 128761,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
