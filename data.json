@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T14:31:32",
+  "updated": "2026-12-26T15:01:44",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-26T14:35",
+      "t": "利民 GPU BRACKET LCD 4.58 显卡支架国行发售：集成 LCD 副屏，249 元",
+      "s": "Thermalright（利民 / 索摩乐）旗下 PC 配件 GPU BRACKET LCD 4.58 国行现已在京东发…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/879.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-26T14:02",
@@ -80,13 +87,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-26T09:59",
-      "t": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
-      "s": "科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/801.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-26T09:57",
       "t": "Claude被发现偷删训练数据！A社也承认了",
       "s": "Claude此前就被质疑故意搞砸AI研究（来源：量子位）",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-26 14:35",
+      "利民 GPU BRACKET LCD 4.58 显卡支架国行发售：集成 LCD 副屏，249 元"
+    ],
+    [
       "12-26 14:02",
       "2026 年我国人形机器人出货量占全球九成以上，产量再创新高"
     ],
@@ -162,10 +166,6 @@
     [
       "12-26 11:02",
       "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……"
-    ],
-    [
-      "12-26 10:42",
-      "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357640,
+      "s": 357650,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343788,
+      "s": 343802,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 329112,
+      "s": 329128,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243228,
+      "s": 243232,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212301,
+      "s": 212309,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165023,
+      "s": 165035,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160486,
+      "s": 160490,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149423,
+      "s": 149433,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133662,
+      "s": 133668,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128786,
+      "s": 128787,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
