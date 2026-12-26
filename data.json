@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26T10:01:26",
+  "updated": "2026-12-26T10:31:22",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-26T09:59",
+      "t": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
+      "s": "科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/801.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-26T09:45",
+      "t": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
+      "s": "科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/798.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-26T09:43",
@@ -58,20 +72,6 @@
       "u": "https://www.ithome.com/1/047/780.htm"
     },
     {
-      "c": "FUNDING",
-      "d": "2026-12-26T07:54",
-      "t": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-      "s": "科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称一名 Cerebras 投资者已向美国…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/776.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-26T07:45",
-      "t": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-      "s": "英伟达研究员 @yukangchen_ 昨日（12 月 25 日）在 X 平台发布推文，宣布推出名为 nano-code…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/775.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-26T00:13",
       "t": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
@@ -121,13 +121,6 @@
       "u": "https://www.toutiao.com/article/7723178707556352548/"
     },
     {
-      "c": "INDUSTRY",
-      "d": "2026-12-25T17:55",
-      "t": "活动招募｜从CES看出海品牌新竞争：台上拼创新，台下拼“AI 经营力”",
-      "s": "2027 年 1 月 6 日至 9 日，钛媒体特邀中国生态合作伙伴 Shopify 将在拉斯维加斯为中国出海品牌提供专属…（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8252431.html"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-25T16:54",
       "t": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
@@ -140,9 +133,24 @@
       "t": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
       "s": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519501.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-25T15:27",
+      "t": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "s": "Adam之父也差点丢饭碗（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/519486.html"
     }
   ],
   "timeline": [
+    [
+      "12-26 09:59",
+      "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁"
+    ],
+    [
+      "12-26 09:45",
+      "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频"
+    ],
     [
       "12-26 09:43",
       "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度"
@@ -158,14 +166,6 @@
     [
       "12-26 09:17",
       "Edge AI Daily 早报（12月26日）"
-    ],
-    [
-      "12-26 09:15",
-      "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄"
-    ],
-    [
-      "12-26 09:14",
-      "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357532,
+      "s": 357538,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343742,
+      "s": 343744,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 328970,
+      "s": 328980,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243196,
+      "s": 243198,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212264,
+      "s": 212267,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 164986,
+      "s": 164989,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160462,
+      "s": 160466,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133610,
+      "s": 133611,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128765,
+      "s": 128766,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
