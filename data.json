@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T23:01:25",
+  "updated": "2026-12-26T23:31:23",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-26T23:04",
+      "t": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+      "s": "据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等创意性环节，应当由人类来完成…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/989.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-26T22:00",
@@ -56,13 +63,6 @@
       "t": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
       "s": "据韩媒每日经济新闻昨日报道，在明年 1 月于拉斯维加斯举办的全球最大 IT 及消费电子展 CES 2027 上，三星电子…（来源：IT之家）",
       "u": "https://www.ithome.com/1/047/960.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-26T17:02",
-      "t": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
-      "s": "近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/928.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-26 23:04",
+      "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成"
+    ],
+    [
       "12-26 22:00",
       "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业"
     ],
@@ -162,10 +166,6 @@
     [
       "12-26 20:35",
       "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型"
-    ],
-    [
-      "12-26 19:39",
-      "长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357862,
+      "s": 357875,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343977,
+      "s": 343985,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 329422,
+      "s": 329442,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243271,
+      "s": 243273,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212423,
+      "s": 212425,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165130,
+      "s": 165139,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160529,
+      "s": 160527,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149481,
+      "s": 149482,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133780,
+      "s": 133788,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128833,
+      "s": 128837,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
