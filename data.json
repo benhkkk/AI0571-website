@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26T19:31:19",
+  "updated": "2026-12-26T20:01:33",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-26T19:39",
+      "t": "长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等",
+      "s": "长城全新坦克 300 今日面向国内车主开启首次 OTA 推送，本次升级围绕 AI 座舱、苹果生态互联、电池管理与车机交互…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/968.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-26T19:25",
+      "t": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
+      "s": "据谷歌 Google Cloud 官方博客与通用汽车新闻室 12 月 22 日发布的信息，Google Cloud 与通…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/047/967.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-26T18:32",
@@ -49,20 +63,6 @@
       "t": "英机构改进 AI 模型提升天气预报精细度，预报误差降低约 13%",
       "s": "据新华社今日报道，英国气象局近日发布消息说，研究人员通过采用新的训练方法，使人工智能（AI）天气预报模型在具有预测大尺度…（来源：IT之家）",
       "u": "https://www.ithome.com/1/047/897.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-26T15:32",
-      "t": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
-      "s": "今天（12 月 26 日）在武汉光谷希尔顿酒店举办的“2026 上海海思开发者大会”上，华为旗下上海海思面向轻智能终端…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/896.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-26T15:28",
-      "t": "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理",
-      "s": "据央视新闻报道，全国数据工作会议于本月 25 日举行，会议提出，2027 年我国将深化全国一体化数据市场建设。据国家数据…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/894.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-26 19:39",
+      "长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等"
+    ],
+    [
+      "12-26 19:25",
+      "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ"
+    ],
+    [
       "12-26 18:32",
       "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练"
     ],
@@ -158,14 +166,6 @@
     [
       "12-26 16:09",
       "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波"
-    ],
-    [
-      "12-26 16:04",
-      "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点"
-    ],
-    [
-      "12-26 15:59",
-      "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357767,
+      "s": 357782,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343900,
+      "s": 343911,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 329272,
+      "s": 329292,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243253,
+      "s": 243256,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212374,
+      "s": 212378,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165084,
+      "s": 165087,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160518,
+      "s": 160516,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133723,
+      "s": 133733,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128817,
+      "s": 128818,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
