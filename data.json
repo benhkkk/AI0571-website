@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T16:31:29",
+  "updated": "2026-12-26T17:01:40",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-26T16:17",
+      "t": "AI圈发起“反Anthropic”运动，中国公司也下场了",
+      "s": "StartLux（原点星辉）成为国内首家明确表态“去Anthropic”的AI公司。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8253935.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-26T16:09",
@@ -100,13 +107,6 @@
       "u": "https://www.tmtpost.com/8253789.html"
     },
     {
-      "c": "MEDDEVICE",
-      "d": "2026-12-26T10:11",
-      "t": "喜报丨国标落地，医策科技参编我国首批人工智能医疗器械国家标准",
-      "s": "喜报丨国标落地，医策科技参编我国首批人工智能医疗器械国家标准（来源：头条设备AI）",
-      "u": "https://www.toutiao.com/article/7723429465635750436/"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-26T09:57",
       "t": "Claude被发现偷删训练数据！A社也承认了",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-26 16:17",
+      "AI圈发起“反Anthropic”运动，中国公司也下场了"
+    ],
+    [
       "12-26 16:09",
       "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波"
     ],
@@ -162,10 +166,6 @@
     [
       "12-26 15:32",
       "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0"
-    ],
-    [
-      "12-26 15:28",
-      "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357686,
+      "s": 357705,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343834,
+      "s": 343847,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 329176,
+      "s": 329186,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243240,
+      "s": 243243,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212336,
+      "s": 212342,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165048,
+      "s": 165050,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160503,
+      "s": 160507,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149451,
+      "s": 149454,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133694,
+      "s": 133695,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128798,
+      "s": 128803,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
