@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T17:31:32",
+  "updated": "2026-12-26T18:01:23",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-26T17:33",
+      "t": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战",
+      "s": "MateOne v0.3.0 现已正式发布！项目采用 Apache-2.0 开源协议，前后端（Rust 执行面 + Ja…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504562/mateone-0-3-0-released"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-26T17:02",
@@ -21,6 +28,13 @@
       "t": "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波",
       "s": "科技媒体 TechCrunch 昨日发文，盘点了 2026 年科技行业的一系列离奇事件。与去年相比，今年的种种怪象显得更…（来源：IT之家）",
       "u": "https://www.ithome.com/1/047/905.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-26T16:05",
+      "t": "通用代码生成器光船，特默尔尝鲜版四，上传生成哑数据模式",
+      "s": "通用代码生成器光船，特默尔尝鲜版四，上传生成哑数据模式 通用代码生成器光船，已发布特默尔尝鲜版四。此版本支持在人工智能和…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504561"
     },
     {
       "c": "MODEL",
@@ -63,20 +77,6 @@
       "t": "韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最“吃香”",
       "s": "据韩媒《文化日报》报道，Anthropic 不加区分地使用图书训练 AI 引发争议之际，一项调查显示，韩国约四分之一的出…（来源：IT之家）",
       "u": "https://www.ithome.com/1/047/892.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-26T14:43",
-      "t": "OpenAI要办学校了，年薪270万招六边形校长",
-      "s": "OpenAI要办学校了。（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519708.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-26T14:40",
-      "t": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
-      "s": "AI的数据供给，也要拼工业化（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519693.html"
     },
     {
       "c": "HOT",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-26 17:33",
+      "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战"
+    ],
+    [
       "12-26 17:02",
       "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源"
     ],
@@ -156,16 +160,12 @@
       "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波"
     ],
     [
+      "12-26 16:05",
+      "通用代码生成器光船，特默尔尝鲜版四，上传生成哑数据模式"
+    ],
+    [
       "12-26 16:04",
       "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点"
-    ],
-    [
-      "12-26 15:59",
-      "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮"
-    ],
-    [
-      "12-26 15:35",
-      "英机构改进 AI 模型提升天气预报精细度，预报误差降低约 13%"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 357716,
+      "s": 357729,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 343855,
+      "s": 343870,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 329208,
+      "s": 329221,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243246,
+      "s": 243249,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212344,
+      "s": 212354,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165061,
+      "s": 165069,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160508,
+      "s": 160510,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149456,
+      "s": 149461,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133700,
+      "s": 133705,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128805,
+      "s": 128808,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
