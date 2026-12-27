@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-27T09:01:16",
+  "updated": "2026-12-27T09:31:28",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-27T09:07",
+      "t": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+      "s": "这道门拦的是风险，还是别人的进度？（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8254231.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-27T08:53",
+      "t": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式",
+      "s": "粉丝团队 OpenGOAL 宣布将索尼 PS2 时代经典赛车游戏《Jak X: Combat Racing（杰克 X：战…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/014.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-27T08:47",
+      "t": "Edge AI Daily 早报（12月27日）",
+      "s": "马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；O…（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8254233.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-27T08:10",
@@ -49,13 +70,6 @@
       "t": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
       "s": "韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的…（来源：IT之家）",
       "u": "https://www.ithome.com/1/047/982.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-26T21:13",
-      "t": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
-      "s": "咨询公司贝恩 12 月 21 日发布报告《You Can Trust Us: Established Media's E…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/978.htm"
     },
     {
       "c": "HOT",
@@ -107,13 +121,6 @@
       "u": "https://www.tmtpost.com/8253848.html"
     },
     {
-      "c": "INDUSTRY",
-      "d": "2026-12-26T10:33",
-      "t": "PICO卖到15999，AI能救VR吗？",
-      "s": "AI改变了成本账，但没有激活消费市场。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8253789.html"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-26T09:57",
       "t": "Claude被发现偷删训练数据！A社也承认了",
@@ -133,16 +140,21 @@
       "t": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
       "s": "产业AI走向去中心化（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519504.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-26T09:17",
-      "t": "Edge AI Daily 早报（12月26日）",
-      "s": "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾…（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8253813.html"
     }
   ],
   "timeline": [
+    [
+      "12-27 09:07",
+      "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发"
+    ],
+    [
+      "12-27 08:53",
+      "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式"
+    ],
+    [
+      "12-27 08:47",
+      "Edge AI Daily 早报（12月27日）"
+    ],
     [
       "12-27 08:10",
       "表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星"
@@ -154,18 +166,6 @@
     [
       "12-27 07:13",
       "华擎推出 RBK-100 物理 AI 开发套件：自带 NUC BOX-358H 迷你主机、两条机械臂"
-    ],
-    [
-      "12-27 07:00",
-      "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能"
-    ],
-    [
-      "12-27 06:44",
-      "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成"
-    ],
-    [
-      "12-26 23:04",
-      "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358068,
+      "s": 358084,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344141,
+      "s": 344149,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 329767,
+      "s": 329772,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243323,
+      "s": 243327,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212546,
+      "s": 212551,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165279,
+      "s": 165280,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160582,
+      "s": 160583,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149512,
+      "s": 149514,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133902,
+      "s": 133905,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128897,
+      "s": 128901,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
