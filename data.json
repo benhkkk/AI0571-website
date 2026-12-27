@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-27T10:07:19",
+  "updated": "2026-12-27T10:31:26",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-27T10:24",
+      "t": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+      "s": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8252991.html"
+    },
     {
       "c": "HOT",
       "d": "2026-12-27T09:38",
@@ -133,16 +140,13 @@
       "t": "Claude被发现偷删训练数据！A社也承认了",
       "s": "Claude此前就被质疑故意搞砸AI研究（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519593.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-26T09:53",
-      "t": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "s": "6.3 Astra薅羊毛，薅了个寂寞（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519541.html"
     }
   ],
   "timeline": [
+    [
+      "12-27 10:24",
+      "驻场Anthropic三个月，METR发现85%攻击穿透监控"
+    ],
     [
       "12-27 09:38",
       "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势"
@@ -162,10 +166,6 @@
     [
       "12-27 09:07",
       "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发"
-    ],
-    [
-      "12-27 09:03",
-      "微软确认 WinXP 经典壁纸“Bliss”现代化致敬版本全程没用 AI，由团队成员利用业余时间手工打造"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358094,
+      "s": 358102,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344153,
+      "s": 344157,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 329786,
+      "s": 329796,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212557,
+      "s": 212562,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165288,
+      "s": 165290,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160586,
+      "s": 160587,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149517,
+      "s": 149520,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133919,
+      "s": 133922,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128902,
+      "s": 128904,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
