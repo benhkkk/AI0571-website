@@ -459,6 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-27T18:54', t:'AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要', s:'据 Business Insider 今日报道，美国音响设备厂商 Bose 首席执行官莉拉 · 斯奈德（Lila Sny…（来源：IT之家）', u:'https://www.ithome.com/1/048/218.htm'},
+    {c:'HOT', d:'2026-12-27T18:40', t:'限速与大睡，AI时代的“囚徒困境”', s:'AI正在步入速度控制权的争夺。（来源：钛媒体）', u:'https://www.tmtpost.com/8254449.html'},
+    {c:'HOT', d:'2026-12-27T18:40', t:'算力基建大变局，AI竞赛迎来新拐点？', s:'谁将成为最大的受益者？（来源：钛媒体）', u:'https://www.tmtpost.com/8254386.html'},
     {c:'HOT', d:'2026-12-27T18:24', t:'圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负', s:'据英国《星期日泰晤士报》报道，在新一代人工智能工具的助推下，黑客正趁圣诞假期对企业发起大规模网络攻击，英国约 14.3 …（来源：IT之家）', u:'https://www.ithome.com/1/048/215.htm'},
     {c:'MODEL', d:'2026-12-27T18:21', t:'Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控', s:'据 Windows Latest 于当地时间 12 月 27 日报道，微软 Windows 负责人帕万 · 达武卢里（P…（来源：IT之家）', u:'https://www.ithome.com/1/048/214.htm'},
     {c:'HOT', d:'2026-12-27T17:23', t:'川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力', s:'据金融时报今日报道，日本川崎重工首席执行官桥本康彦表示，人形机器人恐怕会陷入“样样通，样样松”的境地。他认为，中美企业竞…（来源：IT之家）', u:'https://www.ithome.com/1/048/206.htm'},
@@ -466,7 +469,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-27T16:28', t:'新加坡警方确认近期多起数据泄露事件涉 AI 攻击工具，已锁定部分相关人员身份', s:'据新加坡亚洲新闻台（CNA）当地时间 12 月 27 日报道，新加坡警察部队（SPF）与新加坡网络安全局（CSA）今日发…（来源：IT之家）', u:'https://www.ithome.com/1/048/187.htm'},
     {c:'HOT', d:'2026-12-27T15:53', t:'我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台', s:'据中新社报道，中国国际电子商务中心主任徐兴锋 26 日在江西南昌表示，商务部大数据监测显示，今年 1 月至 11 月的重…（来源：IT之家）', u:'https://www.ithome.com/1/048/175.htm'},
     {c:'MODEL', d:'2026-12-27T15:12', t:'怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude', s:'据韩联社报道，计算生物学家、首尔大学生命科学部副教授马丁 · 施泰因内格（Martin Steinegger）近日宣布停…（来源：IT之家）', u:'https://www.ithome.com/1/048/160.htm'},
-    {c:'MODEL', d:'2026-12-27T14:47', t:'马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型', s:'埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回…（来源：IT之家）', u:'https://www.ithome.com/1/048/139.htm'},
     {c:'MEDDEVICE', d:'2026-12-27T14:17', t:'医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少', s:'医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少（来源：头条设备AI）', u:'https://www.toutiao.com/article/7723863800914379273/'},
     {c:'MODEL', d:'2026-12-27T12:35', t:'模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了', s:'AI正式进入许愿创作时代（来源：量子位）', u:'https://www.qbitai.com/2026/12/519794.html'},
     {c:'HOT', d:'2026-12-27T12:32', t:'237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」', s:'神经网络只是通向AGI的「脚手架」吗？（来源：量子位）', u:'https://www.qbitai.com/2026/12/519778.html'},
@@ -477,28 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-27T09:17', t:'沉迷AI的老板们，生意更好做了吗？', s:'活干快了，钱没多赚。（来源：钛媒体）', u:'https://www.tmtpost.com/8254088.html'},
     {c:'MODEL', d:'2026-12-27T09:07', t:'AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发', s:'这道门拦的是风险，还是别人的进度？（来源：钛媒体）', u:'https://www.tmtpost.com/8254231.html'},
     {c:'MODEL', d:'2026-12-27T08:47', t:'Edge AI Daily 早报（12月27日）', s:'马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；O…（来源：钛媒体）', u:'https://www.tmtpost.com/8254233.html'},
-    {c:'FUNDING', d:'2026-12-26T21:50', t:'旧时代密码告危，量子计算创业投资已经抢起来了', s:'一场AI之外的创业潮，已悄然展开（来源：量子位）', u:'https://www.qbitai.com/2026/12/519737.html'},
-    {c:'HOT', d:'2026-12-26T21:08', t:'火箭运力？撑不起商业航天的万亿资本故事', s:'OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高（来源：钛媒体）', u:'https://www.tmtpost.com/8253391.html'},
   ];
   const TIMELINE = [
+    ['12-27 18:54','AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要'],
+    ['12-27 18:40','限速与大睡，AI时代的“囚徒困境”'],
+    ['12-27 18:40','算力基建大变局，AI竞赛迎来新拐点？'],
     ['12-27 18:24','圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负'],
     ['12-27 18:21','Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控'],
     ['12-27 17:23','川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力'],
-    ['12-27 16:58','AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍'],
-    ['12-27 16:28','新加坡警方确认近期多起数据泄露事件涉 AI 攻击工具，已锁定部分相关人员身份'],
-    ['12-27 15:53','我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358276, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344278, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:330000, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243387, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212655, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165401, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160616, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149561, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:134028, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128967, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358282, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344280, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:330020, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243390, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212660, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165413, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160619, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149566, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:134037, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128973, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
