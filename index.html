@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-27T14:47', t:'马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型', s:'埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回…（来源：IT之家）', u:'https://www.ithome.com/1/048/139.htm'},
     {c:'MODEL', d:'2026-12-27T14:36', t:'今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%', s:'据央视财经今日报道，国家广播电视总局数据显示，今年前 10 个月，全国上线微短剧近 55 万部，是去年全年的近 17 倍…（来源：IT之家）', u:'https://www.ithome.com/1/048/119.htm'},
     {c:'MEDDEVICE', d:'2026-12-27T14:17', t:'医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少', s:'医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少（来源：头条设备AI）', u:'https://www.toutiao.com/article/7723863800914379273/'},
     {c:'MEDPHARMA', d:'2026-12-27T13:33', t:'十年内用AI攻克所有疾病?一家中国AI制药公司的解题思路', s:'十年内用AI攻克所有疾病?一家中国AI制药公司的解题思路（来源：头条医药AI）', u:'https://www.toutiao.com/article/7723852850308137482/'},
@@ -471,7 +472,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-27T09:38', t:'AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势', s:'随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前…（来源：IT之家）', u:'https://www.ithome.com/1/048/023.htm'},
     {c:'FUNDING', d:'2026-12-27T09:17', t:'孙正义，危如累卵', s:'如今的AI融资市场，让他想起了26年前的互联网泡沫。（来源：钛媒体）', u:'https://www.tmtpost.com/8253999.html'},
     {c:'HOT', d:'2026-12-27T09:17', t:'沉迷AI的老板们，生意更好做了吗？', s:'活干快了，钱没多赚。（来源：钛媒体）', u:'https://www.tmtpost.com/8254088.html'},
-    {c:'MODEL', d:'2026-12-27T09:07', t:'索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项', s:'索尼近日通过邮件通知用户更新 PlayStation 隐私政策，明确表示可能使用玩家个人信息训练 AI 和机器学习模型…（来源：IT之家）', u:'https://www.ithome.com/1/048/017.htm'},
     {c:'MODEL', d:'2026-12-27T09:07', t:'AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发', s:'这道门拦的是风险，还是别人的进度？（来源：钛媒体）', u:'https://www.tmtpost.com/8254231.html'},
     {c:'MODEL', d:'2026-12-27T08:47', t:'Edge AI Daily 早报（12月27日）', s:'马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；O…（来源：钛媒体）', u:'https://www.tmtpost.com/8254233.html'},
     {c:'HOT', d:'2026-12-26T21:08', t:'火箭运力？撑不起商业航天的万亿资本故事', s:'OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高（来源：钛媒体）', u:'https://www.tmtpost.com/8253391.html'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MEDPHARMA', d:'2026-12-26T11:28', t:'近20家A股公司押注AI制药，谁在赚第一桶金?', s:'近20家A股公司押注AI制药，谁在赚第一桶金?（来源：头条医药AI）', u:'https://www.toutiao.com/article/7723449550312112667/'},
   ];
   const TIMELINE = [
+    ['12-27 14:47','马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型'],
     ['12-27 14:36','今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%'],
     ['12-27 14:17','医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少'],
     ['12-27 13:33','十年内用AI攻克所有疾病?一家中国AI制药公司的解题思路'],
     ['12-27 12:01','优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年'],
     ['12-27 11:11','美国佛罗里达州医疗机构 Orlando Health 遭黑客利用 ARTEX 自动化渗透测试框架攻击，改用纸笔处理部分工作'],
-    ['12-27 10:58','吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358192, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344224, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:329897, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243356, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212608, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165348, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160606, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149548, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133974, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128931, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358206, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344231, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:329914, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243360, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212612, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165355, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160608, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149552, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133980, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128938, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
