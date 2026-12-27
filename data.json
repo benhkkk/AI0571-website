@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-27T18:01:21",
+  "updated": "2026-12-27T18:31:21",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-27T18:24",
+      "t": "圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负",
+      "s": "据英国《星期日泰晤士报》报道，在新一代人工智能工具的助推下，黑客正趁圣诞假期对企业发起大规模网络攻击，英国约 14.3 …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/215.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-27T18:21",
+      "t": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
+      "s": "据 Windows Latest 于当地时间 12 月 27 日报道，微软 Windows 负责人帕万 · 达武卢里（P…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/214.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-27T17:23",
@@ -44,11 +58,11 @@
       "u": "https://www.ithome.com/1/048/139.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-27T14:36",
-      "t": "今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%",
-      "s": "据央视财经今日报道，国家广播电视总局数据显示，今年前 10 个月，全国上线微短剧近 55 万部，是去年全年的近 17 倍…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/119.htm"
+      "c": "MEDDEVICE",
+      "d": "2026-12-27T14:17",
+      "t": "医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少",
+      "s": "医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少（来源：头条设备AI）",
+      "u": "https://www.toutiao.com/article/7723863800914379273/"
     },
     {
       "c": "MODEL",
@@ -63,13 +77,6 @@
       "t": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
       "s": "神经网络只是通向AGI的「脚手架」吗？（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519778.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-27T12:01",
-      "t": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-      "s": "优必选工业人形机器人昨日累计下线突破 5000 台。从第 1000 台到第 5000 台，恰好一年。IT之家从优必选科技…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/097.htm"
     },
     {
       "c": "HOT",
@@ -133,16 +140,17 @@
       "t": "火箭运力？撑不起商业航天的万亿资本故事",
       "s": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8253391.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-26T19:41",
-      "t": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-      "s": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519715.html"
     }
   ],
   "timeline": [
+    [
+      "12-27 18:24",
+      "圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负"
+    ],
+    [
+      "12-27 18:21",
+      "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控"
+    ],
     [
       "12-27 17:23",
       "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力"
@@ -158,14 +166,6 @@
     [
       "12-27 15:53",
       "我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台"
-    ],
-    [
-      "12-27 15:12",
-      "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude"
-    ],
-    [
-      "12-27 14:47",
-      "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358267,
+      "s": 358276,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344269,
+      "s": 344278,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 329985,
+      "s": 330000,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243381,
+      "s": 243387,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212649,
+      "s": 212655,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165390,
+      "s": 165401,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149558,
+      "s": 149561,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134017,
+      "s": 134028,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128963,
+      "s": 128967,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
