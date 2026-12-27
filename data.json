@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T00:31:14",
+  "updated": "2026-12-28T01:01:35",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T00:46",
+      "t": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+      "s": "Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Re…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504566"
+    },
     {
       "c": "INDUSTRY",
       "d": "2026-12-27T23:20",
@@ -129,20 +136,17 @@
     },
     {
       "c": "FUNDING",
-      "d": "2026-12-26T21:50",
-      "t": "旧时代密码告危，量子计算创业投资已经抢起来了",
-      "s": "一场AI之外的创业潮，已悄然展开（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519737.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-26T19:41",
-      "t": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-      "s": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519715.html"
+      "d": "2026-12-27T09:17",
+      "t": "孙正义，危如累卵",
+      "s": "如今的AI融资市场，让他想起了26年前的互联网泡沫。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8253999.html"
     }
   ],
   "timeline": [
+    [
+      "12-28 00:46",
+      "XXL-AI v2.1.1 发布｜AI应用开发平台"
+    ],
     [
       "12-27 23:20",
       "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击"
@@ -162,10 +166,6 @@
     [
       "12-27 19:48",
       "比亚迪杨冬生：在售 L3 架构车型尚未获得相关公告，未来不能通过 OTA 升级获得 L3 功能"
-    ],
-    [
-      "12-27 19:33",
-      "9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358440,
+      "s": 358455,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344413,
+      "s": 344426,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330219,
+      "s": 330238,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212745,
+      "s": 212750,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165493,
+      "s": 165501,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160652,
+      "s": 160654,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149603,
+      "s": 149605,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134128,
+      "s": 134141,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129013,
+      "s": 129020,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
