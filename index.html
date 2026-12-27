@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-28T07:04', t:'法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵', s:'外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设施遭到网络…（来源：IT之家）', u:'https://www.ithome.com/1/048/271.htm'},
     {c:'MEDDEVICE', d:'2026-12-28T04:54', t:'中医人工智能舌诊仪与脉诊设备厂家推荐，云诊科技四诊机器人技术', s:'中医人工智能舌诊仪与脉诊设备厂家推荐，云诊科技四诊机器人技术（来源：头条设备AI）', u:'https://www.toutiao.com/article/7724089945920455222/'},
     {c:'MODEL', d:'2026-12-28T01:02', t:'Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付', s:'Termexo 是采用 MIT 许可证的本地优先 AI 编程终端工作台，支持 Windows、macOS 和 Linux…（来源：OSCHINA）', u:'https://www.oschina.net/news/504567'},
     {c:'MODEL', d:'2026-12-28T00:46', t:'XXL-AI v2.1.1 发布｜AI应用开发平台', s:'Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Re…（来源：OSCHINA）', u:'https://www.oschina.net/news/504566'},
@@ -469,7 +470,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-27T19:48', t:'比亚迪杨冬生：在售 L3 架构车型尚未获得相关公告，未来不能通过 OTA 升级获得 L3 功能', s:'比亚迪智能化发布会今晚举行，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生表示，面向消费者的 L3 自动驾驶功能落地…（来源：IT之家）', u:'https://www.ithome.com/1/048/225.htm'},
     {c:'MODEL', d:'2026-12-27T19:33', t:'9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误', s:'据韩联社当地时间 12 月 27 日报道，韩国科学技术信息通信部今日表示，为减少面向公众推出的 AI 服务“全民 AI”…（来源：IT之家）', u:'https://www.ithome.com/1/048/223.htm'},
     {c:'MODEL', d:'2026-12-27T19:08', t:'欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力', s:'据英国《金融时报》当地时间 12 月 27 日报道，在全球最先进人工智能模型的研发竞赛中，越来越多的欧洲政策制定者和科技…（来源：IT之家）', u:'https://www.ithome.com/1/048/220.htm'},
-    {c:'HOT', d:'2026-12-27T18:54', t:'AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要', s:'据 Business Insider 今日报道，美国音响设备厂商 Bose 首席执行官莉拉 · 斯奈德（Lila Sny…（来源：IT之家）', u:'https://www.ithome.com/1/048/218.htm'},
     {c:'MODEL', d:'2026-12-27T18:52', t:'OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界', s:'OpenAI发布《献给另一台机器的十四行诗》。（来源：钛媒体）', u:'https://www.tmtpost.com/8253360.html'},
     {c:'HOT', d:'2026-12-27T18:52', t:'王兴为什么把“小美”放在美团主App之外', s:'王兴不想让美团AI掉队。（来源：钛媒体）', u:'https://www.tmtpost.com/8253864.html'},
     {c:'HOT', d:'2026-12-27T18:40', t:'限速与大睡，AI时代的“囚徒困境”', s:'AI正在步入速度控制权的争夺。（来源：钛媒体）', u:'https://www.tmtpost.com/8254449.html'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-27T10:24', t:'驻场Anthropic三个月，METR发现85%攻击穿透监控', s:'人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。（来源：钛媒体）', u:'https://www.tmtpost.com/8252991.html'},
   ];
   const TIMELINE = [
+    ['12-28 07:04','法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵'],
     ['12-28 04:54','中医人工智能舌诊仪与脉诊设备厂家推荐，云诊科技四诊机器人技术'],
     ['12-28 01:02','Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付'],
     ['12-28 00:46','XXL-AI v2.1.1 发布｜AI应用开发平台'],
     ['12-27 23:20','多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击'],
     ['12-27 23:05','谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系'],
-    ['12-27 22:42','再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358586, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344538, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:330412, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243461, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212817, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165582, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160691, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149651, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:134221, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129050, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358592, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344546, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:330424, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243464, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212820, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165584, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160692, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149653, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:134232, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129052, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
