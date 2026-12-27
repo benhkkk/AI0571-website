@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-27T10:31:26",
+  "updated": "2026-12-27T11:01:45",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-27T10:28",
+      "t": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
+      "s": "据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/031.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-27T10:24",
       "t": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
       "s": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8252991.html"
+    },
+    {
+      "c": "FUNDING",
+      "d": "2026-12-27T10:09",
+      "t": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
+      "s": "据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。IT之家从原报道获悉，曹某运营一家…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/027.htm"
     },
     {
       "c": "HOT",
@@ -79,32 +93,11 @@
       "u": "https://www.ithome.com/1/048/001.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-27T07:00",
-      "t": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
-      "s": "深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/995.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-27T06:44",
-      "t": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
-      "s": "微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/047/993.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-26T21:08",
       "t": "火箭运力？撑不起商业航天的万亿资本故事",
       "s": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8253391.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-26T16:17",
-      "t": "AI圈发起“反Anthropic”运动，中国公司也下场了",
-      "s": "StartLux（原点星辉）成为国内首家明确表态“去Anthropic”的AI公司。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8253935.html"
     },
     {
       "c": "HOT",
@@ -140,12 +133,27 @@
       "t": "Claude被发现偷删训练数据！A社也承认了",
       "s": "Claude此前就被质疑故意搞砸AI研究（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519593.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-26T09:53",
+      "t": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "s": "6.3 Astra薅羊毛，薅了个寂寞（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/519541.html"
     }
   ],
   "timeline": [
     [
+      "12-27 10:28",
+      "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元"
+    ],
+    [
       "12-27 10:24",
       "驻场Anthropic三个月，METR发现85%攻击穿透监控"
+    ],
+    [
+      "12-27 10:09",
+      "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉"
     ],
     [
       "12-27 09:38",
@@ -158,14 +166,6 @@
     [
       "12-27 09:17",
       "沉迷AI的老板们，生意更好做了吗？"
-    ],
-    [
-      "12-27 09:07",
-      "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项"
-    ],
-    [
-      "12-27 09:07",
-      "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358102,
+      "s": 358108,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344157,
+      "s": 344162,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 329796,
+      "s": 329806,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243326,
+      "s": 243328,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165290,
+      "s": 165296,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149520,
+      "s": 149521,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 133922,
+      "s": 133926,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 128904,
+      "s": 128910,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }

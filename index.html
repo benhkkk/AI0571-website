@@ -459,7 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'INDUSTRY', d:'2026-12-27T10:28', t:'曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元', s:'据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入…（来源：IT之家）', u:'https://www.ithome.com/1/048/031.htm'},
     {c:'HOT', d:'2026-12-27T10:24', t:'驻场Anthropic三个月，METR发现85%攻击穿透监控', s:'人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。（来源：钛媒体）', u:'https://www.tmtpost.com/8252991.html'},
+    {c:'FUNDING', d:'2026-12-27T10:09', t:'博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉', s:'据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。IT之家从原报道获悉，曹某运营一家…（来源：IT之家）', u:'https://www.ithome.com/1/048/027.htm'},
     {c:'HOT', d:'2026-12-27T09:38', t:'AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势', s:'随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前…（来源：IT之家）', u:'https://www.ithome.com/1/048/023.htm'},
     {c:'FUNDING', d:'2026-12-27T09:17', t:'孙正义，危如累卵', s:'如今的AI融资市场，让他想起了26年前的互联网泡沫。（来源：钛媒体）', u:'https://www.tmtpost.com/8253999.html'},
     {c:'HOT', d:'2026-12-27T09:17', t:'沉迷AI的老板们，生意更好做了吗？', s:'活干快了，钱没多赚。（来源：钛媒体）', u:'https://www.tmtpost.com/8254088.html'},
@@ -470,35 +472,33 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-27T08:47', t:'Edge AI Daily 早报（12月27日）', s:'马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；O…（来源：钛媒体）', u:'https://www.tmtpost.com/8254233.html'},
     {c:'MODEL', d:'2026-12-27T08:10', t:'表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星', s:'据外媒 Skydex 报道，研究人员 Emmett Bicker 借助 GPT-6.3 Astra 分析了 NASA T…（来源：IT之家）', u:'https://www.ithome.com/1/048/008.htm'},
     {c:'HOT', d:'2026-12-27T07:26', t:'IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...', s:'“IT早报”时间，大家好，现在是 2026 年 12 月 27 日星期日，今天的重要科技资讯有：1. 多家中国企业反制 …（来源：IT之家）', u:'https://www.ithome.com/1/048/001.htm'},
-    {c:'MODEL', d:'2026-12-27T07:00', t:'Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能', s:'深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新…（来源：IT之家）', u:'https://www.ithome.com/1/047/995.htm'},
-    {c:'MODEL', d:'2026-12-27T06:44', t:'微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成', s:'微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和…（来源：IT之家）', u:'https://www.ithome.com/1/047/993.htm'},
     {c:'HOT', d:'2026-12-26T21:08', t:'火箭运力？撑不起商业航天的万亿资本故事', s:'OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高（来源：钛媒体）', u:'https://www.tmtpost.com/8253391.html'},
-    {c:'HOT', d:'2026-12-26T16:17', t:'AI圈发起“反Anthropic”运动，中国公司也下场了', s:'StartLux（原点星辉）成为国内首家明确表态“去Anthropic”的AI公司。（来源：钛媒体）', u:'https://www.tmtpost.com/8253935.html'},
     {c:'HOT', d:'2026-12-26T14:31', t:'让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考', s:'从精准归因到能力演进（来源：量子位）', u:'https://www.qbitai.com/2026/12/519664.html'},
     {c:'INDUSTRY', d:'2026-12-26T14:25', t:'“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡', s:'探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。（来源：量子位）', u:'https://www.qbitai.com/2026/12/519644.html'},
     {c:'MODEL', d:'2026-12-26T14:14', t:'千次才5元！DeepSeek开放图片搜索API', s:'支持以文搜图、以图搜图及局部区域搜索。（来源：量子位）', u:'https://www.qbitai.com/2026/12/519626.html'},
     {c:'MEDPHARMA', d:'2026-12-26T11:28', t:'近20家A股公司押注AI制药，谁在赚第一桶金?', s:'近20家A股公司押注AI制药，谁在赚第一桶金?（来源：头条医药AI）', u:'https://www.toutiao.com/article/7723449550312112667/'},
     {c:'MODEL', d:'2026-12-26T09:57', t:'Claude被发现偷删训练数据！A社也承认了', s:'Claude此前就被质疑故意搞砸AI研究（来源：量子位）', u:'https://www.qbitai.com/2026/12/519593.html'},
+    {c:'MODEL', d:'2026-12-26T09:53', t:'GPT-6.3 Astra视频压缩算法，被逆向了！', s:'6.3 Astra薅羊毛，薅了个寂寞（来源：量子位）', u:'https://www.qbitai.com/2026/12/519541.html'},
   ];
   const TIMELINE = [
+    ['12-27 10:28','曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元'],
     ['12-27 10:24','驻场Anthropic三个月，METR发现85%攻击穿透监控'],
+    ['12-27 10:09','博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉'],
     ['12-27 09:38','AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势'],
     ['12-27 09:17','孙正义，危如累卵'],
     ['12-27 09:17','沉迷AI的老板们，生意更好做了吗？'],
-    ['12-27 09:07','索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项'],
-    ['12-27 09:07','AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358102, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344157, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:329796, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243326, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358108, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344162, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:329806, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243328, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
     {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212562, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165290, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165296, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160587, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149520, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133922, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128904, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149521, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:133926, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:128910, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
