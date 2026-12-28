@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-29T06:31:39",
+  "updated": "2026-12-29T07:01:50",
   "news": [
+    {
+      "c": "MEDDEVICE",
+      "d": "2026-12-29T06:28",
+      "t": "基层医疗机构采购中医AI设备要看哪些资质，二类医疗器械注册证",
+      "s": "基层医疗机构采购中医AI设备要看哪些资质，二类医疗器械注册证（来源：头条设备AI）",
+      "u": "https://www.toutiao.com/article/7724485257164112403/"
+    },
     {
       "c": "MEDDEVICE",
       "d": "2026-12-29T03:29",
@@ -133,16 +140,13 @@
       "t": "ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业",
       "s": "Rozz 是一名独立开发者，从 2021 年开始做一款名为“SPGP Super Polygon Grand Prix”…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-28T18:00",
-      "t": "AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！",
-      "s": "腾讯云安全最近办了第三届智能攻防挑战赛，来了 634 支队伍。选手各自派出 AI 黑客上场，直面对抗腾讯在赛场设下的反制…（来源：OSCHINA）",
-      "u": "https://my.oschina.net/u/4518156/blog/19864384"
     }
   ],
   "timeline": [
+    [
+      "12-29 06:28",
+      "基层医疗机构采购中医AI设备要看哪些资质，二类医疗器械注册证"
+    ],
     [
       "12-29 03:29",
       "中医人工智能经方推荐系统哪家靠谱，云诊科技获二类医疗器械注册"
@@ -162,10 +166,6 @@
     [
       "12-28 22:07",
       "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布"
-    ],
-    [
-      "12-28 21:56",
-      "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 359374,
+      "s": 359379,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345040,
+      "s": 345043,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331008,
+      "s": 331025,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243655,
+      "s": 243662,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213143,
+      "s": 213155,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165989,
+      "s": 165995,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149804,
+      "s": 149808,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134588,
+      "s": 134596,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129225,
+      "s": 129227,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }

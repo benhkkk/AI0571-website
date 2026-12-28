@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MEDDEVICE', d:'2026-12-29T06:28', t:'基层医疗机构采购中医AI设备要看哪些资质，二类医疗器械注册证', s:'基层医疗机构采购中医AI设备要看哪些资质，二类医疗器械注册证（来源：头条设备AI）', u:'https://www.toutiao.com/article/7724485257164112403/'},
     {c:'MEDDEVICE', d:'2026-12-29T03:29', t:'中医人工智能经方推荐系统哪家靠谱，云诊科技获二类医疗器械注册', s:'中医人工智能经方推荐系统哪家靠谱，云诊科技获二类医疗器械注册（来源：头条设备AI）', u:'https://www.toutiao.com/article/7724439009258144299/'},
     {c:'MODEL', d:'2026-12-28T23:15', t:'LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头', s:'据美通社（PR Newswire）于美国东部时间 12 月 28 日发布的官方新闻稿，LG Innotek CEO 文赫…（来源：IT之家）', u:'https://www.ithome.com/1/048/808.htm'},
     {c:'MODEL', d:'2026-12-28T22:47', t:'腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人', s:'腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智…（来源：IT之家）', u:'https://www.ithome.com/1/048/787.htm'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'FUNDING', d:'2026-12-28T19:40', t:'2026美国机器人交易复盘：资本热潮之下，谁能兑现估值？', s:'2026年前三季度，全球机器人初创企业融资额同比增长185%。当资本竞相为未来买单，谁能率先兑现估值？从技术壁垒、数据权…（来源：钛媒体）', u:'https://www.tmtpost.com/8255428.html'},
     {c:'MODEL', d:'2026-12-28T19:25', t:'Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude', s:'Claude Code 负责人 Boris Cherny 近日发了一条推文串，分享自己现在怎么用 Claude Code…（来源：OSCHINA）', u:'https://www.oschina.net/news/504599'},
     {c:'MODEL', d:'2026-12-28T18:59', t:'ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业', s:'Rozz 是一名独立开发者，从 2021 年开始做一款名为“SPGP Super Polygon Grand Prix”…（来源：OSCHINA）', u:'https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes'},
-    {c:'HOT', d:'2026-12-28T18:00', t:'AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！', s:'腾讯云安全最近办了第三届智能攻防挑战赛，来了 634 支队伍。选手各自派出 AI 黑客上场，直面对抗腾讯在赛场设下的反制…（来源：OSCHINA）', u:'https://my.oschina.net/u/4518156/blog/19864384'},
   ];
   const TIMELINE = [
+    ['12-29 06:28','基层医疗机构采购中医AI设备要看哪些资质，二类医疗器械注册证'],
     ['12-29 03:29','中医人工智能经方推荐系统哪家靠谱，云诊科技获二类医疗器械注册'],
     ['12-28 23:15','LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头'],
     ['12-28 22:47','腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人'],
     ['12-28 22:25','OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本'],
     ['12-28 22:07','英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布'],
-    ['12-28 21:56','月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:359374, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:345040, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:331008, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243655, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213143, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165989, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:359379, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:345043, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:331025, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243662, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213155, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165995, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160816, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149804, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:134588, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129225, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149808, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:134596, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129227, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
