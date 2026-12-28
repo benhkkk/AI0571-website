@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-28T08:25:20",
+  "updated": "2026-12-28T08:31:18",
   "news": [
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-28T08:02",
-      "t": "AI制药走向产业化，谁能掘金“卖铲人”赛道?| A股2027投资策略④",
-      "s": "AI制药走向产业化，谁能掘金“卖铲人”赛道?| A股2027投资策略④（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7724138503952515627/"
-    },
     {
       "c": "HOT",
       "d": "2026-12-28T08:01",
@@ -28,6 +21,13 @@
       "t": "Edge AI Daily 早报（12月28日）",
       "s": "纽约收紧大型数据中心能源、许可与社区投资规则，超大规模项目环境许可暂停期延长，算力扩张面临电力与审批变量。OpenAI称…（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8254722.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T07:45",
+      "t": "谷歌开始为 Gemini 新模型部署防滥用措施，禁止破解密码学方案",
+      "s": "据路透社报道称，谷歌母公司 Alphabet 旗下人工智能研究机构 Google DeepMind 于周日宣布，已开始为…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/278.htm"
     },
     {
       "c": "HOT",
@@ -101,13 +101,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-27T19:48",
-      "t": "比亚迪杨冬生：在售 L3 架构车型尚未获得相关公告，未来不能通过 OTA 升级获得 L3 功能",
-      "s": "比亚迪智能化发布会今晚举行，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生表示，面向消费者的 L3 自动驾驶功能落地…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/225.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-27T18:52",
       "t": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界",
       "s": "OpenAI发布《献给另一台机器的十四行诗》。（来源：钛媒体）",
@@ -140,13 +133,16 @@
       "t": "医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少",
       "s": "医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少（来源：头条设备AI）",
       "u": "https://www.toutiao.com/article/7723863800914379273/"
+    },
+    {
+      "c": "MEDPHARMA",
+      "d": "2026-12-27T14:02",
+      "t": "AI制药:湿实验全达标率18.7%",
+      "s": "AI制药:湿实验全达标率18.7%（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7723859997347545600/"
     }
   ],
   "timeline": [
-    [
-      "12-28 08:02",
-      "AI制药走向产业化，谁能掘金“卖铲人”赛道?| A股2027投资策略④"
-    ],
     [
       "12-28 08:01",
       "英特尔 Linux 显卡驱动“战未来”提速：Mesa 26.3 默认启用 Jay 编译器，游戏与 Vulkan AI 性能双提升"
@@ -158,6 +154,10 @@
     [
       "12-28 07:48",
       "Edge AI Daily 早报（12月28日）"
+    ],
+    [
+      "12-28 07:45",
+      "谷歌开始为 Gemini 新模型部署防滥用措施，禁止破解密码学方案"
     ],
     [
       "12-28 07:25",
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344554,
+      "s": 344556,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330439,
+      "s": 330440,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243469,
+      "s": 243474,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165601,
+      "s": 165602,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129052,
+      "s": 129053,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
