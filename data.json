@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T13:01:22",
+  "updated": "2026-12-28T13:31:23",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T13:14",
+      "t": "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据",
+      "s": "大模型造不出知识，行业知识要靠“模型飞轮”流动起来。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8253975.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T13:05",
+      "t": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
+      "s": "DeepSeek 算子方面的研究员刘胜与在 9 月 14 日发文 《我不得不把才华埋葬在昨天》，引发网络热议，微信公众号…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/403.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-28T11:41",
@@ -80,13 +94,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-28T10:38",
-      "t": "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？",
-      "s": "微软近期发文称，公司团队利用 AI 智能体，通过 WebView2 和 WebGL 重构 Windows 11 系统照片…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/330.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-28T10:00",
       "t": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
       "s": "让 AI 视频模型按需上岗#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）",
@@ -133,16 +140,17 @@
       "t": "AI制药走向产业化，谁能掘金“卖铲人”赛道?| A股2027投资策略④",
       "s": "AI制药走向产业化，谁能掘金“卖铲人”赛道?| A股2027投资策略④（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7724138503952515627/"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-28T08:00",
-      "t": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
-      "s": "· 我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统…（来源：爱范儿）",
-      "u": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign"
     }
   ],
   "timeline": [
+    [
+      "12-28 13:14",
+      "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据"
+    ],
+    [
+      "12-28 13:05",
+      "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡"
+    ],
     [
       "12-28 11:41",
       "我国境内发现针对人工智能开发环境的木马病毒：会恶意“挖矿”，还意图窃取用户浏览器登录凭据等"
@@ -158,14 +166,6 @@
     [
       "12-28 11:14",
       "何伟文：芯片铁幕和美国AI三大风险"
-    ],
-    [
-      "12-28 11:09",
-      "科大讯飞 AI 陪伴台灯 LL‑20Pro 上架：支持智能坐姿引导、AI 学伴智能问答，1499 元"
-    ],
-    [
-      "12-28 11:04",
-      "网友让 AI 解决马桶水溅屁股难题，图纸坐标已开源"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358741,
+      "s": 358753,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344632,
+      "s": 344638,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330537,
+      "s": 330549,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243492,
+      "s": 243495,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212875,
+      "s": 212883,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165662,
+      "s": 165668,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160720,
+      "s": 160723,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149681,
+      "s": 149683,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134314,
+      "s": 134321,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129072,
+      "s": 129077,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
