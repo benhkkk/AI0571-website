@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2026-12-28T18:31', t:'消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升', s:'据 Business Insider 今日援引知情人士消息报道，随着 AI 芯片设计日益复杂，英伟达已于本月早些时候宣布…（来源：IT之家）', u:'https://www.ithome.com/1/048/709.htm'},
     {c:'HOT', d:'2026-12-28T18:00', t:'AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！', s:'腾讯云安全最近办了第三届智能攻防挑战赛，来了 634 支队伍。选手各自派出 AI 黑客上场，直面对抗腾讯在赛场设下的反制…（来源：OSCHINA）', u:'https://my.oschina.net/u/4518156/blog/19864384'},
     {c:'HOT', d:'2026-12-28T17:52', t:'当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？', s:'一位工程师每天先留出几个小时，亲手写代码。另一位则发现，开发进度开始受制于自己审查代码、重跑测试的速度。南丹麦大学和奥胡…（来源：OSCHINA）', u:'https://www.oschina.net/doc/869'},
     {c:'HOT', d:'2026-12-28T17:45', t:'《星之低语》停服退款，AI叙事游戏离生意还有多远？', s:'《星之低语》停服退款，AI叙事游戏离生意还有多远？（来源：钛媒体）', u:'https://www.tmtpost.com/8255505.html'},
@@ -467,7 +468,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-28T17:33', t:'国办印发科学素质实施方案：2030 年公民具备科学素质比例达 22%，加强中小学 AI 教育', s:'国务院办公厅印发《全民科学素质行动规划纲要实施方案》（国办发〔2026〕34 号），对“十五五”时期全民科学素质工作作出…（来源：IT之家）', u:'https://www.ithome.com/1/048/615.htm'},
     {c:'MODEL', d:'2026-12-28T17:16', t:'现代汽车公布自动驾驶策略：一边抱英伟达大腿，一边苦练内功', s:'据韩国媒体《先驱经济》（헤럴드경제）于韩国时间 12 月 28 日发布的报道，现代汽车 · 起亚先进车辆平台（AVP）本…（来源：IT之家）', u:'https://www.ithome.com/1/048/608.htm'},
     {c:'MODEL', d:'2026-12-28T17:12', t:'香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench', s:'给一款游戏加上新功能后，开发者该把哪些旧测试再跑一遍？继续检查用户已经撤销的规则，会让正确的改动被判为错误。可用户没再提…（来源：OSCHINA）', u:'https://www.oschina.net/doc/867'},
-    {c:'HOT', d:'2026-12-28T17:00', t:'当 AI 成为密码学「破壁人」，手机安全的底牌是什么？', s:'全球密码体系加速迁移，移动终端该如何应对？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一…（来源：爱范儿）', u:'https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-28T16:51', t:'OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼', s:'12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。这些 agent 跑在 EIM-1 上…（来源：OSCHINA）', u:'https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1'},
     {c:'MODEL', d:'2026-12-28T16:28', t:'德媒探访奇瑞总部芜湖：惊叹机器人交警上街执勤，可识别未戴头盔、抓拍违停', s:'德国汽车媒体《Auto Bild》记者托马斯 · 盖格（Thomas Geiger）于德国时间 12 月 25 日发布报…（来源：IT之家）', u:'https://www.ithome.com/1/048/531.htm'},
     {c:'MODEL', d:'2026-12-28T16:18', t:'强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI', s:'这聊天框比我还懂我#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign'},
@@ -476,29 +476,29 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-28T16:15', t:'机械革命预热旗舰轻薄游戏本，搭载 GeForce RTX 5090 笔记本电脑 GPU', s:'继此前展示的集成尾灯的游戏本后，机械革命 (Mechrevo) 近日接连对即将在 CES 2027 上公布的 PC 新品…（来源：IT之家）', u:'https://www.ithome.com/1/048/509.htm'},
     {c:'MODEL', d:'2026-12-28T16:14', t:'AI 大模型周榜：OpenAI GPT-6.3 Astra 登顶双榜，字节 Seedance 2.6 视频榜首秀第 2', s:'Arena（arena.ai）平台第 52 周（2026 年 12 月 21 日 ~12 月 27 日）大模型榜单已更新…（来源：IT之家）', u:'https://www.ithome.com/1/048/501.htm'},
     {c:'MODEL', d:'2026-12-28T16:01', t:'AtomUI OSS 语义化版本与公开 API 兼容性规范', s:'AtomUI OSS 的版本发布与公开 API 变更严格遵循语义化版本规范 2.0.0（Semantic Version…（来源：OSCHINA）', u:'https://www.oschina.net/news/504590'},
-    {c:'MODEL', d:'2026-12-28T15:52', t:'魅族 AI 小方块官宣搭载 Flyme AIOS：支持全新 AI 交互体验，定档 1 月 6 日发布', s:'魅族科技官方刚刚最新宣布，魅族 AI 小方块将搭载 Flyme AIOS 系统，支持全新的 AI 交互体验。根据魅族官方…（来源：IT之家）', u:'https://www.ithome.com/1/048/499.htm'},
     {c:'MODEL', d:'2026-12-28T15:32', t:'突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答', s:'巨头集体拉闸（来源：量子位）', u:'https://www.qbitai.com/2026/12/519945.html'},
     {c:'MODEL', d:'2026-12-28T15:02', t:'openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本', s:'成本节省率最高达66.5%（来源：量子位）', u:'https://www.qbitai.com/2026/12/519915.html'},
+    {c:'HOT', d:'2026-12-28T13:51', t:'MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务', s:'通过一条可以持续数月的主对话，最多同时推进20项独立任务。（来源：量子位）', u:'https://www.qbitai.com/2026/12/519897.html'},
   ];
   const TIMELINE = [
+    ['12-28 18:31','消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升'],
     ['12-28 18:00','AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！'],
     ['12-28 17:52','当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？'],
     ['12-28 17:45','《星之低语》停服退款，AI叙事游戏离生意还有多远？'],
     ['12-28 17:44','AI+双碳如何落地？中国节能发布“悉数”系列模型产品'],
     ['12-28 17:36','《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic'],
-    ['12-28 17:33','国办印发科学素质实施方案：2030 年公民具备科学素质比例达 22%，加强中小学 AI 教育'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358930, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344744, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:330671, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243549, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212948, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165736, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358946, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344759, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:330689, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243557, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212953, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165743, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160760, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149736, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:134393, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129130, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149738, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:134408, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129131, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);

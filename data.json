@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T18:31:31",
+  "updated": "2026-12-28T19:01:19",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-28T18:31",
+      "t": "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升",
+      "s": "据 Business Insider 今日援引知情人士消息报道，随着 AI 芯片设计日益复杂，英伟达已于本月早些时候宣布…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/709.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-28T18:00",
@@ -56,13 +63,6 @@
       "t": "香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench",
       "s": "给一款游戏加上新功能后，开发者该把哪些旧测试再跑一遍？继续检查用户已经撤销的规则，会让正确的改动被判为错误。可用户没再提…（来源：OSCHINA）",
       "u": "https://www.oschina.net/doc/867"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-28T17:00",
-      "t": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
-      "s": "全球密码体系加速迁移，移动终端该如何应对？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一…（来源：爱范儿）",
-      "u": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
       "c": "MODEL",
@@ -122,13 +122,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-28T15:52",
-      "t": "魅族 AI 小方块官宣搭载 Flyme AIOS：支持全新 AI 交互体验，定档 1 月 6 日发布",
-      "s": "魅族科技官方刚刚最新宣布，魅族 AI 小方块将搭载 Flyme AIOS 系统，支持全新的 AI 交互体验。根据魅族官方…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/499.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-28T15:32",
       "t": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
       "s": "巨头集体拉闸（来源：量子位）",
@@ -140,9 +133,20 @@
       "t": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
       "s": "成本节省率最高达66.5%（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519915.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-28T13:51",
+      "t": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "s": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/519897.html"
     }
   ],
   "timeline": [
+    [
+      "12-28 18:31",
+      "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升"
+    ],
     [
       "12-28 18:00",
       "AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！"
@@ -162,10 +166,6 @@
     [
       "12-28 17:36",
       "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic"
-    ],
-    [
-      "12-28 17:33",
-      "国办印发科学素质实施方案：2030 年公民具备科学素质比例达 22%，加强中小学 AI 教育"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358930,
+      "s": 358946,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344744,
+      "s": 344759,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330671,
+      "s": 330689,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243549,
+      "s": 243557,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212948,
+      "s": 212953,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165736,
+      "s": 165743,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149736,
+      "s": 149738,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134393,
+      "s": 134408,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129130,
+      "s": 129131,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
