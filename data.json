@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:01:25",
+  "updated": "2026-12-28T18:31:31",
   "news": [
     {
       "c": "HOT",
@@ -14,6 +14,13 @@
       "t": "当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？",
       "s": "一位工程师每天先留出几个小时，亲手写代码。另一位则发现，开发进度开始受制于自己审查代码、重跑测试的速度。南丹麦大学和奥胡…（来源：OSCHINA）",
       "u": "https://www.oschina.net/doc/869"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-28T17:45",
+      "t": "《星之低语》停服退款，AI叙事游戏离生意还有多远？",
+      "s": "《星之低语》停服退款，AI叙事游戏离生意还有多远？（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8255505.html"
     },
     {
       "c": "MODEL",
@@ -133,13 +140,6 @@
       "t": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
       "s": "成本节省率最高达66.5%（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519915.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-28T13:51",
-      "t": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-      "s": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519897.html"
     }
   ],
   "timeline": [
@@ -152,6 +152,10 @@
       "当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？"
     ],
     [
+      "12-28 17:45",
+      "《星之低语》停服退款，AI叙事游戏离生意还有多远？"
+    ],
+    [
       "12-28 17:44",
       "AI+双碳如何落地？中国节能发布“悉数”系列模型产品"
     ],
@@ -162,10 +166,6 @@
     [
       "12-28 17:33",
       "国办印发科学素质实施方案：2030 年公民具备科学素质比例达 22%，加强中小学 AI 教育"
-    ],
-    [
-      "12-28 17:16",
-      "现代汽车公布自动驾驶策略：一边抱英伟达大腿，一边苦练内功"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358912,
+      "s": 358930,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344735,
+      "s": 344744,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330663,
+      "s": 330671,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243542,
+      "s": 243549,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212945,
+      "s": 212948,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165732,
+      "s": 165736,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149732,
+      "s": 149736,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134385,
+      "s": 134393,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129126,
+      "s": 129130,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
