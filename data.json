@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:31:22",
+  "updated": "2026-12-28T10:01:20",
   "news": [
     {
       "c": "HOT",
@@ -14,6 +14,13 @@
       "t": "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案",
       "s": "小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 …（来源：IT之家）",
       "u": "https://www.ithome.com/1/048/293.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T08:52",
+      "t": "Meerkat v1.0.0 正式版发布，服务器集群实时监控平台",
+      "s": "Meerkat（狐獴）服务器集群实时监控平台的首个正式版本。Agent 部署在客户机上主动采集指标，经 mTLS gRP…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504570"
     },
     {
       "c": "MODEL",
@@ -42,6 +49,13 @@
       "t": "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座",
       "s": "摩尔线程官方宣布，2026 年 11 月，北京移动千卡级“京芯”智算中心一期正式点亮。该中心以摩尔线程 MTT S500…（来源：IT之家）",
       "u": "https://www.ithome.com/1/048/285.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T08:05",
+      "t": "枫树浏览器创始人推出AI智能体专用浏览器Embiody 1.0，配套MCP工具BrowserDo",
+      "s": "很多老网民可能还记得枫树浏览器（CoolNovo），它的前身是2009年发布的ChromePlus，鼎盛时在CNZZ浏览…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504568"
     },
     {
       "c": "MEDPHARMA",
@@ -126,20 +140,6 @@
       "t": "限速与大睡，AI时代的“囚徒困境”",
       "s": "AI正在步入速度控制权的争夺。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8254449.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-27T18:40",
-      "t": "算力基建大变局，AI竞赛迎来新拐点？",
-      "s": "谁将成为最大的受益者？（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8254386.html"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-27T14:02",
-      "t": "AI制药:湿实验全达标率18.7%",
-      "s": "AI制药:湿实验全达标率18.7%（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7723859997347545600/"
     }
   ],
   "timeline": [
@@ -152,6 +152,10 @@
       "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案"
     ],
     [
+      "12-28 08:52",
+      "Meerkat v1.0.0 正式版发布，服务器集群实时监控平台"
+    ],
+    [
       "12-28 08:47",
       "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产"
     ],
@@ -162,10 +166,6 @@
     [
       "12-28 08:32",
       "韩国测试在学校附近十字路口部署 AI“右转提醒器”：可实时监测斑马线行人，提醒驾驶员减速停车"
-    ],
-    [
-      "12-28 08:23",
-      "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358631,
+      "s": 358646,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344568,
+      "s": 344583,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330463,
+      "s": 330471,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243477,
+      "s": 243476,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212839,
+      "s": 212845,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165617,
+      "s": 165623,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160703,
+      "s": 160706,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149662,
+      "s": 149668,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134257,
+      "s": 134265,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129056,
+      "s": 129062,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
