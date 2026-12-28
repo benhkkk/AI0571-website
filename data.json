@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T11:31:19",
+  "updated": "2026-12-28T12:01:20",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T11:26",
+      "t": "《Science》最新发现：被患者不断反驳后，AI 大概率会放弃正确医疗建议",
+      "s": "哈佛医学院、康奈尔大学威尔医学院等机构于当地时间 12 月 24 日在《Science》发表研究，发现 AI 大模型在患…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/355.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-28T11:24",
+      "t": "摩根士丹利：2031 年 Anthropic 企业 IT 支出占比将升至 11%",
+      "s": "摩根士丹利估算，Anthropic 在企业信息技术支出中的占比，将从 2026 年的 1% 升至 2031 年的约 11…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/354.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-28T11:14",
@@ -73,20 +87,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-28T10:16",
-      "t": "“AI 教父”辛顿预警：2027 年，AI 行业可能遇到切尔诺贝利一样的事故",
-      "s": "诺贝尔奖得主杰弗里 · 辛顿周日在美国广播公司的《本周》节目中表示，随着 AI 模型越来越智能、高效，人类可能面临一场大…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/321.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-28T10:08",
-      "t": "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日",
-      "s": "魅族科技今日官宣，魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 14:30 全网直播。对…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/318.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-28T10:00",
       "t": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
       "s": "让 AI 视频模型按需上岗#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-28 11:26",
+      "《Science》最新发现：被患者不断反驳后，AI 大概率会放弃正确医疗建议"
+    ],
+    [
+      "12-28 11:24",
+      "摩根士丹利：2031 年 Anthropic 企业 IT 支出占比将升至 11%"
+    ],
+    [
       "12-28 11:14",
       "何伟文：芯片铁幕和美国AI三大风险"
     ],
@@ -158,14 +166,6 @@
     [
       "12-28 11:00",
       "何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例"
-    ],
-    [
-      "12-28 10:59",
-      "硅谷 AI 科技公司聘请女巫和占星师：挑选开会吉日、把关招聘"
-    ],
-    [
-      "12-28 10:51",
-      "2027年，AI眼镜的牌桌上还能剩下几家？"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358697,
+      "s": 358716,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344617,
+      "s": 344622,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330505,
+      "s": 330522,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243482,
+      "s": 243486,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212861,
+      "s": 212865,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165644,
+      "s": 165652,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160714,
+      "s": 160717,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134293,
+      "s": 134300,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129068,
+      "s": 129071,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
