@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T15:07:33",
+  "updated": "2026-12-28T15:31:27",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-28T15:04",
+      "t": "AI 芯片涨价催生“内鬼”盗窃潮，SK 海力士合作商员工偷走 1.7 亿韩元存储卡获刑后已上诉",
+      "s": "韩国媒体 ChosunBiz 于韩国时间 12 月 28 日报道称，随着人工智能（AI）产业带动存储芯片价格飙升，韩国企…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/457.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-28T14:59",
@@ -56,13 +63,6 @@
       "t": "《Science》最新发现：被患者不断反驳后，AI 大概率会放弃正确医疗建议",
       "s": "哈佛医学院、康奈尔大学威尔医学院等机构于当地时间 12 月 24 日在《Science》发表研究，发现 AI 大模型在患…（来源：IT之家）",
       "u": "https://www.ithome.com/1/048/355.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-28T11:24",
-      "t": "摩根士丹利：2031 年 Anthropic 企业 IT 支出占比将升至 11%",
-      "s": "摩根士丹利估算，Anthropic 在企业信息技术支出中的占比，将从 2026 年的 1% 升至 2031 年的约 11…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/354.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-28 15:04",
+      "AI 芯片涨价催生“内鬼”盗窃潮，SK 海力士合作商员工偷走 1.7 亿韩元存储卡获刑后已上诉"
+    ],
+    [
       "12-28 14:59",
       "小米预告手机专属设备：支持三挡 AI 降噪录音，多路音频同步接收"
     ],
@@ -162,10 +166,6 @@
     [
       "12-28 13:14",
       "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据"
-    ],
-    [
-      "12-28 13:05",
-      "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358801,
+      "s": 358817,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344673,
+      "s": 344679,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330583,
+      "s": 330598,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243509,
+      "s": 243517,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212905,
+      "s": 212914,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165689,
+      "s": 165693,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160738,
+      "s": 160741,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149698,
+      "s": 149704,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134340,
+      "s": 134352,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129093,
+      "s": 129098,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
