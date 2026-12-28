@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-28T19:01:19",
+  "updated": "2026-12-28T19:31:30",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T19:25",
+      "t": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
+      "s": "Claude Code 负责人 Boris Cherny 近日发了一条推文串，分享自己现在怎么用 Claude Code…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504599"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T18:59",
+      "t": "ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业",
+      "s": "Rozz 是一名独立开发者，从 2021 年开始做一款名为“SPGP Super Polygon Grand Prix”…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T18:48",
+      "t": "曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价",
+      "s": "据 Android Authority 报道，当地时间 12 月 24 日，Rabbit 宣布推出名为“R1 Rebir…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/713.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-28T18:31",
@@ -100,13 +121,6 @@
       "u": "https://www.ithome.com/1/048/510.htm"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-28T16:15",
-      "t": "机械革命预热旗舰轻薄游戏本，搭载 GeForce RTX 5090 笔记本电脑 GPU",
-      "s": "继此前展示的集成尾灯的游戏本后，机械革命 (Mechrevo) 近日接连对即将在 CES 2027 上公布的 PC 新品…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/509.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-28T16:14",
       "t": "AI 大模型周榜：OpenAI GPT-6.3 Astra 登顶双榜，字节 Seedance 2.6 视频榜首秀第 2",
@@ -126,23 +140,21 @@
       "t": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
       "s": "巨头集体拉闸（来源：量子位）",
       "u": "https://www.qbitai.com/2026/12/519945.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-28T15:02",
-      "t": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "s": "成本节省率最高达66.5%（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519915.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-28T13:51",
-      "t": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-      "s": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。（来源：量子位）",
-      "u": "https://www.qbitai.com/2026/12/519897.html"
     }
   ],
   "timeline": [
+    [
+      "12-28 19:25",
+      "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude"
+    ],
+    [
+      "12-28 18:59",
+      "ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业"
+    ],
+    [
+      "12-28 18:48",
+      "曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价"
+    ],
     [
       "12-28 18:31",
       "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升"
@@ -154,18 +166,6 @@
     [
       "12-28 17:52",
       "当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？"
-    ],
-    [
-      "12-28 17:45",
-      "《星之低语》停服退款，AI叙事游戏离生意还有多远？"
-    ],
-    [
-      "12-28 17:44",
-      "AI+双碳如何落地？中国节能发布“悉数”系列模型产品"
-    ],
-    [
-      "12-28 17:36",
-      "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358946,
+      "s": 358965,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344759,
+      "s": 344767,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330689,
+      "s": 330700,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212953,
+      "s": 212965,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165743,
+      "s": 165755,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160760,
+      "s": 160764,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149738,
+      "s": 149740,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134408,
+      "s": 134415,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129131,
+      "s": 129134,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
