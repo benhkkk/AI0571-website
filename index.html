@@ -459,6 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MEDPHARMA', d:'2026-12-28T08:02', t:'AI制药走向产业化，谁能掘金“卖铲人”赛道?| A股2027投资策略④', s:'AI制药走向产业化，谁能掘金“卖铲人”赛道?| A股2027投资策略④（来源：头条医药AI）', u:'https://www.toutiao.com/article/7724138503952515627/'},
+    {c:'HOT', d:'2026-12-28T08:01', t:'英特尔 Linux 显卡驱动“战未来”提速：Mesa 26.3 默认启用 Jay 编译器，游戏与 Vulkan AI 性能双提升', s:'据外媒 Phoronix 报道，英特尔今年持续完善 Mesa 图形栈中的 Jay 着色器编译器，计划以其取代此前使用的旧…（来源：IT之家）', u:'https://www.ithome.com/1/048/281.htm'},
+    {c:'MODEL', d:'2026-12-28T08:00', t:'早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密', s:'· 我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统…（来源：爱范儿）', u:'https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'FUNDING', d:'2026-12-28T07:48', t:'Edge AI Daily 早报（12月28日）', s:'纽约收紧大型数据中心能源、许可与社区投资规则，超大规模项目环境许可暂停期延长，算力扩张面临电力与审批变量。OpenAI称…（来源：钛媒体）', u:'https://www.tmtpost.com/8254722.html'},
     {c:'HOT', d:'2026-12-28T07:25', t:'AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准', s:'微软首席执行官萨提亚 · 纳德拉昨日在 X 平台发表长文，将当前的 AI 热潮与文艺复兴相提并论。纳德拉在文中援引了作家…（来源：IT之家）', u:'https://www.ithome.com/1/048/274.htm'},
     {c:'FUNDING', d:'2026-12-28T07:20', t:'【钛晨报】北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌', s:'银企直连端口遭入侵，有企业出现百万元级损失；娃哈哈巢湖工厂关停，部分员工的补偿款已经到账；比亚迪追加投资地平线1亿美元…（来源：钛媒体）', u:'https://www.tmtpost.com/8254620.html'},
@@ -471,34 +474,31 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-27T22:42', t:'再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天', s:'继 6 天前提出伯奇和斯温纳顿-戴尔猜想（BSD 猜想）弱形式的证明后，OpenAI 已于当地时间 12 月 25 日在…（来源：IT之家）', u:'https://www.ithome.com/1/048/260.htm'},
     {c:'MODEL', d:'2026-12-27T20:11', t:'智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”', s:'智元机器人今日发布预告，宣布将于 12 月 29 日 14:30 首发超拟人高阶智能机器人 NORA，官方称其为“全球首…（来源：IT之家）', u:'https://www.ithome.com/1/048/237.htm'},
     {c:'MODEL', d:'2026-12-27T19:48', t:'比亚迪杨冬生：在售 L3 架构车型尚未获得相关公告，未来不能通过 OTA 升级获得 L3 功能', s:'比亚迪智能化发布会今晚举行，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生表示，面向消费者的 L3 自动驾驶功能落地…（来源：IT之家）', u:'https://www.ithome.com/1/048/225.htm'},
-    {c:'MODEL', d:'2026-12-27T19:33', t:'9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误', s:'据韩联社当地时间 12 月 27 日报道，韩国科学技术信息通信部今日表示，为减少面向公众推出的 AI 服务“全民 AI”…（来源：IT之家）', u:'https://www.ithome.com/1/048/223.htm'},
     {c:'MODEL', d:'2026-12-27T18:52', t:'OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界', s:'OpenAI发布《献给另一台机器的十四行诗》。（来源：钛媒体）', u:'https://www.tmtpost.com/8253360.html'},
     {c:'HOT', d:'2026-12-27T18:52', t:'王兴为什么把“小美”放在美团主App之外', s:'王兴不想让美团AI掉队。（来源：钛媒体）', u:'https://www.tmtpost.com/8253864.html'},
     {c:'HOT', d:'2026-12-27T18:40', t:'限速与大睡，AI时代的“囚徒困境”', s:'AI正在步入速度控制权的争夺。（来源：钛媒体）', u:'https://www.tmtpost.com/8254449.html'},
     {c:'HOT', d:'2026-12-27T18:40', t:'算力基建大变局，AI竞赛迎来新拐点？', s:'谁将成为最大的受益者？（来源：钛媒体）', u:'https://www.tmtpost.com/8254386.html'},
     {c:'MEDDEVICE', d:'2026-12-27T14:17', t:'医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少', s:'医疗AI真正用进业务，卡在哪?质量、流程、安全一个都不能少（来源：头条设备AI）', u:'https://www.toutiao.com/article/7723863800914379273/'},
-    {c:'MEDPHARMA', d:'2026-12-27T14:02', t:'AI制药:湿实验全达标率18.7%', s:'AI制药:湿实验全达标率18.7%（来源：头条医药AI）', u:'https://www.toutiao.com/article/7723859997347545600/'},
-    {c:'MODEL', d:'2026-12-27T12:35', t:'模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了', s:'AI正式进入许愿创作时代（来源：量子位）', u:'https://www.qbitai.com/2026/12/519794.html'},
   ];
   const TIMELINE = [
+    ['12-28 08:02','AI制药走向产业化，谁能掘金“卖铲人”赛道?| A股2027投资策略④'],
+    ['12-28 08:01','英特尔 Linux 显卡驱动“战未来”提速：Mesa 26.3 默认启用 Jay 编译器，游戏与 Vulkan AI 性能双提升'],
+    ['12-28 08:00','早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密'],
     ['12-28 07:48','Edge AI Daily 早报（12月28日）'],
     ['12-28 07:25','AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准'],
     ['12-28 07:20','【钛晨报】北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格…'],
-    ['12-28 07:04','法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵'],
-    ['12-28 04:54','中医人工智能舌诊仪与脉诊设备厂家推荐，云诊科技四诊机器人技术'],
-    ['12-28 01:02','Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358598, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344551, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:330432, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243467, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212822, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165593, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160695, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149655, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:134235, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129051, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:358603, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:344554, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:330439, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:243469, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:212825, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:165601, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160697, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:149656, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:134240, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129052, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
