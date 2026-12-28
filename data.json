@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-28T22:31:01",
+  "updated": "2026-12-28T23:01:03",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T22:47",
+      "t": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+      "s": "腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/787.htm"
+    },
+    {
+      "c": "FUNDING",
+      "d": "2026-12-28T22:25",
+      "t": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
+      "s": "据英国《金融时报》当地时间 12 月 28 日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/782.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T22:07",
+      "t": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
+      "s": "英伟达正持续发力开放权重（open-weight）AI 模型领域，其预训练研究员乔治 · 格里戈列夫（George Gr…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/780.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-28T21:56",
@@ -107,20 +128,6 @@
       "u": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-28T18:48",
-      "t": "曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价",
-      "s": "据 Android Authority 报道，当地时间 12 月 24 日，Rabbit 宣布推出名为“R1 Rebir…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/713.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-28T18:31",
-      "t": "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升",
-      "s": "据 Business Insider 今日援引知情人士消息报道，随着 AI 芯片设计日益复杂，英伟达已于本月早些时候宣布…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/709.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-28T18:00",
       "t": "AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！",
@@ -133,16 +140,21 @@
       "t": "当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？",
       "s": "一位工程师每天先留出几个小时，亲手写代码。另一位则发现，开发进度开始受制于自己审查代码、重跑测试的速度。南丹麦大学和奥胡…（来源：OSCHINA）",
       "u": "https://www.oschina.net/doc/869"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-28T17:36",
-      "t": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
-      "s": "写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504594/esr-osai-defense"
     }
   ],
   "timeline": [
+    [
+      "12-28 22:47",
+      "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人"
+    ],
+    [
+      "12-28 22:25",
+      "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本"
+    ],
+    [
+      "12-28 22:07",
+      "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布"
+    ],
     [
       "12-28 21:56",
       "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度"
@@ -154,18 +166,6 @@
     [
       "12-28 21:35",
       "摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等"
-    ],
-    [
-      "12-28 20:47",
-      "图灵量子 QuSlim 1.0 发布，量子算法助力降低大模型推理成本"
-    ],
-    [
-      "12-28 19:50",
-      "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频"
-    ],
-    [
-      "12-28 19:42",
-      "调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 359082,
+      "s": 359112,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344841,
+      "s": 344861,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330791,
+      "s": 330798,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243581,
+      "s": 243585,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213016,
+      "s": 213026,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165828,
+      "s": 165842,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160781,
+      "s": 160783,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149759,
+      "s": 149763,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134464,
+      "s": 134475,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129151,
+      "s": 129153,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
