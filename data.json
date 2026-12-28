@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T10:31:25",
+  "updated": "2026-12-28T11:01:18",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-28T10:38",
+      "t": "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？",
+      "s": "微软近期发文称，公司团队利用 AI 智能体，通过 WebView2 和 WebGL 重构 Windows 11 系统照片…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/330.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-28T10:34",
+      "t": "我国人工智能法草案今日提请审议",
+      "s": "据央视新闻报道，《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议。报…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/048/329.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-28T10:16",
@@ -79,20 +93,6 @@
       "u": "https://www.ithome.com/1/048/288.htm"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-28T08:32",
-      "t": "韩国测试在学校附近十字路口部署 AI“右转提醒器”：可实时监测斑马线行人，提醒驾驶员减速停车",
-      "s": "综合韩媒 ETNews 报道，韩国南杨州市在当地两所小学附近的十字路口部署了一款名为“右转提醒器”的 AI 交通安全设施…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/287.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-28T08:23",
-      "t": "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座",
-      "s": "摩尔线程官方宣布，2026 年 11 月，北京移动千卡级“京芯”智算中心一期正式点亮。该中心以摩尔线程 MTT S500…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/048/285.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-28T08:05",
       "t": "枫树浏览器创始人推出AI智能体专用浏览器Embiody 1.0，配套MCP工具BrowserDo",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-28 10:38",
+      "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？"
+    ],
+    [
+      "12-28 10:34",
+      "我国人工智能法草案今日提请审议"
+    ],
+    [
       "12-28 10:16",
       "“AI 教父”辛顿预警：2027 年，AI 行业可能遇到切尔诺贝利一样的事故"
     ],
@@ -158,14 +166,6 @@
     [
       "12-28 10:00",
       "十年内用AI攻克所有疾病?一家中国AI制药公司的解题思路"
-    ],
-    [
-      "12-28 09:54",
-      "硅谷精英：左手AI，右手玄学"
-    ],
-    [
-      "12-28 09:54",
-      "CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 358666,
+      "s": 358687,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 344595,
+      "s": 344611,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 330488,
+      "s": 330493,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243479,
+      "s": 243480,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 212855,
+      "s": 212861,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 165631,
+      "s": 165640,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160710,
+      "s": 160713,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134279,
+      "s": 134286,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129065,
+      "s": 129067,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
