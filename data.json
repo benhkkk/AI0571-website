@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-29T17:31:41",
+  "updated": "2026-12-29T18:02:00",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-29T17:59",
+      "t": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话",
+      "s": "蚂蚁集团开源发布中英双语全双工语音模型 LLaDA3.0-Live。它能一边说话一边继续接收用户的声音，用户插话它能停…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504633"
+    },
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-29T17:31",
+      "t": "马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼：有本事你们招聘别看论文",
+      "s": "马斯克与图灵奖得主、Meta 前首席 AI 科学家杨立昆在 X 上围绕学术研究价值、论文质量及科研人员招聘标准展开争论…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/275.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-29T17:00",
@@ -80,13 +94,6 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-29T15:30",
-      "t": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
-      "s": "京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/134.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-29T15:18",
       "t": "马斯克：22 万块 GB300 训练完 3.6T 模型只要 20 天，旧 JAX 栈要半年",
       "s": "马斯克近日在 X 上披露了 Grok 下一代大模型 Grok 4.8 的训练细节，这款拥有 3.6 万亿参数的循环架构模…（来源：OSCHINA）",
@@ -133,16 +140,17 @@
       "t": "AI制药订单加速兑现、CXO需求确定性提升，港股通医疗ETF易方...",
       "s": "AI制药订单加速兑现、CXO需求确定性提升，港股通医疗ETF易方...（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7724609958579044890/"
-    },
-    {
-      "c": "MEDPHARMA",
-      "d": "2026-12-29T14:00",
-      "t": "临床数据与AI制药预期共振 麦科医药一度大涨超70%",
-      "s": "临床数据与AI制药预期共振 麦科医药一度大涨超70%（来源：头条医药AI）",
-      "u": "https://www.toutiao.com/article/7724601902490468907/"
     }
   ],
   "timeline": [
+    [
+      "12-29 17:59",
+      "蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话"
+    ],
+    [
+      "12-29 17:31",
+      "马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼：有本事你们招聘别看论文"
+    ],
     [
       "12-29 17:00",
       "2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半"
@@ -158,14 +166,6 @@
     [
       "12-29 16:46",
       "AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型"
-    ],
-    [
-      "12-29 16:43",
-      "摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补"
-    ],
-    [
-      "12-29 16:41",
-      "12 张 AI 生成的全景图，腾讯与四川大学等将其还原成立体场景"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 359898,
+      "s": 359921,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345279,
+      "s": 345288,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331333,
+      "s": 331347,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243773,
+      "s": 243781,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213315,
+      "s": 213319,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166167,
+      "s": 166178,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160857,
+      "s": 160859,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149863,
+      "s": 149865,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134789,
+      "s": 134798,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129324,
+      "s": 129333,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
