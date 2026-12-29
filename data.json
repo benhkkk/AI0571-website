@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-29T21:31:48",
+  "updated": "2026-12-29T22:01:56",
   "news": [
+    {
+      "c": "INDUSTRY",
+      "d": "2026-12-29T21:26",
+      "t": "摩尔线程张建中：中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建",
+      "s": "摩尔线程 MUSA 开发者大会今日如期举行，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。张建中在大会上表示：“AI…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/407.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-29T21:15",
+      "t": "AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个",
+      "s": "据 VideoCardz，开源工具 nv-uefi-unlocker 最初用于解除英伟达 GeForce RTX 20…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/406.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-29T20:13",
@@ -79,25 +93,11 @@
       "u": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-29T18:57",
-      "t": "Mistral 坦言无法确认遭黑客复制走的具体数据内容，敦促用户速换密码及 API 密钥",
-      "s": "AI 公司 Mistral 近日披露有身份不明的第三方未经授权访问了旗下 Vibe 沙盒环境。该事件可能导致部分用户的源…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/346.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-29T18:56",
       "t": "LibTV、updream和即梦，让视频模型成了新时代供应商？",
       "s": "AI 视频行业正在走向同样的成熟形态。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8256717.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-29T18:52",
-      "t": "2027 年“两新”政策“上新”：消费品以旧换新明确支持三个类别，家庭清洁机器人首次纳入支持",
-      "s": "国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/343.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-29 21:26",
+      "摩尔线程张建中：中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建"
+    ],
+    [
+      "12-29 21:15",
+      "AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个"
+    ],
+    [
       "12-29 20:13",
       "智元姚卯青：没有人比我们更懂部署，规模化已成护城河"
     ],
@@ -158,14 +166,6 @@
     [
       "12-29 20:05",
       "百洋制药(301015)正式卡位“AI制药”主赛道，未来高估值可期"
-    ],
-    [
-      "12-29 19:52",
-      "大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？"
-    ],
-    [
-      "12-29 19:44",
-      "影驰同德 XTR Station 395 (PLUS) 桌面 AI 工作站上市，13999 元起"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 360168,
+      "s": 360219,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345377,
+      "s": 345390,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331446,
+      "s": 331460,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243810,
+      "s": 243823,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213372,
+      "s": 213384,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166259,
+      "s": 166269,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160871,
+      "s": 160875,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149881,
+      "s": 149885,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134858,
+      "s": 134867,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129371,
+      "s": 129379,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
