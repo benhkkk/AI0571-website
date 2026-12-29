@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-29T16:01:45",
+  "updated": "2026-12-29T16:31:58",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-29T16:24",
+      "t": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
+      "s": "农业的未来也需要机械化智能化。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上…（来源：爱范儿）",
+      "u": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-29T15:59",
+      "t": "马斯克：特斯拉 Cybercab 将迎来多项小改进，包括加装上下车扶手",
+      "s": "对于一台车身低矮的双座自动驾驶出租车来说，Cybercab 上下车并非对所有人都轻松方便。特斯拉 Cybercab 工程…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/171.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-29T15:57",
+      "t": "公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险",
+      "s": "公安部刑侦局官方微信公众号今日发布《银企直联遭 AI 攻击，请企事业单位立即排查安全风险》一文。IT之家附全文内容如下：…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/169.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-29T15:37",
@@ -65,20 +86,6 @@
       "u": "https://www.ithome.com/1/049/102.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-29T14:59",
-      "t": "日媒称中国 AI 向华为半导体集结：昇腾代工厂开工率达 97%，明年出货目标超 200 万颗",
-      "s": "《日经中文网》今天（12 月 29 日）发布，报道称 DeepSeek 等中国 AI 企业正围绕华为半导体深化合作，通过…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/101.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-29T14:55",
-      "t": "三星电子设备体验部门引入办公 AI 智能体“角宿一”，旨在提高生产力",
-      "s": "据韩媒 Etnews 今天报道，三星电子近日为设备体验（DX）部门员工部署办公 AI 智能体“角宿一”（Spica）。该…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/099.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-29T14:54",
       "t": "谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验",
@@ -133,16 +140,21 @@
       "t": "这一年，AI办公里的钱、人和时间",
       "s": "时代洪流之AI支流（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8256163.html"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-29T12:11",
-      "t": "开了一场选题会，够三个AI干多少活？",
-      "s": "知识库提纯结论，会议室保留现场（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8256102.html"
     }
   ],
   "timeline": [
+    [
+      "12-29 16:24",
+      "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人"
+    ],
+    [
+      "12-29 15:59",
+      "马斯克：特斯拉 Cybercab 将迎来多项小改进，包括加装上下车扶手"
+    ],
+    [
+      "12-29 15:57",
+      "公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险"
+    ],
     [
       "12-29 15:37",
       "韩国国家情报院预计 2027 年自主黑客 AI 将扩散，家用电器都会成为目标"
@@ -154,18 +166,6 @@
     [
       "12-29 15:18",
       "马斯克：22 万块 GB300 训练完 3.6T 模型只要 20 天，旧 JAX 栈要半年"
-    ],
-    [
-      "12-29 15:17",
-      "AI 重塑美国就业：初级程序员招聘暴跌，老员工反而更抢手"
-    ],
-    [
-      "12-29 15:15",
-      "曝英特尔计划 2028 年推出 Xe5 数据中心推理 GPU，采用 Intel 18A-P 工艺"
-    ],
-    [
-      "12-29 15:11",
-      "机器人亏本进厂，优艾智合上市前两天“踩刹车”"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 359809,
+      "s": 359830,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345243,
+      "s": 345252,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331286,
+      "s": 331296,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243758,
+      "s": 243764,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213294,
+      "s": 213298,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166138,
+      "s": 166148,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160850,
+      "s": 160853,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149859,
+      "s": 149861,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134751,
+      "s": 134760,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129311,
+      "s": 129317,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
