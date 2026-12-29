@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-29T22:31:54",
+  "updated": "2026-12-29T23:01:49",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-29T22:43",
+      "t": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
+      "s": "据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/427.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-29T22:29",
+      "t": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查",
+      "s": "谷歌今日发布安全公告，称公司于 2026 年 12 月 24 日至 25 日遭遇网络入侵事件。其中一名攻击者利用涉及员工…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/424.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-29T22:20",
+      "t": "GEEKOM 预告配备 LPCAMM2 的 X7 358H 笔电，支持 9600MT/s 内存速率",
+      "s": "迷你主机与笔记本电脑制造商 GEEKOM（积核）今日宣布将以 \"Your AI Era, Powered by GEEK…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/421.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-29T22:12",
@@ -38,31 +59,10 @@
     },
     {
       "c": "MODEL",
-      "d": "2026-12-29T21:15",
-      "t": "AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个",
-      "s": "据 VideoCardz，开源工具 nv-uefi-unlocker 最初用于解除英伟达 GeForce RTX 20…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/406.htm"
-    },
-    {
-      "c": "MODEL",
       "d": "2026-12-29T20:13",
       "t": "智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
       "s": "技术叙事主导着2026年上半年整个具身智能行业，那时大家关心的还是技术路线的分歧和优劣：架构的创新、数据的优化、训练的投…（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8255718.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-29T20:10",
-      "t": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
-      "s": "据《商业内幕》（Business Insider）美国东部时间 12 月 29 日报道，在美国政府今年夏天实施 AI 模…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/389.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-29T20:06",
-      "t": "摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，2027 年 10 万亿参数大模型才可能跻身全球前三",
-      "s": "摩尔线程创始人、董事长兼 CEO 张建中今日在 2026 MUSA 开发者大会上谈到了他对于 2027 年 AI 领域的…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/386.htm"
     },
     {
       "c": "MEDPHARMA",
@@ -144,6 +144,18 @@
   ],
   "timeline": [
     [
+      "12-29 22:43",
+      "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方"
+    ],
+    [
+      "12-29 22:29",
+      "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查"
+    ],
+    [
+      "12-29 22:20",
+      "GEEKOM 预告配备 LPCAMM2 的 X7 358H 笔电，支持 9600MT/s 内存速率"
+    ],
+    [
       "12-29 22:12",
       "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件"
     ],
@@ -154,18 +166,6 @@
     [
       "12-29 22:00",
       "狂揽数百万播放量：UP 主耗时 5 天用 AI 打造 103 分钟《鬼灭之刃》电影，最终还是撞上版权红线"
-    ],
-    [
-      "12-29 21:41",
-      "断网也能聊：谷歌 Gemini 测试端侧离线对话功能，支持下载 Gemma 4 模型"
-    ],
-    [
-      "12-29 21:26",
-      "摩尔线程张建中：中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建"
-    ],
-    [
-      "12-29 21:15",
-      "AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 360256,
+      "s": 360313,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345406,
+      "s": 345421,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331471,
+      "s": 331493,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243835,
+      "s": 243840,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213397,
+      "s": 213412,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166281,
+      "s": 166298,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160876,
+      "s": 160883,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149886,
+      "s": 149891,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134878,
+      "s": 134893,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129387,
+      "s": 129395,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
