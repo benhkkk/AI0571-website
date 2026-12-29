@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-29T08:01:42",
+  "updated": "2026-12-29T08:33:17",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-29T08:23",
+      "t": "Edge AI Daily 早报（12月29日）",
+      "s": "谷歌DeepMind为Gemini的Carbon与Neon模型部署密码分析防护并拟更新使用政策；Anthropic内部智…（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8255865.html"
+    },
     {
       "c": "HOT",
       "d": "2026-12-29T07:53",
@@ -16,10 +23,17 @@
       "u": "https://www.ithome.com/1/048/825.htm"
     },
     {
+      "c": "MEDPHARMA",
+      "d": "2026-12-29T07:30",
+      "t": "工具方变身竞争者 AI制药产业链合作格局生变",
+      "s": "工具方变身竞争者 AI制药产业链合作格局生变（来源：头条医药AI）",
+      "u": "https://www.toutiao.com/article/7724501299672121856/"
+    },
+    {
       "c": "MODEL",
       "d": "2026-12-29T07:26",
-      "t": "IT早报 1229：零跑成首个年销超百万辆新势力；DeepSeek 研究员预警 AI 明年强到难以想象；支付宝年度账单发布；腾讯王者荣耀适配苹果 iPhone Duo...",
-      "s": "“IT早报”时间，大家好，现在是 2026 年 12 月 29 日星期二，今天的重要科技资讯有：1. 首个年销量破 10…（来源：IT之家）",
+      "t": "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...",
+      "s": "“IT早报”时间，大家好，现在是 2026 年 12 月 29 日星期二，今天的重要科技资讯有：1. 特朗普：我不会签署…（来源：IT之家）",
       "u": "https://www.ithome.com/1/048/822.htm"
     },
     {
@@ -126,23 +140,13 @@
       "t": "Claude Opus 5.6 来了，剪辑师的饭碗还保得住吗？",
       "s": "商业视频的制作门槛正在被重新定义。（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8255175.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-28T19:25",
-      "t": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
-      "s": "Claude Code 负责人 Boris Cherny 近日发了一条推文串，分享自己现在怎么用 Claude Code…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504599"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-28T18:59",
-      "t": "ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业",
-      "s": "Rozz 是一名独立开发者，从 2021 年开始做一款名为“SPGP Super Polygon Grand Prix”…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes"
     }
   ],
   "timeline": [
+    [
+      "12-29 08:23",
+      "Edge AI Daily 早报（12月29日）"
+    ],
     [
       "12-29 07:53",
       "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可"
@@ -152,20 +156,16 @@
       "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值"
     ],
     [
+      "12-29 07:30",
+      "工具方变身竞争者 AI制药产业链合作格局生变"
+    ],
+    [
       "12-29 07:26",
-      "IT早报 1229：零跑成首个年销超百万辆新势力；DeepSeek 研究员预警 AI 明年强到难以想象；支付宝年度账单发布；腾讯王者荣耀适配苹果 iPhone …"
+      "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力…"
     ],
     [
       "12-29 07:20",
       "【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》"
-    ],
-    [
-      "12-29 07:07",
-      "OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览：无需电脑，手机上边聊边做 App 并试玩"
-    ],
-    [
-      "12-29 06:48",
-      "ChatGPT 或将进一步整合 Spotify，有望在对话中支持完整歌曲播放"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 359397,
+      "s": 359417,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345060,
+      "s": 345071,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331050,
+      "s": 331062,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243667,
+      "s": 243672,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213179,
+      "s": 213186,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166007,
+      "s": 166010,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160819,
+      "s": 160820,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149810,
+      "s": 149815,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 134610,
+      "s": 134616,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129236,
+      "s": 129240,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
