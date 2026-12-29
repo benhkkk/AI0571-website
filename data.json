@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-30T07:01:42",
+  "updated": "2026-12-30T07:31:42",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-30T07:13",
+      "t": "Anthropic 工程师就 Claude 桌面版“越界”防欺诈测试致歉：大家完全有理由生气",
+      "s": "Anthropic 悄然在 Claude 桌面版中开展防欺诈测试，部分批评者质疑此举“堪比间谍软件”。为此，Anthro…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/444.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-30T07:03",
+      "t": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
+      "s": "据路透社今天报道，两名知情人士透露，谷歌正扩大自研 AI 芯片的对外销售规模，不再局限于自家数据中心。该公司预计，明年其…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/442.htm"
+    },
     {
       "c": "MEDPHARMA",
       "d": "2026-12-30T00:05",
@@ -49,20 +63,6 @@
       "t": "GEEKOM 预告配备 LPCAMM2 的 X7 358H 笔电，支持 9600MT/s 内存速率",
       "s": "迷你主机与笔记本电脑制造商 GEEKOM（积核）今日宣布将以 \"Your AI Era, Powered by GEEK…（来源：IT之家）",
       "u": "https://www.ithome.com/1/049/421.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-29T22:12",
-      "t": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件",
-      "s": "开源硬件厂商瑞莎（Radxa）昨日宣布推出 mcDuck 开源双足机器人开发套件并开放预售，预售价 2499 元。京东 …（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/419.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-29T22:06",
-      "t": "华为 Mate X8 大折旗舰机获鸿蒙 HarmonyOS 7.0.0.136 升级，小艺伴随式 AI 等功能上线",
-      "s": "华为最新大折叠旗舰手机 —— Mate X8 今日开启了鸿蒙 HarmonyOS 7.0.0.136 SP15 版本升级…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/417.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-30 07:13",
+      "Anthropic 工程师就 Claude 桌面版“越界”防欺诈测试致歉：大家完全有理由生气"
+    ],
+    [
+      "12-30 07:03",
+      "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单"
+    ],
+    [
       "12-30 00:05",
       "科技巨头加码、机器人进实验室，AI制药进入闭环竞速"
     ],
@@ -158,14 +166,6 @@
     [
       "12-29 22:56",
       "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付"
-    ],
-    [
-      "12-29 22:43",
-      "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方"
-    ],
-    [
-      "12-29 22:29",
-      "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 360714,
+      "s": 360734,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345566,
+      "s": 345573,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331708,
+      "s": 331716,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243921,
+      "s": 243922,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213498,
+      "s": 213501,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166469,
+      "s": 166476,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160914,
+      "s": 160913,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149914,
+      "s": 149917,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135018,
+      "s": 135023,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129446,
+      "s": 129444,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
