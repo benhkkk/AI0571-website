@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-31T00:02:19",
+  "updated": "2026-12-31T00:32:30",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-30T23:58",
+      "t": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+      "s": "据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/050/061.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-30T23:39",
@@ -72,13 +79,6 @@
       "u": "https://www.ithome.com/1/050/019.htm"
     },
     {
-      "c": "FUNDING",
-      "d": "2026-12-30T20:47",
-      "t": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
-      "s": "获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/050/017.htm"
-    },
-    {
       "c": "HOT",
       "d": "2026-12-30T19:51",
       "t": "国产GPU高光时刻：这片晶圆，纯国产的！",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-30 23:58",
+      "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限"
+    ],
+    [
       "12-30 23:39",
       "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现"
     ],
@@ -162,10 +166,6 @@
     [
       "12-30 22:18",
       "硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇"
-    ],
-    [
-      "12-30 21:34",
-      "最高法：人工智能系统不能作为专利法意义上的发明人"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 361986,
+      "s": 362014,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345932,
+      "s": 345942,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 332058,
+      "s": 332074,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 244080,
+      "s": 244088,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213708,
+      "s": 213713,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166998,
+      "s": 167014,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160988,
+      "s": 160990,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 150050,
+      "s": 150054,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135340,
+      "s": 135347,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129570,
+      "s": 129575,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
