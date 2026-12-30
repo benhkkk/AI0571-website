@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-30T13:31:43",
+  "updated": "2026-12-30T14:01:40",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-30T13:38",
+      "t": "韩国出台公共机构 AI 智能体来电接听指南：AI 辱骂或反复来电时，客服有权挂断",
+      "s": "据韩媒 Etnews 今天报道，韩国政府现已制定一份紧急指南，旨在应对 AI 智能体向公共机构拨打电话的情况。该指南将保…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/673.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-30T13:28",
+      "t": "吉利李书福 2027 新年致辞：依赖短期流量、价格战和低水平同质化竞争，无法支撑长期可持续发展，要杜绝“短平快”理念造车",
+      "s": "吉利控股集团今日发布董事长李书福 2027 新年致辞内容，表示依托四十年积淀的产业基础与体系优势，吉利全速推进 AI 变…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/671.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-30T13:25",
+      "t": "169 元起：小米无线领夹麦克风 1 月 4 日开启众筹，主打轻巧机身、三挡 AI 降噪",
+      "s": "小米无线领夹麦克风现已在有品平台上架，1 月 4 日开启众筹，该产品主打轻巧机身、三挡 AI 降噪，售价 169 元（一…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/670.htm"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-30T12:57",
@@ -49,27 +70,6 @@
       "t": "甲骨文拟向博通借款 157 亿美元，采购 OpenAI 定制芯片 Jalapeño",
       "s": "据 The Information 今日报道，知情人士透露，甲骨文已安排向博通借款至多 157 亿美元（IT之家注：现汇…（来源：IT之家）",
       "u": "https://www.ithome.com/1/049/591.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2026-12-30T11:34",
-      "t": "中国支付清算协会回应“黑客借 AI 攻击银企直连账户”：仅企业端财务系统遭零星攻击",
-      "s": "据央视新闻今天（30 日）上午报道，近日“黑客借助 AI 攻击多家银企直连账户”引发关注，对此，中国支付清算协会表示，初…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/579.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-30T11:28",
-      "t": "实验室排错能力反超 Claude Opus 5.5：月之暗面发布 Kimi 生命科学套件，用 AI 帮科学家破局研发",
-      "s": "月之暗面今天（12 月 30 日）发布“Kimi 生命科学”套件，已在 Kimi Work 和 Kimi.com 同步上…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/575.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-30T11:09",
-      "t": "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”",
-      "s": "彭博社昨日（12 月 29 日）发布博文，受谷歌 Gemini 两款模型代码遭窃影响，叠加美国可能加强 AI 监管等消息…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/568.htm"
     },
     {
       "c": "HOT",
@@ -144,6 +144,18 @@
   ],
   "timeline": [
     [
+      "12-30 13:38",
+      "韩国出台公共机构 AI 智能体来电接听指南：AI 辱骂或反复来电时，客服有权挂断"
+    ],
+    [
+      "12-30 13:28",
+      "吉利李书福 2027 新年致辞：依赖短期流量、价格战和低水平同质化竞争，无法支撑长期可持续发展，要杜绝“短平快”理念造车"
+    ],
+    [
+      "12-30 13:25",
+      "169 元起：小米无线领夹麦克风 1 月 4 日开启众筹，主打轻巧机身、三挡 AI 降噪"
+    ],
+    [
       "12-30 12:57",
       "16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元"
     ],
@@ -154,18 +166,6 @@
     [
       "12-30 12:13",
       "AI制药步入兑现期:短期看授权合作、中期看里程碑付款、长期..."
-    ],
-    [
-      "12-30 11:56",
-      "原力灵机临界点签约共研，回应大模型冲击"
-    ],
-    [
-      "12-30 11:42",
-      "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台"
-    ],
-    [
-      "12-30 11:40",
-      "deepin 27 正式版发布：时尚任务栏回归，小 U 同学升级桌面级 AI 能力"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 361180,
+      "s": 361218,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345671,
+      "s": 345674,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331841,
+      "s": 331846,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243984,
+      "s": 243989,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213578,
+      "s": 213580,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166632,
+      "s": 166650,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149954,
+      "s": 149957,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135109,
+      "s": 135120,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129488,
+      "s": 129490,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
