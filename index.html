@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'INDUSTRY', d:'2026-12-30T23:05', t:'三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅', s:'据彭博社当地时间 12 月 30 日报道，由于市场对人工智能（AI）前景的担忧加剧，给存储芯片利润前景蒙上阴影，三星电子…（来源：IT之家）', u:'https://www.ithome.com/1/050/054.htm'},
+    {c:'MODEL', d:'2026-12-30T23:05', t:'玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布', s:'据中央广播电视总台新媒体新闻专栏“玉渊潭天”报道，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成…（来源：IT之家）', u:'https://www.ithome.com/1/050/053.htm'},
     {c:'MODEL', d:'2026-12-30T22:41', t:'字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑', s:'字节 TRAE 昨日（29 日）宣布，TRAE Agent Team 现已支持本地运行。可直接访问本地文件与工具，支持连…（来源：IT之家）', u:'https://www.ithome.com/1/050/050.htm'},
     {c:'FUNDING', d:'2026-12-30T22:18', t:'硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇', s:'NEX-T峰会由总部位于硅谷的NextFin.AI和钛媒体集团联合主办，汇聚了科技和风险投资领域的多位领军人物，包括谷歌…（来源：钛媒体）', u:'https://www.tmtpost.com/8258506.html'},
     {c:'HOT', d:'2026-12-30T21:34', t:'最高法：人工智能系统不能作为专利法意义上的发明人', s:'最高人民法院知识产权法庭今日发文，称人工智能系统不能作为专利法意义上的发明人。据介绍，史蒂芬 ·L· 泰勒（Stephe…（来源：IT之家）', u:'https://www.ithome.com/1/050/031.htm'},
@@ -468,9 +470,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-30T20:53', t:'马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了', s:'据《商业内幕》（Business Insider）今日报道，埃隆・马斯克（Elon Musk）今年 7 月曾放话称，Gr…（来源：IT之家）', u:'https://www.ithome.com/1/050/019.htm'},
     {c:'FUNDING', d:'2026-12-30T20:47', t:'OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友', s:'获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司…（来源：IT之家）', u:'https://www.ithome.com/1/050/017.htm'},
     {c:'HOT', d:'2026-12-30T20:37', t:'男子凌晨落水京杭大运河，苏州民警用“水上机器人”成功施救', s:'据央视新闻今日报道，12 月 15 日在江苏苏州京杭大运河的运河大桥南侧，一名男子凌晨落水后被水流冲至河道中央。开发区派…（来源：IT之家）', u:'https://www.ithome.com/1/050/014.htm'},
-    {c:'MODEL', d:'2026-12-30T20:20', t:'联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元', s:'联想 AI 主机 P7（正式版）现已开售，搭载 80GB 内存 + 1TB SSD，售价 19999 元。联想 AI 主…（来源：IT之家）', u:'https://www.ithome.com/1/050/011.htm'},
     {c:'HOT', d:'2026-12-30T19:51', t:'国产GPU高光时刻：这片晶圆，纯国产的！', s:'10余款新品齐发，开发者突破100万（来源：量子位）', u:'https://www.qbitai.com/2026/12/520127.html'},
-    {c:'MODEL', d:'2026-12-30T19:48', t:'美国车商遇上“AI 砍价王”：大批智能体代客询价，经销商拟开发“反机器人”工具应对', s:'美国消费者开始用 AI 智能体代替自己与汽车经销商谈判，通过同时联系多家门店、反复追问落地价等方式压低购车成本。相对的…（来源：IT之家）', u:'https://www.ithome.com/1/050/004.htm'},
     {c:'MODEL', d:'2026-12-30T19:22', t:'谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃', s:'谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击…（来源：OSCHINA）', u:'https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models'},
     {c:'MODEL', d:'2026-12-30T19:03', t:'英伟达开源 Agent 框架“nano-code2video”，用代码生成 3D 场景', s:'英伟达LongAI团队研究员陈玉康（Yukang Chen）近日在社交平台上宣布Agent框架“nano-code2vi…（来源：OSCHINA）', u:'https://www.oschina.net/news/504665/nvidia-nanolize-code2video'},
     {c:'MODEL', d:'2026-12-30T18:55', t:'Easysearch 3.0.0 正式发布：全面升级 Lucene 10，AI 搜索与向量检索能力再进阶', s:'INFINI Easysearch 3.0.0 正式发布。作为 Easysearch 的重要大版本，本次升级围绕搜索内核…（来源：OSCHINA）', u:'https://www.oschina.net/news/504664/easysearch-3-0-0-release'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'FUNDING', d:'2026-12-30T18:18', t:'AI投资、电价上涨与极端天气，将如何影响2027年大宗商品？', s:'2026年即将收官，国际金价仍在低位徘徊。 12月29日，国际现货黄金价格下跌约1.5%，至3540.74美元/盎司。1…（来源：钛媒体）', u:'https://www.tmtpost.com/8258222.html'},
   ];
   const TIMELINE = [
+    ['12-30 23:05','三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅'],
+    ['12-30 23:05','玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布'],
     ['12-30 22:41','字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑'],
     ['12-30 22:18','硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇'],
     ['12-30 21:34','最高法：人工智能系统不能作为专利法意义上的发明人'],
     ['12-30 21:32','这款空间相机抢先打入硅谷供应链，数据荒有解了！'],
-    ['12-30 21:22','拟再豪掷70亿押注泰国，超颖电子在AI PCB景气周期里负重扩产'],
-    ['12-30 21:14','微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:361917, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:345905, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332035, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244066, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213692, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:166969, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160987, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150047, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135310, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129567, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:361951, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:345920, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332051, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244071, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213703, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:166982, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160986, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150050, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135321, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129569, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
