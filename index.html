@@ -459,20 +459,20 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-30T20:53', t:'马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了', s:'据《商业内幕》（Business Insider）今日报道，埃隆・马斯克（Elon Musk）今年 7 月曾放话称，Gr…（来源：IT之家）', u:'https://www.ithome.com/1/050/019.htm'},
+    {c:'FUNDING', d:'2026-12-30T20:47', t:'OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友', s:'获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司…（来源：IT之家）', u:'https://www.ithome.com/1/050/017.htm'},
+    {c:'HOT', d:'2026-12-30T20:37', t:'男子凌晨落水京杭大运河，苏州民警用“水上机器人”成功施救', s:'据央视新闻今日报道，12 月 15 日在江苏苏州京杭大运河的运河大桥南侧，一名男子凌晨落水后被水流冲至河道中央。开发区派…（来源：IT之家）', u:'https://www.ithome.com/1/050/014.htm'},
     {c:'MODEL', d:'2026-12-30T20:20', t:'联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元', s:'联想 AI 主机 P7（正式版）现已开售，搭载 80GB 内存 + 1TB SSD，售价 19999 元。联想 AI 主…（来源：IT之家）', u:'https://www.ithome.com/1/050/011.htm'},
     {c:'MODEL', d:'2026-12-30T19:48', t:'美国车商遇上“AI 砍价王”：大批智能体代客询价，经销商拟开发“反机器人”工具应对', s:'美国消费者开始用 AI 智能体代替自己与汽车经销商谈判，通过同时联系多家门店、反复追问落地价等方式压低购车成本。相对的…（来源：IT之家）', u:'https://www.ithome.com/1/050/004.htm'},
     {c:'HOT', d:'2026-12-30T19:37', t:'特斯拉 Robotaxi 车队累计自动驾驶里程突破 2000 万英里，27 天实现翻倍', s:'特斯拉旗下自动驾驶出租车 Robotaxi 官方账号今日在 X 平台宣布，其车队累计自动驾驶里程已突破 2000 万英里…（来源：IT之家）', u:'https://www.ithome.com/1/050/002.htm'},
     {c:'MODEL', d:'2026-12-30T19:28', t:'字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大', s:'据第一财经今日报道，针对旗下视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元（IT之家注：现汇率约合…（来源：IT之家）', u:'https://www.ithome.com/1/050/001.htm'},
     {c:'MODEL', d:'2026-12-30T19:22', t:'谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃', s:'谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击…（来源：OSCHINA）', u:'https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models'},
     {c:'HOT', d:'2026-12-30T19:16', t:'OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级', s:'据《商业内幕》（Business Insider）北京时间 12 月 30 日报道，OpenAI 董事长兼初创公司 Si…（来源：IT之家）', u:'https://www.ithome.com/1/049/999.htm'},
-    {c:'MODEL', d:'2026-12-30T19:10', t:'中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题', s:'据新华社今日报道，中国科学院软件研究所团队自主研发出自进化元求解器 Yuan-Solver，通过大语言模型智能体自主设计…（来源：IT之家）', u:'https://www.ithome.com/1/049/998.htm'},
     {c:'MODEL', d:'2026-12-30T19:03', t:'英伟达开源 Agent 框架“nano-code2video”，用代码生成 3D 场景', s:'英伟达LongAI团队研究员陈玉康（Yukang Chen）近日在社交平台上宣布Agent框架“nano-code2vi…（来源：OSCHINA）', u:'https://www.oschina.net/news/504665/nvidia-nanolize-code2video'},
     {c:'MODEL', d:'2026-12-30T18:55', t:'Easysearch 3.0.0 正式发布：全面升级 Lucene 10，AI 搜索与向量检索能力再进阶', s:'INFINI Easysearch 3.0.0 正式发布。作为 Easysearch 的重要大版本，本次升级围绕搜索内核…（来源：OSCHINA）', u:'https://www.oschina.net/news/504664/easysearch-3-0-0-release'},
-    {c:'MODEL', d:'2026-12-30T18:52', t:'雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型', s:'小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型…（来源：IT之家）', u:'https://www.ithome.com/1/049/986.htm'},
     {c:'MODEL', d:'2026-12-30T18:28', t:'Anthropic 的道歉，难平Claude“偷窥”的争议', s:'用户眼下能做的，是打开客户端核对发布通道对应的版本号，确认是否更新到移除相关代码的那一版；在工作电脑上登录个人账号的人…（来源：钛媒体）', u:'https://www.tmtpost.com/8257122.html'},
     {c:'FUNDING', d:'2026-12-30T18:28', t:'蚂蚁灵波融到60亿元，机器人大脑，能成为一门独立生意吗？', s:'具身智能融资降温，蚂蚁灵波为何还能一口气融到60亿元？（来源：钛媒体）', u:'https://www.tmtpost.com/8257217.html'},
     {c:'MEDPHARMA', d:'2026-12-30T18:23', t:'AI制药正从订单增长走向收入兑现', s:'AI制药正从订单增长走向收入兑现（来源：头条医药AI）', u:'https://www.toutiao.com/article/7725040657752015400/'},
-    {c:'MODEL', d:'2026-12-30T18:21', t:'荣耀 MagicOS 2027 年 1 月升级内容公布：新增手机投屏至 iPhone、iPad，还能远程操控 Mac', s:'负责荣耀存量产品维护与升级的 @荣耀小芳哥 今日公布了荣耀 MagicOS 2027 年 1 月升级内容，将于明年 1 …（来源：IT之家）', u:'https://www.ithome.com/1/049/981.htm'},
     {c:'HOT', d:'2026-12-30T18:19', t:'AI 4K视频离大银幕有多远？来自一位电影调色师的点评', s:'电影人的AI评测。（来源：钛媒体）', u:'https://www.tmtpost.com/8258224.html'},
     {c:'FUNDING', d:'2026-12-30T18:18', t:'AI投资、电价上涨与极端天气，将如何影响2027年大宗商品？', s:'2026年即将收官，国际金价仍在低位徘徊。 12月29日，国际现货黄金价格下跌约1.5%，至3540.74美元/盎司。1…（来源：钛媒体）', u:'https://www.tmtpost.com/8258222.html'},
     {c:'HOT', d:'2026-12-30T18:13', t:'元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂', s:'12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式（来源：量子位）', u:'https://www.qbitai.com/2026/12/520116.html'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2026-12-30T17:35', t:'全球芯片设计企业TOP10 ，风起云涌', s:'以AI为杠杆，撬动IC设计TOP10的增长版图。（来源：钛媒体）', u:'https://www.tmtpost.com/8256864.html'},
   ];
   const TIMELINE = [
+    ['12-30 20:53','马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了'],
+    ['12-30 20:47','OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友'],
+    ['12-30 20:37','男子凌晨落水京杭大运河，苏州民警用“水上机器人”成功施救'],
     ['12-30 20:20','联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元'],
     ['12-30 19:48','美国车商遇上“AI 砍价王”：大批智能体代客询价，经销商拟开发“反机器人”工具应对'],
     ['12-30 19:37','特斯拉 Robotaxi 车队累计自动驾驶里程突破 2000 万英里，27 天实现翻倍'],
-    ['12-30 19:28','字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大'],
-    ['12-30 19:22','谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃'],
-    ['12-30 19:16','OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:361728, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:345837, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:331972, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244043, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213660, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:166877, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160973, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150026, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135260, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129547, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:361760, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:345843, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:331981, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244046, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213665, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:166894, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:160978, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150027, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135272, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129553, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
