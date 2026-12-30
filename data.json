@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30T21:31:55",
+  "updated": "2026-12-30T22:01:59",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-30T21:34",
+      "t": "最高法：人工智能系统不能作为专利法意义上的发明人",
+      "s": "最高人民法院知识产权法庭今日发文，称人工智能系统不能作为专利法意义上的发明人。据介绍，史蒂芬 ·L· 泰勒（Stephe…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/050/031.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-30T21:22",
@@ -63,13 +70,6 @@
       "t": "特斯拉 Robotaxi 车队累计自动驾驶里程突破 2000 万英里，27 天实现翻倍",
       "s": "特斯拉旗下自动驾驶出租车 Robotaxi 官方账号今日在 X 平台宣布，其车队累计自动驾驶里程已突破 2000 万英里…（来源：IT之家）",
       "u": "https://www.ithome.com/1/050/002.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-30T19:28",
-      "t": "字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大",
-      "s": "据第一财经今日报道，针对旗下视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元（IT之家注：现汇率约合…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/050/001.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "12-30 21:34",
+      "最高法：人工智能系统不能作为专利法意义上的发明人"
+    ],
+    [
       "12-30 21:22",
       "拟再豪掷70亿押注泰国，超颖电子在AI PCB景气周期里负重扩产"
     ],
@@ -162,10 +166,6 @@
     [
       "12-30 20:37",
       "男子凌晨落水京杭大运河，苏州民警用“水上机器人”成功施救"
-    ],
-    [
-      "12-30 20:20",
-      "联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 361795,
+      "s": 361843,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345858,
+      "s": 345869,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331994,
+      "s": 332011,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 244051,
+      "s": 244058,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213672,
+      "s": 213681,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166910,
+      "s": 166930,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160979,
+      "s": 160983,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 150028,
+      "s": 150032,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135281,
+      "s": 135291,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129554,
+      "s": 129555,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
