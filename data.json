@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30T11:12:23",
+  "updated": "2026-12-30T11:31:39",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-30T11:09",
+      "t": "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”",
+      "s": "彭博社昨日（12 月 29 日）发布博文，受谷歌 Gemini 两款模型代码遭窃影响，叠加美国可能加强 AI 监管等消息…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/568.htm"
+    },
     {
       "c": "HOT",
       "d": "2026-12-30T10:48",
@@ -65,13 +72,6 @@
       "u": "https://www.tmtpost.com/8256828.html"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-30T10:19",
-      "t": "具身大脑不会死，但也守不住估值",
-      "s": "无论终局如何，“通用具身大脑”这个概念曾经对应的估值体系，都已经回不去了。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8256960.html"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-30T10:16",
       "t": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
@@ -128,21 +128,25 @@
       "u": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-30T08:05",
-      "t": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
-      "s": "韩媒 The Elec 昨日（12 月 29 日）发布博文，报道称三星携手 TechWing 联合开发新一代内存测试分选…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/456.htm"
-    },
-    {
       "c": "MEDPHARMA",
       "d": "2026-12-30T00:05",
       "t": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速",
       "s": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7724757675724030504/"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-29T22:02",
+      "t": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
+      "s": "先低头看一眼你现在电脑的 Dock 或任务栏： 开着 3 个终端 Tab——左边 Claude Code、中间 Code…（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504635"
     }
   ],
   "timeline": [
+    [
+      "12-30 11:09",
+      "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”"
+    ],
     [
       "12-30 10:48",
       "Anthropic，“毁书”、“围城”"
@@ -162,10 +166,6 @@
     [
       "12-30 10:32",
       "优艾智合上市“急刹停”背后，具身智能正被价值重估"
-    ],
-    [
-      "12-30 10:28",
-      "CES 2027前瞻｜宝马、奔驰、高通领衔，汽车圈有哪些重头戏？"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 361016,
+      "s": 361041,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345636,
+      "s": 345641,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331789,
+      "s": 331804,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243962,
+      "s": 243965,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213551,
+      "s": 213555,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166574,
+      "s": 166579,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160935,
+      "s": 160936,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149935,
+      "s": 149938,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135074,
+      "s": 135081,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129467,
+      "s": 129469,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
