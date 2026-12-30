@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-30T11:01:40",
+  "updated": "2026-12-30T11:12:23",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-30T10:48",
+      "t": "Anthropic，“毁书”、“围城”",
+      "s": "达里奥与世为敌？（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8257028.html"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-30T10:47",
+      "t": "都说AI抢了人类工作，为什么今年韩国出生了45年最多的小孩？",
+      "s": "东亚出生率考试，多年垫底的国家，在2026年摘掉了倒数第一的帽子。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8257014.html"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-30T10:40",
@@ -63,20 +77,6 @@
       "t": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
       "s": "微软亚洲研究院携手华中科技大学、复旦大学的研究人员，于 12 月 21 日在 arXiv 发布论文，提出一种名为 SMA…（来源：IT之家）",
       "u": "https://www.ithome.com/1/049/480.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-30T10:09",
-      "t": "盗走超4亿美元的朝鲜黑客，也是美国AI的付费用户",
-      "s": "连推迟开会的借口都让AI编，上ChatGPT比上GitHub还勤。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8256859.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-30T10:02",
-      "t": "2027，给具身模型CEO们支个招",
-      "s": "趁着2026年还剩几天，想聊聊具身的下半场战役。（来源：钛媒体）",
-      "u": "https://www.tmtpost.com/8257024.html"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-30 10:48",
+      "Anthropic，“毁书”、“围城”"
+    ],
+    [
+      "12-30 10:47",
+      "都说AI抢了人类工作，为什么今年韩国出生了45年最多的小孩？"
+    ],
+    [
       "12-30 10:40",
       "GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台"
     ],
@@ -158,14 +166,6 @@
     [
       "12-30 10:28",
       "CES 2027前瞻｜宝马、奔驰、高通领衔，汽车圈有哪些重头戏？"
-    ],
-    [
-      "12-30 10:26",
-      "银河通用王鹤：我实名反对具身的大睡理论"
-    ],
-    [
-      "12-30 10:24",
-      "摩尔线程三年重注，国产GPU跨过交付线与新考题"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 361000,
+      "s": 361016,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345635,
+      "s": 345636,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331786,
+      "s": 331789,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243961,
+      "s": 243962,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166569,
+      "s": 166574,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160934,
+      "s": 160935,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135068,
+      "s": 135074,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
