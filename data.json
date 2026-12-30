@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-30T15:01:48",
+  "updated": "2026-12-30T15:31:43",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2026-12-30T15:14",
+      "t": "樟宜机场、银行、博彩公司接连中招，新加坡遭遇大规模 AI 辅助网络攻击",
+      "s": "据彭博社当地时间 12 月 30 日报道，新加坡正遭遇一波波网络攻击浪潮，导致数百万人的个人数据遭到泄露，暴露出这一全球…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/748.htm"
+    },
+    {
+      "c": "HOT",
+      "d": "2026-12-30T14:59",
+      "t": "中兴终端业务独立运作、倪飞出任申启纪元 CEO，推进搭载豆包手机助手新品",
+      "s": "中兴通讯旗下子公司申启纪元完成工商变更，谢峻石担任董事长，董事会成员由谢峻石、倪飞、王翔组成，倪飞担任法定代表人，并出任…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/049/710.htm"
+    },
     {
       "c": "INDUSTRY",
       "d": "2026-12-30T14:45",
@@ -12,7 +26,7 @@
       "c": "MODEL",
       "d": "2026-12-30T14:38",
       "t": "Sand.ai 发布视频模型 MAGI-2.5：参考素材从 20 增至 70 个，价格不变",
-      "s": "三呆科技 Sand.ai 今日发布 MAGI-2.5 视频生成模型。官方表示，相比 MAGI-2，MAGI-2.5 的画…（来源：IT之家）",
+      "s": "三呆科技 Sand.ai 今日发布 MAGI-2.5 视频生成模型。 官方表示，相比 MAGI-2，MAGI-2.5 的…（来源：IT之家）",
       "u": "https://www.ithome.com/1/049/695.htm"
     },
     {
@@ -56,20 +70,6 @@
       "t": "国内首个“真实场景开箱即用”的具身模型：小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服",
       "s": "小米官方今日官宣发布国内首个“真实场景开箱即用”的具身模型 Xiaomi-Robotics-2。Xiaomi-Robot…（来源：IT之家）",
       "u": "https://www.ithome.com/1/049/685.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-30T13:38",
-      "t": "韩国出台公共机构 AI 智能体来电接听指南：AI 辱骂或反复来电时，客服有权挂断",
-      "s": "据韩媒 Etnews 今天报道，韩国政府现已制定一份紧急指南，旨在应对 AI 智能体向公共机构拨打电话的情况。该指南将保…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/673.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-30T13:28",
-      "t": "吉利李书福 2027 新年致辞：依赖短期流量、价格战和低水平同质化竞争，无法支撑长期可持续发展，要杜绝“短平快”理念造车",
-      "s": "吉利控股集团今日发布董事长李书福 2027 新年致辞内容，表示依托四十年积淀的产业基础与体系优势，吉利全速推进 AI 变…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/049/671.htm"
     },
     {
       "c": "MEDPHARMA",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "12-30 15:14",
+      "樟宜机场、银行、博彩公司接连中招，新加坡遭遇大规模 AI 辅助网络攻击"
+    ],
+    [
+      "12-30 14:59",
+      "中兴终端业务独立运作、倪飞出任申启纪元 CEO，推进搭载豆包手机助手新品"
+    ],
+    [
       "12-30 14:45",
       "韩国砸钱力推青年从事 AI 行业：雇主每招一人两年最高可领 5400 万韩元"
     ],
@@ -158,14 +166,6 @@
     [
       "12-30 14:33",
       "Anthropic的野望，与L5的逻辑不自洽"
-    ],
-    [
-      "12-30 14:28",
-      "全球最大对冲基金桥水创始人达利欧警告 AI 就像“新物种”，担忧人类会被取代"
-    ],
-    [
-      "12-30 14:25",
-      "魅族 AI 小方块核心配置曝光：工程版搭载紫光展锐 8 核 5G 处理器、后置 5000 万像素镜头"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 361303,
+      "s": 361340,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345690,
+      "s": 345699,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331862,
+      "s": 331873,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243999,
+      "s": 243996,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213592,
+      "s": 213597,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166700,
+      "s": 166718,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160953,
+      "s": 160954,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 149962,
+      "s": 149972,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135139,
+      "s": 135140,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129501,
+      "s": 129505,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
