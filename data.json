@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30T08:31:55",
+  "updated": "2026-12-30T09:01:41",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-30T08:49",
+      "t": "Edge AI Daily 早报（12月30日）",
+      "s": "美芯片出口法案提高英伟达H200恢复对华销售门槛，纳指期货走弱。谷歌Gemini端侧离线测试、测试环境代码外流、密码护栏…（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8257124.html"
+    },
     {
       "c": "FUNDING",
       "d": "2026-12-30T08:14",
@@ -18,7 +25,7 @@
     {
       "c": "MODEL",
       "d": "2026-12-30T07:34",
-      "t": "谷歌两款 Gemini 4 模型部分代码失窃，消息称 FBI 已介入调查",
+      "t": "谷歌承认旗下最强 AI 模型被盗：两款 Gemini 4 代码副本失窃，曝 FBI 介入调查",
       "s": "据彭博社今天（30 日）早间报道，谷歌披露，一名黑客攻入部署 Gemini 模型的云端测试环境，窃取了模型代码副本。越来…（来源：IT之家）",
       "u": "https://www.ithome.com/1/049/450.htm"
     },
@@ -133,16 +140,13 @@
       "t": "Anthropic 承认 Claude 桌面版检测代码越界，已停用 Umber Finch",
       "s": "12 月 27 日前后，Claude 桌面版用户在一块不起眼的代码里翻出一个叫 Umber Finch 的模块，质疑 A…（来源：OSCHINA）",
       "u": "https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-29T16:41",
-      "t": "12 张 AI 生成的全景图，腾讯与四川大学等将其还原成立体场景",
-      "s": "同一面墙出现在几张 AI 生成的全景图里，单看每张图都很自然，拼成三维场景后，墙面却可能分成前后两层。用户沿着走廊移动时…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/doc/873"
     }
   ],
   "timeline": [
+    [
+      "12-30 08:49",
+      "Edge AI Daily 早报（12月30日）"
+    ],
     [
       "12-30 08:14",
       "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体"
@@ -153,7 +157,7 @@
     ],
     [
       "12-30 07:34",
-      "谷歌两款 Gemini 4 模型部分代码失窃，消息称 FBI 已介入调查"
+      "谷歌承认旗下最强 AI 模型被盗：两款 Gemini 4 代码副本失窃，曝 FBI 介入调查"
     ],
     [
       "12-30 07:31",
@@ -162,10 +166,6 @@
     [
       "12-30 07:29",
       "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名…"
-    ],
-    [
-      "12-30 07:22",
-      "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 360785,
+      "s": 360815,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 345588,
+      "s": 345596,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 331739,
+      "s": 331748,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 243932,
+      "s": 243936,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213515,
+      "s": 213519,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 166501,
+      "s": 166513,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 160918,
+      "s": 160922,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135027,
+      "s": 135032,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129448,
+      "s": 129452,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
