@@ -459,9 +459,10 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-31T08:38', t:'Edge AI Daily 早报（12月31日）', s:'谷歌Gemini代码遭窃、Gemini Live拟代操安卓应用；甲骨文拟借博通157亿美元采购OpenAI定制推理芯片…（来源：钛媒体）', u:'https://www.tmtpost.com/8258761.html'},
     {c:'MODEL', d:'2026-12-31T08:21', t:'用 AI 给 AI 降温：英伟达“智能水枪”专利曝光，专治服务器局部发烧', s:'科技媒体 Wccftech 昨日（12 月 30 日）发布博文，报道称英伟达（NVIDIA）获批一项新专利，可以调动 A…（来源：IT之家）', u:'https://www.ithome.com/1/050/082.htm'},
     {c:'MODEL', d:'2026-12-31T08:13', t:'早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可', s:'· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物…（来源：爱范儿）', u:'https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign'},
-    {c:'HOT', d:'2026-12-31T07:54', t:'微软首席开发者布道师称对软件彻底失去兴趣：AI 时代敲几句提示词就能做出应用', s:'当地时间 29 日，微软首席开发者布道师伯克 · 霍兰德发表了一篇题为《我对软件彻底失去兴趣了》的博文。在他看来，有 A…（来源：IT之家）', u:'https://www.ithome.com/1/050/078.htm'},
+    {c:'MODEL', d:'2026-12-31T07:54', t:'微软资深程序员自曝“失业感”：写代码技能如今基本无用，全靠 AI 一句话生成', s:'当地时间 29 日，微软首席开发者布道师伯克 · 霍兰德发表了一篇题为《我对软件彻底失去兴趣了》的博文。在他看来，有 A…（来源：IT之家）', u:'https://www.ithome.com/1/050/078.htm'},
     {c:'MODEL', d:'2026-12-31T07:50', t:'隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”', s:'开发者 @marcthecreatorr 今天（12 月 31 日）在 X 平台发布推文，分享了一段对比视频，展示了 2…（来源：IT之家）', u:'https://www.ithome.com/1/050/077.htm'},
     {c:'HOT', d:'2026-12-31T07:46', t:'Meta 首席 AI 官汪滔贬低人类言论引发争议，《纽约时报》否认“断章取义”', s:'据《华尔街日报》报道，《纽约时报》12 月 29 日刊出 Meta 首席 AI 官汪滔（Alexandr Wang）今夏…（来源：IT之家）', u:'https://www.ithome.com/1/050/076.htm'},
     {c:'INDUSTRY', d:'2026-12-31T07:43', t:'Epic CEO 斯威尼：AI 制作的“低质”游戏无法撼动优质游戏的玩家地位', s:'尽管借助 AI“氛围编程”制作的低质量游戏正大量涌入市场，Epic Games CEO 蒂姆 · 斯威尼却并不担心。当地…（来源：IT之家）', u:'https://www.ithome.com/1/050/075.htm'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-30T18:55', t:'Easysearch 3.0.0 正式发布：全面升级 Lucene 10，AI 搜索与向量检索能力再进阶', s:'INFINI Easysearch 3.0.0 正式发布。作为 Easysearch 的重要大版本，本次升级围绕搜索内核…（来源：OSCHINA）', u:'https://www.oschina.net/news/504664/easysearch-3-0-0-release'},
     {c:'MODEL', d:'2026-12-30T18:28', t:'Anthropic 的道歉，难平Claude“偷窥”的争议', s:'用户眼下能做的，是打开客户端核对发布通道对应的版本号，确认是否更新到移除相关代码的那一版；在工作电脑上登录个人账号的人…（来源：钛媒体）', u:'https://www.tmtpost.com/8257122.html'},
     {c:'FUNDING', d:'2026-12-30T18:28', t:'蚂蚁灵波融到60亿元，机器人大脑，能成为一门独立生意吗？', s:'具身智能融资降温，蚂蚁灵波为何还能一口气融到60亿元？（来源：钛媒体）', u:'https://www.tmtpost.com/8257217.html'},
-    {c:'MEDPHARMA', d:'2026-12-30T18:23', t:'AI制药正从订单增长走向收入兑现', s:'AI制药正从订单增长走向收入兑现（来源：头条医药AI）', u:'https://www.toutiao.com/article/7725040657752015400/'},
   ];
   const TIMELINE = [
+    ['12-31 08:38','Edge AI Daily 早报（12月31日）'],
     ['12-31 08:21','用 AI 给 AI 降温：英伟达“智能水枪”专利曝光，专治服务器局部发烧'],
     ['12-31 08:13','早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可'],
-    ['12-31 07:54','微软首席开发者布道师称对软件彻底失去兴趣：AI 时代敲几句提示词就能做出应用'],
+    ['12-31 07:54','微软资深程序员自曝“失业感”：写代码技能如今基本无用，全靠 AI 一句话生成'],
     ['12-31 07:50','隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”'],
     ['12-31 07:46','Meta 首席 AI 官汪滔贬低人类言论引发争议，《纽约时报》否认“断章取义”'],
-    ['12-31 07:43','Epic CEO 斯威尼：AI 制作的“低质”游戏无法撼动优质游戏的玩家地位'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:362375, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:346122, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332257, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244138, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213780, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:167177, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161023, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150092, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135484, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129614, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:362400, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:346137, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332267, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244142, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213786, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:167183, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161025, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150095, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135493, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129616, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
