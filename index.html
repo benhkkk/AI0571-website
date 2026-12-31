@@ -459,9 +459,13 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-31T12:08', t:'SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」', s:'《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX…（来源：OSCHINA）', u:'https://www.oschina.net/news/504675'},
+    {c:'MODEL', d:'2026-12-31T11:57', t:'曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线', s:'蓝鲸科技今天（12 月 31 日）发布博文，报道称智能驾驶企业元戎启行近日发出内部信，宣布启动新一轮组织架构调整。原 S…（来源：IT之家）', u:'https://www.ithome.com/1/050/217.htm'},
     {c:'HOT', d:'2026-12-31T11:55', t:'中国AI云，正改写算力规则', s:'更难解的坎，在于把国产算力卡运进机房之后，怎么把它们跑成稳定且算得平账的生产力。（来源：钛媒体）', u:'https://www.tmtpost.com/8257356.html'},
+    {c:'MODEL', d:'2026-12-31T11:40', t:'腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动', s:'腾讯 WorkBuddy 今日宣布，除 Hy4.1 flash 限时免费至 2027 年 1 月 31 日外，DeepS…（来源：IT之家）', u:'https://www.ithome.com/1/050/193.htm'},
     {c:'HOT', d:'2026-12-31T11:33', t:'亚马逊有望在2027年大涨，但Anthropic盈利或成隐患', s:'Rosenblatt 分析师 Scott Devitt 将亚马逊列为其互联网和消费科技板块覆盖范围内的首选标的，并给出了…（来源：钛媒体）', u:'https://www.tmtpost.com/8259085.html'},
     {c:'MODEL', d:'2026-12-31T11:29', t:'2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究', s:'据央视科教今日报道，中央广播电视总台联合工信部中国电子信息产业发展研究院、工信部中国电子技术标准化研究院、北京大学、北京…（来源：IT之家）', u:'https://www.ithome.com/1/050/180.htm'},
+    {c:'MODEL', d:'2026-12-31T11:16', t:'威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地', s:'让前沿模型真正服务于生产（来源：量子位）', u:'https://www.qbitai.com/2026/12/520260.html'},
     {c:'MEDPHARMA', d:'2026-12-31T11:11', t:'医疗健康产业日报(12.30) : AI制药竞速', s:'医疗健康产业日报(12.30) : AI制药竞速（来源：头条医药AI）', u:'https://www.toutiao.com/article/7725300351913542163/'},
     {c:'MODEL', d:'2026-12-31T11:06', t:'摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理', s:'12 月 29 日，摩尔线程在 2026 MUSA 开发者大会（MDC 2026）上，宣布全国产化“庐山”工程。摩尔线程…（来源：IT之家）', u:'https://www.ithome.com/1/050/170.htm'},
     {c:'MODEL', d:'2026-12-31T11:06', t:'Google的Gemini被黑了，AI模型成了黑客的新目标', s:'过去，AI公司需要防止竞争对手训练出比自己更强的模型；现在，它们还需要防止竞争对手通过入侵、蒸馏等方式，绕过自己的研发投…（来源：钛媒体）', u:'https://www.tmtpost.com/8258999.html'},
@@ -474,31 +478,27 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-31T09:56', t:'穿过喧嚣，看见深流：2026中国AI步入长跑时代', s:'2026年7亿人用上AI，单价大跌、股价回调。从应用、模型、算力、资本四笔账，看清中国AI真实变局。（来源：钛媒体）', u:'https://www.tmtpost.com/8258503.html'},
     {c:'MODEL', d:'2026-12-31T09:40', t:'OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂可能', s:'据外媒 Semafor 当地时间昨日报道，OpenAI 硬件副总裁 Richard Ho 在近日接受其采访时表示，人工智…（来源：IT之家）', u:'https://www.ithome.com/1/050/101.htm'},
     {c:'MODEL', d:'2026-12-31T09:38', t:'国产GPU的竞争，不再只是一颗芯片', s:'大模型要十万卡，AI应用要便宜Token，国产GPU怎么接招？（来源：钛媒体）', u:'https://www.tmtpost.com/8258204.html'},
-    {c:'MODEL', d:'2026-12-31T09:36', t:'微软 Office 掌门人放狠话：ChatGPT 和 Claude 做的 AI 办公软件只是“玩具”', s:'12 月 22 日接受 Geekwire 采访时，微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan…（来源：IT之家）', u:'https://www.ithome.com/1/050/099.htm'},
     {c:'MEDDEVICE', d:'2026-12-31T09:35', t:'兔小敏入选北京市创新、优先人工智能医疗器械产品名单', s:'兔小敏入选北京市创新、优先人工智能医疗器械产品名单（来源：头条设备AI）', u:'https://www.toutiao.com/article/7725275746075247113/'},
-    {c:'HOT', d:'2026-12-31T09:27', t:'要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBot 明年拟实现特定场景使用', s:'今天（31 日）上午，财联社独家获悉，吉利汽车集团 12 月 30 日召开内部战略解析会，披露围绕超级 Eva 在具身智…（来源：IT之家）', u:'https://www.ithome.com/1/050/097.htm'},
-    {c:'HOT', d:'2026-12-31T09:06', t:'400 多笔划走 1800 多万元：银行校验全部通过，钱是怎么出去的？', s:'AI从财务内网搬空账户，400 多笔盗转之后，网安股涨停了（来源：钛媒体）', u:'https://www.tmtpost.com/8257698.html'},
-    {c:'MODEL', d:'2026-12-31T08:13', t:'早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可', s:'· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物…（来源：爱范儿）', u:'https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign'},
   ];
   const TIMELINE = [
+    ['12-31 12:08','SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」'],
+    ['12-31 11:57','曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线'],
     ['12-31 11:55','中国AI云，正改写算力规则'],
+    ['12-31 11:40','腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动'],
     ['12-31 11:33','亚马逊有望在2027年大涨，但Anthropic盈利或成隐患'],
     ['12-31 11:29','2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究'],
-    ['12-31 11:11','医疗健康产业日报(12.30) : AI制药竞速'],
-    ['12-31 11:06','摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理'],
-    ['12-31 11:06','Google的Gemini被黑了，AI模型成了黑客的新目标'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:362599, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:346219, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332318, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:362616, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:346230, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332322, u:'https://github.com/affaan-m/ECC', new:false},
     {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244164, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213824, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:167234, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161039, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150110, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135563, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129643, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213827, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:167241, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161037, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150111, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135567, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129647, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
