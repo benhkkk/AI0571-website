@@ -358,7 +358,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
 <!-- ===== B. Hero ===== -->
 <section class="hero">
   <div class="container hero-inner">
-    <span class="badge mono">2026-12-31 · 今日已更新 <b id="todayCount">0</b> 条 <b id="lastCheck" style="font-weight:400;color:var(--primary)"></b></span>
+    <span class="badge mono">2027-01-01 · 今日已更新 <b id="todayCount">0</b> 条 <b id="lastCheck" style="font-weight:400;color:var(--primary)"></b></span>
     <h1 class="hero-title">洞见 AI 的每一天</h1>
     <p class="hero-sub">杭州视角 · 全球 AI 资讯速递</p>
     <div class="hero-cta">
@@ -459,6 +459,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-31T23:33', t:'华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%', s:'华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1…（来源：IT之家）', u:'https://www.ithome.com/1/050/668.htm'},
     {c:'MODEL', d:'2026-12-31T22:53', t:'SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%', s:'SemiAnalysis 于当地时间 12 月 30 日发布年终特别播客节目，对 2027 年 AI 行业与存储芯片市场…（来源：IT之家）', u:'https://www.ithome.com/1/050/663.htm'},
     {c:'MODEL', d:'2026-12-31T22:22', t:'眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印', s:'近日有网友发帖称，吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样，引发网友对该应用使用 AI 生成设计…（来源：IT之家）', u:'https://www.ithome.com/1/050/660.htm'},
     {c:'HOT', d:'2026-12-31T21:07', t:'高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能', s:'据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存…（来源：IT之家）', u:'https://www.ithome.com/1/050/652.htm'},
@@ -478,27 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-31T14:51', t:'2026年度盘点：AI手机百花齐放，答案还在路上', s:'AI手机争到最后，模型只是其中一项供应（来源：钛媒体）', u:'https://www.tmtpost.com/8258620.html'},
     {c:'MODEL', d:'2026-12-31T14:38', t:'2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？', s:'AI 行业正处于加速迈向奇点的关键周期，2027 年将迎来能力与产业价值的十倍增长，智能体集群、弱递归自我改进与跨学科技…（来源：OSCHINA）', u:'https://my.oschina.net/IDP/blog/19873395'},
     {c:'MODEL', d:'2026-12-31T14:37', t:'AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token', s:'不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 T…（来源：OSCHINA）', u:'https://my.oschina.net/u/5783135/blog/19844775'},
-    {c:'MODEL', d:'2026-12-31T14:27', t:'实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画', s:'MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifa…（来源：爱范儿）', u:'https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign'},
   ];
   const TIMELINE = [
+    ['12-31 23:33','华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%'],
     ['12-31 22:53','SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%'],
     ['12-31 22:22','眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印'],
     ['12-31 21:07','高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能'],
     ['12-31 20:59','只改一个词结果就反转，AI 文本检测工具 Pangram 翻车'],
     ['12-31 19:39','开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价'],
-    ['12-31 19:20','AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:363271, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:346486, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332545, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244269, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213969, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:167448, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161088, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150152, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135798, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129720, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:363302, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:346494, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332554, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244271, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213977, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:167461, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161091, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150155, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135806, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129722, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
