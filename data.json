@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-31T13:31:37",
+  "updated": "2026-12-31T14:02:16",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2026-12-31T13:29",
+      "t": "腾讯总办新年全员信：所有核心业务站上 AI 革命最前线，开启新一轮创业",
+      "s": "腾讯总办今日发布全员邮件，由马化腾、刘炽平及全体总办署名，提出让所有核心业务站在 AI 革命的最前线、开启新一轮创业。邮…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/050/232.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-31T13:05",
+      "t": "青禾培训与考试平台 1.0.0 正式发布，开源的企业培训与在线考试平台",
+      "s": "青禾学院是一款开源、支持私有化部署的企业培训与在线考试平台，集课程学习、在线练习、题库管理、在线考试、证书颁发及 AI …（来源：OSCHINA）",
+      "u": "https://www.oschina.net/news/504676"
+    },
     {
       "c": "MODEL",
       "d": "2026-12-31T12:25",
@@ -107,13 +121,6 @@
       "u": "https://www.ithome.com/1/050/145.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2026-12-31T10:03",
-      "t": "纬钛机器人发布全球首款视触觉数采手套，指尖传感器平均厚 2.8mm，力分辨率 0.01N",
-      "s": "纬钛机器人 12 月 30 日发布视触觉数据采集手套 VT-TacGlove，官方称其为全球首款视触觉数采手套，指尖传感…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/050/112.htm"
-    },
-    {
       "c": "INDUSTRY",
       "d": "2026-12-31T09:56",
       "t": "宇隆科技A股敲钟，剑指AI时代新型显示增量市场",
@@ -133,16 +140,17 @@
       "t": "国产GPU的竞争，不再只是一颗芯片",
       "s": "大模型要十万卡，AI应用要便宜Token，国产GPU怎么接招？（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8258204.html"
-    },
-    {
-      "c": "MEDDEVICE",
-      "d": "2026-12-31T09:35",
-      "t": "兔小敏入选北京市创新、优先人工智能医疗器械产品名单",
-      "s": "兔小敏入选北京市创新、优先人工智能医疗器械产品名单（来源：头条设备AI）",
-      "u": "https://www.toutiao.com/article/7725275746075247113/"
     }
   ],
   "timeline": [
+    [
+      "12-31 13:29",
+      "腾讯总办新年全员信：所有核心业务站上 AI 革命最前线，开启新一轮创业"
+    ],
+    [
+      "12-31 13:05",
+      "青禾培训与考试平台 1.0.0 正式发布，开源的企业培训与在线考试平台"
+    ],
     [
       "12-31 12:25",
       "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017"
@@ -158,14 +166,6 @@
     [
       "12-31 11:55",
       "中国AI云，正改写算力规则"
-    ],
-    [
-      "12-31 11:41",
-      "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了"
-    ],
-    [
-      "12-31 11:40",
-      "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 362675,
+      "s": 362704,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 346254,
+      "s": 346268,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 332344,
+      "s": 332357,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 244176,
+      "s": 244186,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213838,
+      "s": 213846,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 167256,
+      "s": 167264,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 161040,
+      "s": 161043,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 150115,
+      "s": 150117,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135588,
+      "s": 135603,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129655,
+      "s": 129657,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
