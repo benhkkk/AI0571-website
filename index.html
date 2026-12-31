@@ -459,6 +459,9 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2026-12-31T16:29', t:'三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》', s:'揭示技术供给与产业需求之间的差距。（来源：钛媒体）', u:'https://www.tmtpost.com/8259185.html'},
+    {c:'HOT', d:'2026-12-31T16:13', t:'AI算力的下一个瓶颈在网络建设丨ToB产业观察', s:'如今，网络从算力基础设施背后的“管道”，变成决定算力能否被真正用起来的“发动机”之一。（来源：钛媒体）', u:'https://www.tmtpost.com/8259245.html'},
+    {c:'MODEL', d:'2026-12-31T16:00', t:'Claude 偷偷采集“电脑指纹”，Anthropic 遭用户起诉', s:'据 MLQ.ai 报道，两名 Claude 订阅用户于当地时间 2026 年 12 月 30 日向美国加州北区联邦地区法…（来源：IT之家）', u:'https://www.ithome.com/1/050/394.htm'},
     {c:'HOT', d:'2026-12-31T15:43', t:'从发现金到雇居民当说客，美国数据中心开发商想方设法化解建设阻力', s:'据英国《金融时报》当地时间今日报道，随着美国各地反对 AI 基础设施建设的声浪日益高涨，数据中心开发商正投入数百万美元改…（来源：IT之家）', u:'https://www.ithome.com/1/050/391.htm'},
     {c:'MODEL', d:'2026-12-31T15:24', t:'Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用', s:'Anthropic 在 Claude 桌面应用中悄悄加入了一款收集用户电脑信息的工具，曝光后引发众怒，被指形同间谍软件…（来源：IT之家）', u:'https://www.ithome.com/1/050/382.htm'},
     {c:'HOT', d:'2026-12-31T15:10', t:'确保芯片基板供应：消息称英伟达将斥资 9 万亿韩元支持三星电机扩产', s:'《韩国经济日报》当地时间今日报道称，NVIDIA（英伟达）计划对三星电机 (SEM) 的 AI 半导体封装基板扩产项目进…（来源：IT之家）', u:'https://www.ithome.com/1/050/370.htm'},
@@ -469,7 +472,6 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-31T14:48', t:'美议员提案要求下载开源 AI 模型前“实名登记”，以防止黑客滥用', s:'当地时间 30 日，据外媒 TechSpot 报道，美国民主党众议员乔希 · 戈特海默、共和党众议员约翰 · 穆勒纳尔近…（来源：IT之家）', u:'https://www.ithome.com/1/050/312.htm'},
     {c:'MODEL', d:'2026-12-31T14:38', t:'2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？', s:'AI 行业正处于加速迈向奇点的关键周期，2027 年将迎来能力与产业价值的十倍增长，智能体集群、弱递归自我改进与跨学科技…（来源：OSCHINA）', u:'https://my.oschina.net/IDP/blog/19873395'},
     {c:'MODEL', d:'2026-12-31T14:37', t:'AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token', s:'不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 T…（来源：OSCHINA）', u:'https://my.oschina.net/u/5783135/blog/19844775'},
-    {c:'MODEL', d:'2026-12-31T14:33', t:'印度一服务员佩戴 5 台摄像头上班：被指用于训练机器人，引发“AI 取代人类”疑虑', s:'据《今日印度》29 日报道，印度班加罗尔一家餐厅的服务员被拍到身上戴着多个摄像头为顾客点餐，疑似在为机器人训练采集数据…（来源：IT之家）', u:'https://www.ithome.com/1/050/288.htm'},
     {c:'MODEL', d:'2026-12-31T14:27', t:'实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画', s:'MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifa…（来源：爱范儿）', u:'https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'MODEL', d:'2026-12-31T13:05', t:'青禾培训与考试平台 1.0.0 正式发布，开源的企业培训与在线考试平台', s:'青禾学院是一款开源、支持私有化部署的企业培训与在线考试平台，集课程学习、在线练习、题库管理、在线考试、证书颁发及 AI …（来源：OSCHINA）', u:'https://www.oschina.net/news/504676'},
     {c:'MODEL', d:'2026-12-31T12:08', t:'SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」', s:'《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX…（来源：OSCHINA）', u:'https://www.oschina.net/news/504675'},
@@ -477,28 +479,26 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-31T11:41', t:'200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了', s:'200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了（来源：量子位）', u:'https://www.qbitai.com/2026/12/520277.html'},
     {c:'MODEL', d:'2026-12-31T11:16', t:'威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地', s:'让前沿模型真正服务于生产（来源：量子位）', u:'https://www.qbitai.com/2026/12/520260.html'},
     {c:'MEDPHARMA', d:'2026-12-31T11:11', t:'医疗健康产业日报(12.30) : AI制药竞速', s:'医疗健康产业日报(12.30) : AI制药竞速（来源：头条医药AI）', u:'https://www.toutiao.com/article/7725300351913542163/'},
-    {c:'MODEL', d:'2026-12-31T11:06', t:'Google的Gemini被黑了，AI模型成了黑客的新目标', s:'过去，AI公司需要防止竞争对手训练出比自己更强的模型；现在，它们还需要防止竞争对手通过入侵、蒸馏等方式，绕过自己的研发投…（来源：钛媒体）', u:'https://www.tmtpost.com/8258999.html'},
-    {c:'HOT', d:'2026-12-31T11:05', t:'2026年，AI顶流们都为了什么道歉？', s:'近20封道歉信背后，藏着AI圈狂飙之下的另一面。（来源：钛媒体）', u:'https://www.tmtpost.com/8258833.html'},
   ];
   const TIMELINE = [
+    ['12-31 16:29','三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》'],
+    ['12-31 16:13','AI算力的下一个瓶颈在网络建设丨ToB产业观察'],
+    ['12-31 16:00','Claude 偷偷采集“电脑指纹”，Anthropic 遭用户起诉'],
     ['12-31 15:43','从发现金到雇居民当说客，美国数据中心开发商想方设法化解建设阻力'],
     ['12-31 15:24','Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用'],
     ['12-31 15:10','确保芯片基板供应：消息称英伟达将斥资 9 万亿韩元支持三星电机扩产'],
-    ['12-31 15:09','LG 将在 CES 2027 推出 LG Onspire，打造原生 AI 整车解决方案'],
-    ['12-31 15:03','Meta 被指借 AI 开展裁员，25 名前员工申请暂时复职却遭法院驳回'],
-    ['12-31 14:51','2026年度盘点：AI手机百花齐放，答案还在路上'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:362839, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:346331, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332389, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244207, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213874, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:167296, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:362865, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:346346, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332404, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244210, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:213886, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:167311, u:'https://github.com/Graphify-Labs/graphify', new:false},
     {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161050, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150125, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135650, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129667, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150130, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:135666, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129672, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
