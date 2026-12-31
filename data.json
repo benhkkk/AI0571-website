@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-31T20:01:00",
+  "updated": "2026-12-31T20:31:03",
   "news": [
-    {
-      "c": "MEDDEVICE",
-      "d": "2026-12-31T19:56",
-      "t": "圣湘生物:全自动核酸检测分析仪及配套试剂盒获得欧盟CE认证",
-      "s": "圣湘生物:全自动核酸检测分析仪及配套试剂盒获得欧盟CE认证（来源：头条设备AI）",
-      "u": "https://www.toutiao.com/article/7725435747137847859/"
-    },
     {
       "c": "MODEL",
       "d": "2026-12-31T19:39",
@@ -128,25 +121,28 @@
       "u": "https://www.ithome.com/1/050/394.htm"
     },
     {
-      "c": "HOT",
-      "d": "2026-12-31T15:43",
-      "t": "从发现金到雇居民当说客，美国数据中心开发商想方设法化解建设阻力",
-      "s": "据英国《金融时报》当地时间今日报道，随着美国各地反对 AI 基础设施建设的声浪日益高涨，数据中心开发商正投入数百万美元改…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/050/391.htm"
-    },
-    {
       "c": "MODEL",
       "d": "2026-12-31T14:51",
       "t": "2026年度盘点：AI手机百花齐放，答案还在路上",
       "s": "AI手机争到最后，模型只是其中一项供应（来源：钛媒体）",
       "u": "https://www.tmtpost.com/8258620.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-31T14:38",
+      "t": "2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？",
+      "s": "AI 行业正处于加速迈向奇点的关键周期，2027 年将迎来能力与产业价值的十倍增长，智能体集群、弱递归自我改进与跨学科技…（来源：OSCHINA）",
+      "u": "https://my.oschina.net/IDP/blog/19873395"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-31T14:37",
+      "t": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
+      "s": "不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 T…（来源：OSCHINA）",
+      "u": "https://my.oschina.net/u/5783135/blog/19844775"
     }
   ],
   "timeline": [
-    [
-      "12-31 19:56",
-      "圣湘生物:全自动核酸检测分析仪及配套试剂盒获得欧盟CE认证"
-    ],
     [
       "12-31 19:39",
       "开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价"
@@ -166,6 +162,10 @@
     [
       "12-31 18:21",
       "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？"
+    ],
+    [
+      "12-31 18:02",
+      "400台机器人，“洗”出了2027具身智能分水岭"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 363076,
+      "s": 363102,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 346420,
+      "s": 346425,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 332466,
+      "s": 332478,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 244232,
+      "s": 244235,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 213925,
+      "s": 213932,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 167380,
+      "s": 167390,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 161070,
+      "s": 161071,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 150145,
+      "s": 150149,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135733,
+      "s": 135742,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
