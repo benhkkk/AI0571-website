@@ -358,7 +358,7 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
 <!-- ===== B. Hero ===== -->
 <section class="hero">
   <div class="container hero-inner">
-    <span class="badge mono">2027-01-01 · 今日已更新 <b id="todayCount">0</b> 条 <b id="lastCheck" style="font-weight:400;color:var(--primary)"></b></span>
+    <span class="badge mono">2027-01-02 · 今日已更新 <b id="todayCount">0</b> 条 <b id="lastCheck" style="font-weight:400;color:var(--primary)"></b></span>
     <h1 class="hero-title">洞见 AI 的每一天</h1>
     <p class="hero-sub">杭州视角 · 全球 AI 资讯速递</p>
     <div class="hero-cta">
@@ -459,20 +459,20 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'MODEL', d:'2027-01-01T23:34', t:'奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答', s:'奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家…（来源：IT之家）', u:'https://www.ithome.com/1/050/843.htm'},
+    {c:'HOT', d:'2027-01-01T23:15', t:'AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人', s:'据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于…（来源：IT之家）', u:'https://www.ithome.com/1/050/840.htm'},
     {c:'MODEL', d:'2027-01-01T21:26', t:'中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型', s:'中国联通今日宣布，联通元景算力自 2027 年 1 月 1 日起正式接入腾讯 WorkBuddy。根据官方活动页面，中国…（来源：IT之家）', u:'https://www.ithome.com/1/050/822.htm'},
     {c:'MODEL', d:'2027-01-01T21:05', t:'亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信', s:'一位父亲原本想把儿子的恐龙造型玩具手机改造成智能家居遥控器，却在 Claude 的帮助下，从固件中发现了一个隐藏的联网程…（来源：IT之家）', u:'https://www.ithome.com/1/050/820.htm'},
     {c:'MODEL', d:'2027-01-01T20:59', t:'只赚回 0.006% 学费：“月入过万”直播骗局围猎中老年人，连环推销掏空退休金', s:'南方网今天（1 月 1 日）发布博文，报道称一批打着“学 AI 剪辑, 月入过万”、“零基础包教包会”、“专属 AI 图…（来源：IT之家）', u:'https://www.ithome.com/1/050/819.htm'},
     {c:'HOT', d:'2027-01-01T20:48', t:'科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案', s:'科沃斯扫地机器人在经历新年第一天批量“罢工”后，IT之家网友今晚反馈官方已经给出解决方案，产品已陆续恢复使用。官方公告显…（来源：IT之家）', u:'https://www.ithome.com/1/050/817.htm'},
     {c:'MODEL', d:'2027-01-01T19:24', t:'（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理', s:'20:27 更新：IT之家网友反馈，科沃斯扫地机器人已陆续恢复使用。官方公告显示：“App 离线相关问题处理：将地宝放置…（来源：IT之家）', u:'https://www.ithome.com/1/050/811.htm'},
-    {c:'MODEL', d:'2027-01-01T19:16', t:'MoDT 内存也板载：TOPC 推出 A-TS 主板，基于 AMD "Strix Point" 处理器', s:'PC 硬件品牌 TOPC 近日推出了 Mini-ITX 主板 A-TS。这一号称“AI 极客旗舰”的产品采用 MoDT …（来源：IT之家）', u:'https://www.ithome.com/1/050/809.htm'},
-    {c:'MODEL', d:'2027-01-01T17:36', t:'中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器', s:'中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购…（来源：IT之家）', u:'https://www.ithome.com/1/050/796.htm'},
-    {c:'MODEL', d:'2027-01-01T17:10', t:'4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI', s:'美国 AI 公司 River AI 昨日（2026 年 12 月 31 日）发布博文，宣布推出 River-1-Base…（来源：IT之家）', u:'https://www.ithome.com/1/050/790.htm'},
+    {c:'MODEL', d:'2027-01-01T19:16', t:'MoDT 连内存也板载：TOPC 推出 A-TS 主板，基于 AMD "Strix Point" 处理器', s:'PC 硬件品牌 TOPC 近日推出了 Mini-ITX 主板 A-TS。这一号称“AI 极客旗舰”的产品采用 MoDT …（来源：IT之家）', u:'https://www.ithome.com/1/050/809.htm'},
+    {c:'MEDPHARMA', d:'2027-01-01T15:24', t:'字节跳动拆出AI制药，共同药业拆出赛逻生物', s:'字节跳动拆出AI制药，共同药业拆出赛逻生物（来源：头条医药AI）', u:'https://www.toutiao.com/article/7725736635664515627/'},
     {c:'HOT', d:'2027-01-01T13:24', t:'12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI', s:'12 Big Calls for 2027: The Great Repricing -- A Ne…（来源：钛媒体）', u:'https://www.tmtpost.com/8259994.html'},
     {c:'MODEL', d:'2027-01-01T10:34', t:'Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队', s:'22万卡狂飙11天，更大的还在路上。（来源：钛媒体）', u:'https://www.tmtpost.com/8259885.html'},
     {c:'FUNDING', d:'2027-01-01T10:06', t:'今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”', s:'过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。（来源：钛媒体）', u:'https://www.tmtpost.com/8259641.html'},
     {c:'MODEL', d:'2027-01-01T09:41', t:'2026年过后，视频生成进入“可用镜头”定价时代？', s:'仍是每秒几毛钱的幻觉（来源：钛媒体）', u:'https://www.tmtpost.com/8259747.html'},
     {c:'FUNDING', d:'2027-01-01T09:12', t:'Edge AI Daily 早报（1月1日）', s:'谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微…（来源：钛媒体）', u:'https://www.tmtpost.com/8259821.html'},
-    {c:'MODEL', d:'2027-01-01T08:44', t:'SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁', s:'SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅…（来源：极客公园）', u:'http://www.geekpark.net/news/376244'},
     {c:'HOT', d:'2027-01-01T01:21', t:'赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词', s:'2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有…（来源：钛媒体）', u:'https://www.tmtpost.com/8259736.html'},
     {c:'HOT', d:'2026-12-31T19:20', t:'AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里', s:'逃离数字，买回「麻烦」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。（来源：爱范儿）', u:'https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign'},
     {c:'HOT', d:'2026-12-31T19:10', t:'荷兰拒绝 AI 眼镜', s:'一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：i…（来源：爱范儿）', u:'https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign'},
@@ -481,24 +481,24 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'MODEL', d:'2026-12-31T16:30', t:'六角未来提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力', s:'看一段柜门开合的视频，模型能否判断转轴的位置、门板能转过的角度，以及松手后门板会怎样运动？六角未来（HexaFuture…（来源：OSCHINA）', u:'https://www.oschina.net/doc/887'},
   ];
   const TIMELINE = [
+    ['01-01 23:34','奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答'],
+    ['01-01 23:15','AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人'],
     ['01-01 21:26','中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型'],
     ['01-01 21:05','亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信'],
     ['01-01 20:59','只赚回 0.006% 学费：“月入过万”直播骗局围猎中老年人，连环推销掏空退休金'],
     ['01-01 20:48','科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案'],
-    ['01-01 19:24','（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理'],
-    ['01-01 19:16','MoDT 内存也板载：TOPC 推出 A-TS 主板，基于 AMD "Strix Point" 处理器'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:364289, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:346821, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332957, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244422, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:214205, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:167877, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161176, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150223, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:136170, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129841, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:364321, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:346829, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:332970, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244431, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:214217, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:167891, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161178, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150225, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:136177, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129845, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
