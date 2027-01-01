@@ -1,6 +1,13 @@
 {
-  "updated": "2027-01-01T10:01:59",
+  "updated": "2027-01-01T10:30:46",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2027-01-01T08:44",
+      "t": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+      "s": "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅…（来源：极客公园）",
+      "u": "http://www.geekpark.net/news/376244"
+    },
     {
       "c": "MODEL",
       "d": "2027-01-01T07:57",
@@ -49,13 +56,6 @@
       "t": "只改一个词结果就反转，AI 文本检测工具 Pangram 翻车",
       "s": "据 The Decoder 报道，一向被视为颇具可靠性的 AI 文本检测工具 Pangram 近日出现戏剧性误判：对同一…（来源：IT之家）",
       "u": "https://www.ithome.com/1/050/651.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-31T19:39",
-      "t": "开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价",
-      "s": "谷歌 Gemini API 部分 Flash 模型的付费价格将于 2027 年 1 月 1 日正式翻倍。根据谷歌 AI …（来源：IT之家）",
-      "u": "https://www.ithome.com/1/050/618.htm"
     },
     {
       "c": "HOT",
@@ -121,28 +121,32 @@
       "u": "https://www.oschina.net/news/504675"
     },
     {
+      "c": "MODEL",
+      "d": "2026-12-31T11:41",
+      "t": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "s": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/520277.html"
+    },
+    {
+      "c": "MODEL",
+      "d": "2026-12-31T11:16",
+      "t": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "s": "让前沿模型真正服务于生产（来源：量子位）",
+      "u": "https://www.qbitai.com/2026/12/520260.html"
+    },
+    {
       "c": "MEDPHARMA",
       "d": "2026-12-31T11:11",
       "t": "医疗健康产业日报(12.30) : AI制药竞速",
       "s": "医疗健康产业日报(12.30) : AI制药竞速（来源：头条医药AI）",
       "u": "https://www.toutiao.com/article/7725300351913542163/"
-    },
-    {
-      "c": "MODEL",
-      "d": "2026-12-31T10:57",
-      "t": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
-      "s": "在 12 月初于拉斯维加斯举办的第十五届 re:Invent 上，亚马逊云科技围绕 \"如何把 Agent 从演示带向生产…（来源：OSCHINA）",
-      "u": "https://www.oschina.net/news/504672"
-    },
-    {
-      "c": "MEDDEVICE",
-      "d": "2026-12-31T09:35",
-      "t": "兔小敏入选北京市创新、优先人工智能医疗器械产品名单",
-      "s": "兔小敏入选北京市创新、优先人工智能医疗器械产品名单（来源：头条设备AI）",
-      "u": "https://www.toutiao.com/article/7725275746075247113/"
     }
   ],
   "timeline": [
+    [
+      "01-01 08:44",
+      "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁"
+    ],
     [
       "01-01 07:57",
       "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元"
@@ -162,10 +166,6 @@
     [
       "12-31 22:22",
       "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印"
-    ],
-    [
-      "12-31 21:07",
-      "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 363637,
+      "s": 363653,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 346591,
+      "s": 346595,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 332731,
+      "s": 332738,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 244316,
+      "s": 244319,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 214065,
+      "s": 214072,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 167593,
+      "s": 167597,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 161135,
+      "s": 161137,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 150177,
+      "s": 150178,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 135945,
+      "s": 135952,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129770,
+      "s": 129772,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
