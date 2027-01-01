@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-01T16:31:13",
+  "updated": "2027-01-01T16:46:20",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2027-01-01T16:24",
+      "t": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
+      "s": "安全公司 StepSecurity 今天（1 月 1 日）发布博文，披露开源安全工具厂商 ProjectDiscover…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/050/784.htm"
+    },
+    {
+      "c": "INDUSTRY",
+      "d": "2027-01-01T16:18",
+      "t": "美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI",
+      "s": "据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道，OpenAI…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/050/780.htm"
+    },
     {
       "c": "MODEL",
       "d": "2027-01-01T15:16",
@@ -49,20 +63,6 @@
       "t": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
       "s": "全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首…（来源：IT之家）",
       "u": "https://www.ithome.com/1/050/738.htm"
-    },
-    {
-      "c": "FUNDING",
-      "d": "2027-01-01T12:15",
-      "t": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
-      "s": "天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 \"PRO\" 的 AMD 锐龙 AI M…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/050/732.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2027-01-01T12:02",
-      "t": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
-      "s": "全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文，Grok 5 模型开发已进入高…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/050/731.htm"
     },
     {
       "c": "MODEL",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "01-01 16:24",
+      "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了"
+    ],
+    [
+      "01-01 16:18",
+      "美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI"
+    ],
+    [
       "01-01 15:16",
       "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%"
     ],
@@ -158,14 +166,6 @@
     [
       "01-01 13:24",
       "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Heju…"
-    ],
-    [
-      "01-01 13:19",
-      "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码"
-    ],
-    [
-      "01-01 13:17",
-      "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 363899,
+      "s": 363910,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 346682,
+      "s": 346684,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 332827,
+      "s": 332832,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 244360,
+      "s": 244363,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 214126,
+      "s": 214127,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 167690,
+      "s": 167697,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 150199,
+      "s": 150200,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 136032,
+      "s": 136040,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129794,
+      "s": 129796,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
