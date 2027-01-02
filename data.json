@@ -1,6 +1,13 @@
 {
-  "updated": "2027-01-02T16:31:33",
+  "updated": "2027-01-02T17:01:39",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2027-01-02T16:27",
+      "t": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+      "s": "马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/050/968.htm"
+    },
     {
       "c": "HOT",
       "d": "2027-01-02T15:44",
@@ -72,13 +79,6 @@
       "u": "https://www.ithome.com/1/050/943.htm"
     },
     {
-      "c": "MODEL",
-      "d": "2027-01-02T12:53",
-      "t": "口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block",
-      "s": "开源软硬件制造商 Khadas 本周四宣布将在 CES 2027 首次正式展示 AI 氛围编程终端 VIM 5 Bloc…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/050/936.htm"
-    },
-    {
       "c": "MEDPHARMA",
       "d": "2027-01-02T10:23",
       "t": "AI制药、出海兑现双主线发力，2027年医药行业能否迎来价值重...",
@@ -144,6 +144,10 @@
   ],
   "timeline": [
     [
+      "01-02 16:27",
+      "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini …"
+    ],
+    [
       "01-02 15:44",
       "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”"
     ],
@@ -162,10 +166,6 @@
     [
       "01-02 15:18",
       "OpenAI跨年夜最新研究：或许真的存在多元宇宙"
-    ],
-    [
-      "01-02 14:55",
-      "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 365308,
+      "s": 365338,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 347123,
+      "s": 347132,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 333317,
+      "s": 333321,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 244613,
+      "s": 244619,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 214368,
+      "s": 214375,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 168286,
+      "s": 168303,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 161230,
+      "s": 161232,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 150288,
+      "s": 150289,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 136393,
+      "s": 136401,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129949,
+      "s": 129956,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
