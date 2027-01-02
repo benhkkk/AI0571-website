@@ -1,6 +1,13 @@
 {
-  "updated": "2027-01-02T18:01:57",
+  "updated": "2027-01-02T18:31:40",
   "news": [
+    {
+      "c": "HOT",
+      "d": "2027-01-02T18:20",
+      "t": "CES 2027 ：PC 厂商想让你给 AI 单配一台电脑",
+      "s": "以后，人类员工的笔记本一台都不用换，PC 厂商也会有机会把更多电脑卖给各家公司了。（来源：钛媒体）",
+      "u": "https://www.tmtpost.com/8260361.html"
+    },
     {
       "c": "MODEL",
       "d": "2027-01-02T17:38",
@@ -133,16 +140,13 @@
       "t": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
       "s": "16张卡单月抠出10万利润（来源：量子位）",
       "u": "https://www.qbitai.com/2027/01/520603.html"
-    },
-    {
-      "c": "MODEL",
-      "d": "2027-01-01T15:36",
-      "t": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
-      "s": "刚道歉又翻车了……（来源：量子位）",
-      "u": "https://www.qbitai.com/2027/01/520542.html"
     }
   ],
   "timeline": [
+    [
+      "01-02 18:20",
+      "CES 2027 ：PC 厂商想让你给 AI 单配一台电脑"
+    ],
     [
       "01-02 17:38",
       "欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬"
@@ -162,10 +166,6 @@
     [
       "01-02 15:44",
       "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”"
-    ],
-    [
-      "01-02 15:38",
-      "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 365427,
+      "s": 365458,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 347147,
+      "s": 347158,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 333342,
+      "s": 333355,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 244633,
+      "s": 244642,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 214393,
+      "s": 214400,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 168328,
+      "s": 168341,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 161239,
+      "s": 161241,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -229,7 +229,7 @@
       "n": 8,
       "r": "Shubhamsaboo/awesome-llm-apps",
       "d": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "s": 150296,
+      "s": 150299,
       "u": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 136417,
+      "s": 136430,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129959,
+      "s": 129968,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
