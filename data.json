@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02T13:30:51",
+  "updated": "2027-01-02T14:01:21",
   "news": [
+    {
+      "c": "MODEL",
+      "d": "2027-01-02T13:49",
+      "t": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+      "s": "特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到北京时间 1 月 2 日，两人在 …（来源：IT之家）",
+      "u": "https://www.ithome.com/1/050/945.htm"
+    },
+    {
+      "c": "MODEL",
+      "d": "2027-01-02T13:23",
+      "t": "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能",
+      "s": "消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能…（来源：IT之家）",
+      "u": "https://www.ithome.com/1/050/943.htm"
+    },
     {
       "c": "MODEL",
       "d": "2027-01-02T12:53",
@@ -63,20 +77,6 @@
       "t": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
       "s": "制造商 Relay 宣布推出一款名为 Relay Q 的 AI 智能体遥控器，其主打按键式语音交互，能够将用户的口述内容…（来源：IT之家）",
       "u": "https://www.ithome.com/1/050/864.htm"
-    },
-    {
-      "c": "HOT",
-      "d": "2027-01-02T08:45",
-      "t": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
-      "s": "能否拿别家的 AI 改进自家的 AI？硅谷最近围绕这一问题争论不休。最近，埃隆 · 马斯克也加入了讨论。北京时间 1 日…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/050/862.htm"
-    },
-    {
-      "c": "MODEL",
-      "d": "2027-01-02T08:27",
-      "t": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
-      "s": "据英国《金融时报》1 月 1 日报道，即将出任美国众议院议长的民主党人哈基姆 · 杰弗里斯呼吁暂停 AI 研发。种种迹象…（来源：IT之家）",
-      "u": "https://www.ithome.com/1/050/858.htm"
     },
     {
       "c": "INDUSTRY",
@@ -144,6 +144,14 @@
   ],
   "timeline": [
     [
+      "01-02 13:49",
+      "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人"
+    ],
+    [
+      "01-02 13:23",
+      "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能"
+    ],
+    [
       "01-02 12:53",
       "口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block"
     ],
@@ -158,14 +166,6 @@
     [
       "01-02 10:13",
       "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起"
-    ],
-    [
-      "01-02 09:52",
-      "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势"
-    ],
-    [
-      "01-02 09:50",
-      "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”"
     ]
   ],
   "skills": [
@@ -173,7 +173,7 @@
       "n": 1,
       "r": "mattpocock/skills",
       "d": "Skills for Real Engineers. Straight from my .agents directory.",
-      "s": 365125,
+      "s": 365147,
       "u": "https://github.com/mattpocock/skills",
       "new": false
     },
@@ -181,7 +181,7 @@
       "n": 2,
       "r": "obra/superpowers",
       "d": "An agentic skills framework & software development methodology that works.",
-      "s": 347071,
+      "s": 347077,
       "u": "https://github.com/obra/superpowers",
       "new": false
     },
@@ -189,7 +189,7 @@
       "n": 3,
       "r": "affaan-m/ECC",
       "d": "The agent harness performance optimization system. Skills, instincts, memory, security, an…",
-      "s": 333242,
+      "s": 333257,
       "u": "https://github.com/affaan-m/ECC",
       "new": false
     },
@@ -197,7 +197,7 @@
       "n": 4,
       "r": "multica-ai/andrej-karpathy-skills",
       "d": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's ob…",
-      "s": 244583,
+      "s": 244586,
       "u": "https://github.com/multica-ai/andrej-karpathy-skills",
       "new": false
     },
@@ -205,7 +205,7 @@
       "n": 5,
       "r": "anthropics/skills",
       "d": "Public repository for Agent Skills",
-      "s": 214337,
+      "s": 214340,
       "u": "https://github.com/anthropics/skills",
       "new": false
     },
@@ -213,7 +213,7 @@
       "n": 6,
       "r": "Graphify-Labs/graphify",
       "d": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…",
-      "s": 168210,
+      "s": 168226,
       "u": "https://github.com/Graphify-Labs/graphify",
       "new": false
     },
@@ -221,7 +221,7 @@
       "n": 7,
       "r": "anthropics/claude-code",
       "d": "Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…",
-      "s": 161213,
+      "s": 161214,
       "u": "https://github.com/anthropics/claude-code",
       "new": false
     },
@@ -237,7 +237,7 @@
       "n": 9,
       "r": "Leonxlnx/taste-skill",
       "d": "Agent skills that give coding agents taste: art direction, reference images and a browser …",
-      "s": 136356,
+      "s": 136364,
       "u": "https://github.com/Leonxlnx/taste-skill",
       "new": false
     },
@@ -245,7 +245,7 @@
       "n": 10,
       "r": "JuliusBrussee/caveman",
       "d": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter…",
-      "s": 129924,
+      "s": 129925,
       "u": "https://github.com/JuliusBrussee/caveman",
       "new": false
     }
