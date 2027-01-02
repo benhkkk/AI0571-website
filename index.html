@@ -459,6 +459,8 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
   }
   const CAT = {HOT:['热点','--hot'],MODEL:['新模型','--model'],FUNDING:['融资','--funding'],INDUSTRY:['行业动态','--industry'],MEDPHARMA:['医药AI','--medpharma'],MEDDEVICE:['设备AI','--meddevice']};
   const NEWS = [
+    {c:'HOT', d:'2027-01-02T15:44', t:'美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”', s:'当地时间 2025 年 12 月 28 日，据《华尔街日报》报道，为了不被时代淘汰，俄亥俄州立大学校长拉维 · 贝拉姆孔…（来源：IT之家）', u:'https://www.ithome.com/1/050/962.htm'},
+    {c:'FUNDING', d:'2027-01-02T15:38', t:'OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼', s:'据《金融时报》当地时间 2026 年 12 月 28 日报道，OpenAI 正在冲刺 2027 年上半年的 IPO 计划…（来源：IT之家）', u:'https://www.ithome.com/1/050/961.htm'},
     {c:'HOT', d:'2027-01-02T15:19', t:'韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”', s:'让韦神坐不住的，是一篇连作者都没看懂的AI论文。（来源：钛媒体）', u:'https://www.tmtpost.com/8260324.html'},
     {c:'HOT', d:'2027-01-02T15:18', t:'2027，大厂开始争夺打工人的电脑', s:'AI开始争夺企业的人力预算。（来源：钛媒体）', u:'https://www.tmtpost.com/8260346.html'},
     {c:'HOT', d:'2027-01-02T15:18', t:'OpenAI跨年夜最新研究：或许真的存在多元宇宙', s:'霍金去世近9年后，AI可能让他又输了一次。（来源：钛媒体）', u:'https://www.tmtpost.com/8260323.html'},
@@ -466,39 +468,37 @@ footer{background:var(--layer);border-top:1px solid var(--border);padding-top:56
     {c:'HOT', d:'2027-01-02T14:50', t:'AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问', s:'AI 录音设备厂商 Plaud 于 2026 年 12 月 31 日在该公司的安全公告页上确认，部分用户的录音、转写文字…（来源：IT之家）', u:'https://www.ithome.com/1/050/952.htm'},
     {c:'MODEL', d:'2027-01-02T14:26', t:'直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁', s:'FydeOS 于 2026 年（去年）12 月 28 日在官网发文，宣布在 v23.2 版本中重点调整了浏览器与操作系统…（来源：IT之家）', u:'https://www.ithome.com/1/050/949.htm'},
     {c:'MODEL', d:'2027-01-02T13:49', t:'马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人', s:'特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到美国当地时间 1 日（北京时间 1…（来源：IT之家）', u:'https://www.ithome.com/1/050/945.htm'},
-    {c:'MODEL', d:'2027-01-02T13:23', t:'一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能', s:'消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能…（来源：IT之家）', u:'https://www.ithome.com/1/050/943.htm'},
+    {c:'MODEL', d:'2027-01-02T13:23', t:'一键生成专属歌单：代码显示苹果正计划为 iOS 27 Apple Music 引入 AI 荐歌功能', s:'消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能…（来源：IT之家）', u:'https://www.ithome.com/1/050/943.htm'},
     {c:'MODEL', d:'2027-01-02T12:53', t:'口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block', s:'开源软硬件制造商 Khadas 本周四宣布将在 CES 2027 首次正式展示 AI 氛围编程终端 VIM 5 Bloc…（来源：IT之家）', u:'https://www.ithome.com/1/050/936.htm'},
-    {c:'MODEL', d:'2027-01-02T12:40', t:'砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意', s:'据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便…（来源：IT之家）', u:'https://www.ithome.com/1/050/935.htm'},
     {c:'MEDPHARMA', d:'2027-01-02T10:23', t:'AI制药、出海兑现双主线发力，2027年医药行业能否迎来价值重...', s:'AI制药、出海兑现双主线发力，2027年医药行业能否迎来价值重...（来源：头条医药AI）', u:'https://www.toutiao.com/article/7726030259456164403/'},
-    {c:'MODEL', d:'2027-01-02T10:13', t:'魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起', s:'魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星…（来源：IT之家）', u:'https://www.ithome.com/1/050/877.htm'},
     {c:'INDUSTRY', d:'2027-01-02T09:52', t:'马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势', s:'2027年，人形机器人行业要卷什么？特斯拉两位工程师的发言，透露了两个重要方向：全身运控与多机协同。（来源：钛媒体）', u:'https://www.tmtpost.com/8260200.html'},
     {c:'MEDDEVICE', d:'2027-01-02T09:38', t:'AI医疗产品“做得出”，但“卖得掉”卡在收费和签字', s:'AI医疗产品“做得出”，但“卖得掉”卡在收费和签字（来源：头条设备AI）', u:'https://www.toutiao.com/article/7726018364325315113/'},
+    {c:'INDUSTRY', d:'2027-01-02T08:15', t:'苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道', s:'马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰 1 月 1 日，伊隆 · 马斯克（Elo…（来源：极客公园）', u:'http://www.geekpark.net/news/376246'},
     {c:'HOT', d:'2027-01-02T08:12', t:'Edge AI Daily 早报（1月2日）', s:'OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌…（来源：钛媒体）', u:'https://www.tmtpost.com/8260236.html'},
     {c:'MODEL', d:'2027-01-01T22:33', t:'爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力', s:'全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型（来源：量子位）', u:'https://www.qbitai.com/2027/01/520632.html'},
     {c:'HOT', d:'2027-01-01T16:24', t:'把AI训疯的研究，顶会ICLR给全满分', s:'岁月静好的数据也能训出“降临派”AI。（来源：量子位）', u:'https://www.qbitai.com/2027/01/520618.html'},
     {c:'MODEL', d:'2027-01-01T16:22', t:'一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了', s:'16张卡单月抠出10万利润（来源：量子位）', u:'https://www.qbitai.com/2027/01/520603.html'},
     {c:'MODEL', d:'2027-01-01T15:36', t:'越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器', s:'刚道歉又翻车了……（来源：量子位）', u:'https://www.qbitai.com/2027/01/520542.html'},
-    {c:'MODEL', d:'2027-01-01T15:35', t:'OpenAI也在偷偷回传用户隐私数据……', s:'敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。（来源：量子位）', u:'https://www.qbitai.com/2027/01/520518.html'},
   ];
   const TIMELINE = [
+    ['01-02 15:44','美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”'],
+    ['01-02 15:38','OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼'],
     ['01-02 15:19','韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”'],
     ['01-02 15:18','2027，大厂开始争夺打工人的电脑'],
     ['01-02 15:18','OpenAI跨年夜最新研究：或许真的存在多元宇宙'],
     ['01-02 14:55','英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super'],
-    ['01-02 14:50','AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问'],
-    ['01-02 14:26','直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁'],
   ];
   const SKILLS = [
-    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:365272, u:'https://github.com/mattpocock/skills', new:false},
-    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:347112, u:'https://github.com/obra/superpowers', new:false},
-    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:333298, u:'https://github.com/affaan-m/ECC', new:false},
-    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244611, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
-    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:214364, u:'https://github.com/anthropics/skills', new:false},
-    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:168275, u:'https://github.com/Graphify-Labs/graphify', new:false},
-    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161224, u:'https://github.com/anthropics/claude-code', new:false},
-    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150285, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
-    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:136389, u:'https://github.com/Leonxlnx/taste-skill', new:false},
-    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129946, u:'https://github.com/JuliusBrussee/caveman', new:false},
+    {n:1, r:'mattpocock/skills', d:'Skills for Real Engineers. Straight from my .agents directory.', s:365308, u:'https://github.com/mattpocock/skills', new:false},
+    {n:2, r:'obra/superpowers', d:'An agentic skills framework & software development methodology that works.', s:347123, u:'https://github.com/obra/superpowers', new:false},
+    {n:3, r:'affaan-m/ECC', d:'The agent harness performance optimization system. Skills, instincts, memory, security, an…', s:333317, u:'https://github.com/affaan-m/ECC', new:false},
+    {n:4, r:'multica-ai/andrej-karpathy-skills', d:'A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy\'s ob…', s:244613, u:'https://github.com/multica-ai/andrej-karpathy-skills', new:false},
+    {n:5, r:'anthropics/skills', d:'Public repository for Agent Skills', s:214368, u:'https://github.com/anthropics/skills', new:false},
+    {n:6, r:'Graphify-Labs/graphify', d:'Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowled…', s:168286, u:'https://github.com/Graphify-Labs/graphify', new:false},
+    {n:7, r:'anthropics/claude-code', d:'Claude Code is an agentic coding tool that lives in your terminal, understands your codeba…', s:161230, u:'https://github.com/anthropics/claude-code', new:false},
+    {n:8, r:'Shubhamsaboo/awesome-llm-apps', d:'100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.', s:150288, u:'https://github.com/Shubhamsaboo/awesome-llm-apps', new:false},
+    {n:9, r:'Leonxlnx/taste-skill', d:'Agent skills that give coding agents taste: art direction, reference images and a browser …', s:136393, u:'https://github.com/Leonxlnx/taste-skill', new:false},
+    {n:10, r:'JuliusBrussee/caveman', d:'why use many token when few token do trick. Skill + local proxy for coding agents: shorter…', s:129949, u:'https://github.com/JuliusBrussee/caveman', new:false},
   ];
   const rel = iso => {
     const m = Math.floor((Date.now() - new Date(iso).getTime()) / 6e4);
